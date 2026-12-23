@@ -3,7 +3,7 @@
 Reproduction package for **"Balancing Contextual Specificity and Estimation Stability in Federated Driving Behavior Scoring"**, submitted to *IEEE Transactions on Intelligent
 Transportation Systems* (single-blind, IEEEtran `journal`).
 
-The manuscript (9-page main text, 5-page standalone appendix, 18 references)
+The manuscript (10-page main text, 5-page standalone appendix, 18 references)
 is **not** included here; see `SUBMISSION_GUIDE.md` in the sibling `paper_en/`
 tree. This repository contains every frozen script, result JSON, verdict
 report and figure-generation entry point behind the reported numbers.

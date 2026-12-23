@@ -52,7 +52,11 @@ case "$MODE" in
     FIGS="${2:-}"
     [ -z "$FIGS" ] && { echo "[usage] $0 figures <figs_dir>"; exit 2; }
     "$PYTHON" tools/cc_tits_fig1_redraw.py "$FIGS" 2>&1 | tee results/cc_tits_fig1_redraw.log
-    "$PYTHON" tools/cc_tits_figures.py "$FIGS" 2>&1 | tee results/cc_tits_figures.log
+    # cc_tits_figures.py::make_figure is the DEFECT version (in-panel legend +
+    # tall vertical colour bar over the third panel). It is kept only as a
+    # comparison artifact and for aggregate_tables(); figures now come from
+    # cc_tits_fig3_redraw.py (figure-level legend + horizontal colour bar).
+    "$PYTHON" tools/cc_tits_fig3_redraw.py "$FIGS" 2>&1 | tee results/cc_tits_fig3_redraw.log
     echo "[done] figures -> $FIGS"; exit 0 ;;
   *) echo "[usage] $0 [all|extension|round2|figures <figs_dir>]"; exit 2 ;;
 esac
