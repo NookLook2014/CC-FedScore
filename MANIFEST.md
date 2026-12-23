@@ -2,7 +2,7 @@
 
 > 对应手稿：**Balancing Contextual Specificity and Estimation Stability in Federated Driving Behavior Scoring**，
 > 目标 IEEE Transactions on Intelligent Transportation Systems（单盲，IEEEtran `journal`）。
-> 手稿源文件在包外 `../paper_en/latex/`（`main_tits.tex` 10 页、`appendix_tits.tex` 5 页、
+> 手稿源文件在包外 `../paper_en/latex/`（`main_tits.tex` 9 页、`appendix_tits.tex` 5 页、
 > `references.bib` 18 条），投稿清单见 `../paper_en/SUBMISSION_GUIDE.md`。
 > 本清单 2026-12-23 按 TITS 定稿口径重写；旧 ICIC 2027 / LNCS / v0.3 口径已废弃。
 > 全部结果均为冻结脚本真实输出，未重算、未覆盖。
@@ -89,7 +89,7 @@
 - `results/` 36 个冻结 JSON、9 个运行日志（含 `cc_tits_imbalance_v1_defect.log` 缺陷留痕）、17 份判读报告。
 - `data/metrics/` 8 个 CSV 实物副本（约 17 MB）；`data/{eved,envirocar,raw,eved_probe}` 为本地软链，已由 `.gitignore` 排除。
 - `python setup_data.py --check` rc=0（4 软链 SYMLINK OK、8 缓存齐备）；`bash run_all.sh check` rc=0。
-- 手稿在 `../paper_en/latex/` 独立编译通过：正文 10 页、附录 5 页、18 个 `\bibitem`、0 undefined。
+- 手稿在 `../paper_en/latex/` 独立编译通过：正文 9 页、附录 5 页、18 个 `\bibitem`、0 undefined。
 
 ## 4 已知复现边界（诚实披露）
 
