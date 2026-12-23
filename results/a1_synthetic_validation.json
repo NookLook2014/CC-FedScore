@@ -1,0 +1,678 @@
+{
+  "artifact": "a1_synthetic_validation",
+  "purpose": "synthetic pipeline validation of A1 diagnostic instrument; NOT a real-data A1 verdict",
+  "seed": 20261215,
+  "config": {
+    "n_drivers": 40,
+    "n_trips_per_driver": 500,
+    "p": 3,
+    "n_ref": 2000,
+    "w_floor": 0.05,
+    "gps_coverage_min": 0.6,
+    "ess_min": 100.0,
+    "support_d2_cutoff": 9.0,
+    "pass_frac": 0.8,
+    "cov_reg": 0.001
+  },
+  "results": [
+    {
+      "scenario": "shared_support",
+      "n_drivers": 40,
+      "pass_fraction": 1.0,
+      "verdict": "PASS",
+      "expected_verdict": "PASS",
+      "per_driver": {
+        "0": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.942,
+          "ess": 1596.21,
+          "leverage_max_d2": 23.946,
+          "w_median": 0.924954,
+          "passed": true
+        },
+        "1": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.951,
+          "ess": 1819.09,
+          "leverage_max_d2": 19.662,
+          "w_median": 1.038938,
+          "passed": true
+        },
+        "2": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9835,
+          "ess": 1886.28,
+          "leverage_max_d2": 16.229,
+          "w_median": 0.941438,
+          "passed": true
+        },
+        "3": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9505,
+          "ess": 1832.9,
+          "leverage_max_d2": 20.028,
+          "w_median": 1.005234,
+          "passed": true
+        },
+        "4": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9755,
+          "ess": 1855.86,
+          "leverage_max_d2": 18.7,
+          "w_median": 0.925134,
+          "passed": true
+        },
+        "5": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.973,
+          "ess": 1851.37,
+          "leverage_max_d2": 16.357,
+          "w_median": 0.938899,
+          "passed": true
+        },
+        "6": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.965,
+          "ess": 1807.22,
+          "leverage_max_d2": 17.989,
+          "w_median": 0.974875,
+          "passed": true
+        },
+        "7": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.957,
+          "ess": 1810.26,
+          "leverage_max_d2": 18.175,
+          "w_median": 0.959296,
+          "passed": true
+        },
+        "8": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.972,
+          "ess": 1970.47,
+          "leverage_max_d2": 17.647,
+          "w_median": 0.993264,
+          "passed": true
+        },
+        "9": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9645,
+          "ess": 1895.88,
+          "leverage_max_d2": 18.197,
+          "w_median": 1.02192,
+          "passed": true
+        },
+        "10": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9595,
+          "ess": 1598.09,
+          "leverage_max_d2": 19.633,
+          "w_median": 0.922551,
+          "passed": true
+        },
+        "11": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9845,
+          "ess": 1849.26,
+          "leverage_max_d2": 16.837,
+          "w_median": 0.912288,
+          "passed": true
+        },
+        "12": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9845,
+          "ess": 1836.77,
+          "leverage_max_d2": 16.318,
+          "w_median": 0.943537,
+          "passed": true
+        },
+        "13": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.977,
+          "ess": 1909.76,
+          "leverage_max_d2": 17.599,
+          "w_median": 0.953647,
+          "passed": true
+        },
+        "14": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9445,
+          "ess": 1868.08,
+          "leverage_max_d2": 21.597,
+          "w_median": 1.054971,
+          "passed": true
+        },
+        "15": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.952,
+          "ess": 1791.58,
+          "leverage_max_d2": 20.94,
+          "w_median": 0.974954,
+          "passed": true
+        },
+        "16": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.96,
+          "ess": 1960.77,
+          "leverage_max_d2": 18.256,
+          "w_median": 1.037729,
+          "passed": true
+        },
+        "17": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.983,
+          "ess": 1645.65,
+          "leverage_max_d2": 14.418,
+          "w_median": 0.869288,
+          "passed": true
+        },
+        "18": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.976,
+          "ess": 1527.04,
+          "leverage_max_d2": 15.222,
+          "w_median": 0.846728,
+          "passed": true
+        },
+        "19": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9305,
+          "ess": 1774.86,
+          "leverage_max_d2": 20.632,
+          "w_median": 1.029313,
+          "passed": true
+        },
+        "20": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9635,
+          "ess": 1958.66,
+          "leverage_max_d2": 18.003,
+          "w_median": 1.035946,
+          "passed": true
+        },
+        "21": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.951,
+          "ess": 1914.4,
+          "leverage_max_d2": 20.566,
+          "w_median": 1.045723,
+          "passed": true
+        },
+        "22": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9855,
+          "ess": 1796.77,
+          "leverage_max_d2": 16.442,
+          "w_median": 0.918894,
+          "passed": true
+        },
+        "23": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.94,
+          "ess": 1739.88,
+          "leverage_max_d2": 22.175,
+          "w_median": 1.008488,
+          "passed": true
+        },
+        "24": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.941,
+          "ess": 1812.49,
+          "leverage_max_d2": 21.667,
+          "w_median": 1.035015,
+          "passed": true
+        },
+        "25": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9745,
+          "ess": 1926.49,
+          "leverage_max_d2": 17.412,
+          "w_median": 1.003151,
+          "passed": true
+        },
+        "26": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9745,
+          "ess": 1849.25,
+          "leverage_max_d2": 18.61,
+          "w_median": 0.903859,
+          "passed": true
+        },
+        "27": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9765,
+          "ess": 1914.59,
+          "leverage_max_d2": 17.13,
+          "w_median": 0.938728,
+          "passed": true
+        },
+        "28": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.937,
+          "ess": 1860.18,
+          "leverage_max_d2": 20.063,
+          "w_median": 1.06105,
+          "passed": true
+        },
+        "29": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.969,
+          "ess": 1856.27,
+          "leverage_max_d2": 16.564,
+          "w_median": 0.976204,
+          "passed": true
+        },
+        "30": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9775,
+          "ess": 1934.64,
+          "leverage_max_d2": 16.649,
+          "w_median": 0.948853,
+          "passed": true
+        },
+        "31": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.974,
+          "ess": 1798.93,
+          "leverage_max_d2": 19.281,
+          "w_median": 0.952,
+          "passed": true
+        },
+        "32": {
+          "gps_coverage": 0.9995,
+          "support_coverage": 0.9335,
+          "ess": 1682.91,
+          "leverage_max_d2": 23.696,
+          "w_median": 1.006419,
+          "passed": true
+        },
+        "33": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.936,
+          "ess": 1694.71,
+          "leverage_max_d2": 20.701,
+          "w_median": 0.985805,
+          "passed": true
+        },
+        "34": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.966,
+          "ess": 1834.12,
+          "leverage_max_d2": 20.781,
+          "w_median": 0.95315,
+          "passed": true
+        },
+        "35": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.977,
+          "ess": 1938.41,
+          "leverage_max_d2": 16.652,
+          "w_median": 0.952539,
+          "passed": true
+        },
+        "36": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.949,
+          "ess": 1875.72,
+          "leverage_max_d2": 24.186,
+          "w_median": 1.055539,
+          "passed": true
+        },
+        "37": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9725,
+          "ess": 1860.27,
+          "leverage_max_d2": 17.444,
+          "w_median": 0.960046,
+          "passed": true
+        },
+        "38": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.985,
+          "ess": 1795.21,
+          "leverage_max_d2": 14.068,
+          "w_median": 0.896332,
+          "passed": true
+        },
+        "39": {
+          "gps_coverage": 1.0,
+          "support_coverage": 0.9605,
+          "ess": 1932.05,
+          "leverage_max_d2": 20.462,
+          "w_median": 1.044971,
+          "passed": true
+        }
+      }
+    },
+    {
+      "scenario": "segregated_support",
+      "n_drivers": 40,
+      "pass_fraction": 0.0,
+      "verdict": "KILL",
+      "expected_verdict": "KILL",
+      "per_driver": {
+        "0": {
+          "gps_coverage": 0.2595,
+          "support_coverage": 0.2455,
+          "ess": 319.76,
+          "leverage_max_d2": 557.826,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "1": {
+          "gps_coverage": 0.2405,
+          "support_coverage": 0.2235,
+          "ess": 289.49,
+          "leverage_max_d2": 443.272,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "2": {
+          "gps_coverage": 0.253,
+          "support_coverage": 0.2475,
+          "ess": 331.47,
+          "leverage_max_d2": 313.299,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "3": {
+          "gps_coverage": 0.2455,
+          "support_coverage": 0.232,
+          "ess": 281.93,
+          "leverage_max_d2": 502.757,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "4": {
+          "gps_coverage": 0.2605,
+          "support_coverage": 0.258,
+          "ess": 380.3,
+          "leverage_max_d2": 396.514,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "5": {
+          "gps_coverage": 0.241,
+          "support_coverage": 0.233,
+          "ess": 323.1,
+          "leverage_max_d2": 383.082,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "6": {
+          "gps_coverage": 0.253,
+          "support_coverage": 0.232,
+          "ess": 282.05,
+          "leverage_max_d2": 427.093,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "7": {
+          "gps_coverage": 0.2455,
+          "support_coverage": 0.235,
+          "ess": 309.24,
+          "leverage_max_d2": 384.614,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "8": {
+          "gps_coverage": 0.26,
+          "support_coverage": 0.2535,
+          "ess": 350.62,
+          "leverage_max_d2": 440.84,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "9": {
+          "gps_coverage": 0.2405,
+          "support_coverage": 0.2295,
+          "ess": 295.27,
+          "leverage_max_d2": 422.79,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "10": {
+          "gps_coverage": 0.2525,
+          "support_coverage": 0.238,
+          "ess": 291.32,
+          "leverage_max_d2": 385.953,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "11": {
+          "gps_coverage": 0.2455,
+          "support_coverage": 0.243,
+          "ess": 351.45,
+          "leverage_max_d2": 309.48,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "12": {
+          "gps_coverage": 0.2605,
+          "support_coverage": 0.2575,
+          "ess": 402.48,
+          "leverage_max_d2": 330.624,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "13": {
+          "gps_coverage": 0.241,
+          "support_coverage": 0.2365,
+          "ess": 338.51,
+          "leverage_max_d2": 343.21,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "14": {
+          "gps_coverage": 0.252,
+          "support_coverage": 0.227,
+          "ess": 253.96,
+          "leverage_max_d2": 494.589,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "15": {
+          "gps_coverage": 0.2455,
+          "support_coverage": 0.2235,
+          "ess": 259.0,
+          "leverage_max_d2": 495.652,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "16": {
+          "gps_coverage": 0.26,
+          "support_coverage": 0.2485,
+          "ess": 340.71,
+          "leverage_max_d2": 471.756,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "17": {
+          "gps_coverage": 0.241,
+          "support_coverage": 0.237,
+          "ess": 346.55,
+          "leverage_max_d2": 316.496,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "18": {
+          "gps_coverage": 0.253,
+          "support_coverage": 0.2465,
+          "ess": 313.66,
+          "leverage_max_d2": 301.881,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "19": {
+          "gps_coverage": 0.2455,
+          "support_coverage": 0.2175,
+          "ess": 264.49,
+          "leverage_max_d2": 564.079,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "20": {
+          "gps_coverage": 0.2605,
+          "support_coverage": 0.251,
+          "ess": 346.58,
+          "leverage_max_d2": 469.819,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "21": {
+          "gps_coverage": 0.2405,
+          "support_coverage": 0.224,
+          "ess": 282.81,
+          "leverage_max_d2": 513.806,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "22": {
+          "gps_coverage": 0.253,
+          "support_coverage": 0.2495,
+          "ess": 334.97,
+          "leverage_max_d2": 327.951,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "23": {
+          "gps_coverage": 0.245,
+          "support_coverage": 0.224,
+          "ess": 254.5,
+          "leverage_max_d2": 520.835,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "24": {
+          "gps_coverage": 0.2595,
+          "support_coverage": 0.241,
+          "ess": 306.57,
+          "leverage_max_d2": 572.106,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "25": {
+          "gps_coverage": 0.241,
+          "support_coverage": 0.236,
+          "ess": 326.09,
+          "leverage_max_d2": 351.787,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "26": {
+          "gps_coverage": 0.253,
+          "support_coverage": 0.2445,
+          "ess": 329.34,
+          "leverage_max_d2": 327.84,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "27": {
+          "gps_coverage": 0.2455,
+          "support_coverage": 0.242,
+          "ess": 332.21,
+          "leverage_max_d2": 328.903,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "28": {
+          "gps_coverage": 0.26,
+          "support_coverage": 0.2415,
+          "ess": 313.24,
+          "leverage_max_d2": 550.693,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "29": {
+          "gps_coverage": 0.241,
+          "support_coverage": 0.234,
+          "ess": 323.52,
+          "leverage_max_d2": 388.181,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "30": {
+          "gps_coverage": 0.253,
+          "support_coverage": 0.2465,
+          "ess": 318.96,
+          "leverage_max_d2": 347.822,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "31": {
+          "gps_coverage": 0.2455,
+          "support_coverage": 0.2395,
+          "ess": 334.08,
+          "leverage_max_d2": 383.105,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "32": {
+          "gps_coverage": 0.259,
+          "support_coverage": 0.242,
+          "ess": 316.44,
+          "leverage_max_d2": 556.204,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "33": {
+          "gps_coverage": 0.24,
+          "support_coverage": 0.216,
+          "ess": 262.36,
+          "leverage_max_d2": 613.016,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "34": {
+          "gps_coverage": 0.2525,
+          "support_coverage": 0.2385,
+          "ess": 314.62,
+          "leverage_max_d2": 346.068,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "35": {
+          "gps_coverage": 0.2455,
+          "support_coverage": 0.2425,
+          "ess": 342.75,
+          "leverage_max_d2": 336.82,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "36": {
+          "gps_coverage": 0.26,
+          "support_coverage": 0.245,
+          "ess": 320.13,
+          "leverage_max_d2": 574.684,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "37": {
+          "gps_coverage": 0.241,
+          "support_coverage": 0.2325,
+          "ess": 316.03,
+          "leverage_max_d2": 394.86,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "38": {
+          "gps_coverage": 0.253,
+          "support_coverage": 0.249,
+          "ess": 339.63,
+          "leverage_max_d2": 294.211,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "39": {
+          "gps_coverage": 0.2455,
+          "support_coverage": 0.2355,
+          "ess": 294.64,
+          "leverage_max_d2": 451.52,
+          "w_median": 0.0,
+          "passed": false
+        }
+      }
+    }
+  ],
+  "pipeline_validated": true
+}

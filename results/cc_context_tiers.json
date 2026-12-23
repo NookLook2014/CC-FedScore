@@ -1,0 +1,112 @@
+{
+  "artifact": "cc_context_tiers",
+  "status": "exploratory (does NOT modify frozen G3/K1/K2/M1)",
+  "tier_table": {
+    "grade_abs_mean": {
+      "tier": "A",
+      "role": "road slope (|Gradient|, direction-mixed)",
+      "exogeneity": "relatively exogenous",
+      "risk": "abs() mixes up/down hill",
+      "note": "Direction split requires raw signed Gradient (not in trip_metrics). For A-tier re-scoring we use Speed Limit (cleanest A-tier) as primary context and keep grade_abs_mean as secondary A-tier with the caveat noted."
+    },
+    "congestion_frac": {
+      "tier": "B",
+      "role": "low-speed fraction (< 15 km/h)",
+      "exogeneity": "confounded (speed-derived)",
+      "risk": "same speed source as idle/speed_cv"
+    },
+    "load_mean": {
+      "tier": "C",
+      "role": "engine load mean",
+      "exogeneity": "behaviour consequence",
+      "risk": "accel/throttle dependent"
+    }
+  },
+  "coverage_frozen": {
+    "grade_abs_mean": {
+      "nonnull_frac": 1.0,
+      "n_unique": 31213,
+      "tier": "A"
+    },
+    "congestion_frac": {
+      "nonnull_frac": 1.0,
+      "n_unique": 22341,
+      "tier": "B"
+    },
+    "load_mean": {
+      "nonnull_frac": 0.7502162144847689,
+      "n_unique": 23418,
+      "tier": "C"
+    }
+  },
+  "speed_limit": {
+    "n_trips_with_limit": 32551,
+    "limit_median": 56.0,
+    "limit_range": [
+      24.0,
+      113.0
+    ]
+  },
+  "a_tier_rescore": {
+    "A_limit": {
+      "edges": [
+        -0.2561376076676394,
+        0.2883521159487421
+      ],
+      "n_empty_bins": 0,
+      "bin_sizes": [
+        20034,
+        3234,
+        7951
+      ],
+      "rho_global": -0.20549735901349903,
+      "rho_within_bin": -0.22525034077613948,
+      "delta_rho": -0.019752981762640454
+    },
+    "B_congestion": {
+      "edges": [
+        -0.5460732149811444,
+        0.27041539664002934
+      ],
+      "n_empty_bins": 0,
+      "bin_sizes": [
+        10407,
+        10406,
+        10406
+      ],
+      "rho_global": -0.20549735901349903,
+      "rho_within_bin": -0.2044892585794402,
+      "delta_rho": 0.0010081004340588284
+    },
+    "A_grade": {
+      "edges": [
+        -0.3685153972166039,
+        0.16911423028860995
+      ],
+      "n_empty_bins": 0,
+      "bin_sizes": [
+        10407,
+        10406,
+        10406
+      ],
+      "rho_global": -0.20549735901349903,
+      "rho_within_bin": -0.20530127254163902,
+      "delta_rho": 0.0001960864718600075
+    },
+    "C_load": {
+      "edges": [
+        -0.24877177467594952,
+        0.16881164857882158
+      ],
+      "n_empty_bins": 0,
+      "bin_sizes": [
+        7807,
+        7807,
+        15605
+      ],
+      "rho_global": -0.20549735901349903,
+      "rho_within_bin": -0.20813710092267496,
+      "delta_rho": -0.00263974190917593
+    }
+  }
+}

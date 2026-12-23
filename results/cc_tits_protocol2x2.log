@@ -1,0 +1,47 @@
+============================================================================================================
+ E-2x2 information-protocol factorial (kappa=5, 30 reps)
+============================================================================================================
+
+[grade]  MSE x1e4:  hardA hardB | sasA sasC sasD sasB
+  tau=0.05     9.046    9.261 |    5.470    9.512    5.672    9.716
+  tau=0.1      3.845    3.969 |    2.807    3.738    2.909    3.840
+  tau=0.2      2.332    2.408 |    2.103    2.526    2.172    2.601
+  tau=0.5      0.530    0.547 |    0.543    0.587    0.560    0.604
+  paired p at tau=0.05:
+    sas_A_vs_sas_C         p=1.86e-09  diff=4.042
+    sas_A_vs_sas_D         p=7.06e-05  diff=0.202
+    sas_C_vs_sas_B         p=0.00322  diff=0.203
+    sas_D_vs_sas_B         p=1.86e-09  diff=4.044
+    sas_B_vs_hard_A        p=0.213  diff=-0.670
+    sas_B_vs_hard_B        p=0.371  diff=-0.455
+    sas_A_vs_sas_B         p=1.86e-09  diff=4.245
+
+[congestion]  MSE x1e4:  hardA hardB | sasA sasC sasD sasB
+  tau=0.05     9.701    9.769 |   29.206   35.021   29.336   35.091
+  tau=0.1      3.595    3.698 |   14.818   15.883   14.853   15.911
+  tau=0.2      2.016    2.034 |    7.212    7.778    7.199    7.762
+  tau=0.5      0.373    0.385 |    1.720    1.756    1.727    1.763
+  paired p at tau=0.05:
+    sas_A_vs_sas_C         p=0.000256  diff=5.815
+    sas_A_vs_sas_D         p=0.0364  diff=0.130
+    sas_C_vs_sas_B         p=0.349  diff=0.070
+    sas_D_vs_sas_B         p=0.000256  diff=5.755
+    sas_B_vs_hard_A        p=1.86e-09  diff=-25.390
+    sas_B_vs_hard_B        p=1.86e-09  diff=-25.322
+    sas_A_vs_sas_B         p=0.000111  diff=5.885
+
+[load]  MSE x1e4:  hardA hardB | sasA sasC sasD sasB
+  tau=0.05    13.281   13.533 |    6.421   10.957    6.661   11.279
+  tau=0.1      7.945    8.108 |    5.123    8.200    5.263    8.370
+  tau=0.2      3.203    3.248 |    2.487    3.030    2.529    3.076
+  tau=0.5      0.738    0.751 |    0.727    0.796    0.740    0.809
+  paired p at tau=0.05:
+    sas_A_vs_sas_C         p=1.86e-09  diff=4.537
+    sas_A_vs_sas_D         p=3.05e-05  diff=0.240
+    sas_C_vs_sas_B         p=0.000313  diff=0.322
+    sas_D_vs_sas_B         p=1.86e-09  diff=4.619
+    sas_B_vs_hard_A        p=0.67  diff=2.002
+    sas_B_vs_hard_B        p=0.393  diff=2.253
+    sas_A_vs_sas_B         p=1.86e-09  diff=4.859
+
+wrote: /mnt/d/github/counterfactual-driving-fairness/results/cc_tits_protocol2x2.json

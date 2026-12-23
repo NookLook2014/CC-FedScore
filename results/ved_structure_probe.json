@@ -1,0 +1,937 @@
+{
+  "artifact": "ved_structure_probe",
+  "purpose": "post-download structure probe; NOT an A1 verdict",
+  "raw_dir": "/mnt/d/github/counterfactual-driving-fairness/data/raw",
+  "dynamic_csv": {
+    "VED_171101_week.csv": {
+      "rows": 489414,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_171108_week.csv": {
+      "rows": 535198,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_171115_week.csv": {
+      "rows": 602092,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_171122_week.csv": {
+      "rows": 474329,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_171129_week.csv": {
+      "rows": 531856,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_171206_week.csv": {
+      "rows": 589154,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_171213_week.csv": {
+      "rows": 670084,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_171220_week.csv": {
+      "rows": 539468,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_171227_week.csv": {
+      "rows": 311927,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180103_week.csv": {
+      "rows": 393498,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180110_week.csv": {
+      "rows": 550780,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180117_week.csv": {
+      "rows": 526771,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180124_week.csv": {
+      "rows": 456757,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180131_week.csv": {
+      "rows": 479522,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180207_week.csv": {
+      "rows": 419846,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180214_week.csv": {
+      "rows": 389642,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180221_week.csv": {
+      "rows": 285924,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180228_week.csv": {
+      "rows": 402041,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180307_week.csv": {
+      "rows": 398405,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180314_week.csv": {
+      "rows": 420510,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180321_week.csv": {
+      "rows": 402133,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180328_week.csv": {
+      "rows": 367606,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180404_week.csv": {
+      "rows": 461047,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180411_week.csv": {
+      "rows": 434636,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180418_week.csv": {
+      "rows": 486657,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180425_week.csv": {
+      "rows": 451633,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180502_week.csv": {
+      "rows": 426242,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180509_week.csv": {
+      "rows": 421647,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180516_week.csv": {
+      "rows": 465975,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180523_week.csv": {
+      "rows": 437321,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180530_week.csv": {
+      "rows": 416659,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180606_week.csv": {
+      "rows": 432177,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180613_week.csv": {
+      "rows": 384455,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180620_week.csv": {
+      "rows": 433660,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180627_week.csv": {
+      "rows": 410853,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180704_week.csv": {
+      "rows": 330147,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180711_week.csv": {
+      "rows": 393911,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180718_week.csv": {
+      "rows": 399092,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180725_week.csv": {
+      "rows": 333913,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180801_week.csv": {
+      "rows": 358812,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180808_week.csv": {
+      "rows": 359952,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180815_week.csv": {
+      "rows": 299642,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180822_week.csv": {
+      "rows": 300557,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180829_week.csv": {
+      "rows": 341372,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180905_week.csv": {
+      "rows": 323481,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180912_week.csv": {
+      "rows": 351253,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180919_week.csv": {
+      "rows": 376531,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_180926_week.csv": {
+      "rows": 382985,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_181003_week.csv": {
+      "rows": 348442,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_181010_week.csv": {
+      "rows": 317933,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_181017_week.csv": {
+      "rows": 386404,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_181024_week.csv": {
+      "rows": 442505,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_181031_week.csv": {
+      "rows": 371630,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "VED_181107_week.csv": {
+      "rows": 118327,
+      "columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    },
+    "_summary": {
+      "n_files": 54,
+      "total_rows": 22436808,
+      "vehid_nunique": 384,
+      "first_file_columns": [
+        "DayNum",
+        "VehId",
+        "Trip",
+        "Timestamp(ms)",
+        "Latitude[deg]",
+        "Longitude[deg]",
+        "Vehicle Speed[km/h]",
+        "MAF[g/sec]",
+        "Engine RPM[RPM]",
+        "Absolute Load[%]",
+        "Fuel Rate[L/hr]"
+      ]
+    }
+  },
+  "static_xlsx": {
+    "VED_Static_Data_ICE_HEV.xlsx": {
+      "sheets": [
+        "Sheet1"
+      ],
+      "rows": 357,
+      "columns": [
+        "VehId",
+        "Vehicle Type",
+        "Vehicle Class",
+        "Engine Configuration & Displacement",
+        "Transmission",
+        "Drive Wheels",
+        "Generalized_Weight"
+      ],
+      "has_generalized_weight": true,
+      "vehid_nunique": 357
+    },
+    "VED_Static_Data_PHEV_EV.xlsx": {
+      "sheets": [
+        "Sheet1"
+      ],
+      "rows": 27,
+      "columns": [
+        "VehId",
+        "EngineType",
+        "Vehicle Class",
+        "Engine Configuration & Displacement",
+        "Transmission",
+        "Drive Wheels",
+        "Generalized_Weight"
+      ],
+      "has_generalized_weight": true,
+      "vehid_nunique": 27
+    }
+  },
+  "context_proxy_availability": {
+    "grade_or_elevation": [],
+    "congestion_speed": [
+      "Vehicle Speed[km/h]"
+    ],
+    "load": [
+      "Absolute Load[%]"
+    ]
+  },
+  "warnings": [
+    "raw VED has NO grade/elevation column; A1 context Z cannot include grade without eVED enrichment or DEM inversion. Do not treat proxies as ground truth."
+  ]
+}

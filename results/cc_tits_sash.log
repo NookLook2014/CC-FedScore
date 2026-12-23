@@ -1,0 +1,41 @@
+==========================================================================================================
+ E-SASH historical-conditional shrinkage target (kappa=5, 30 reps)
+==========================================================================================================
+
+[grade] frozen historical conditional = 4.408
+  tau        cur_hard        sas_g        sas_h  sas_fullref
+  0.05        12.1778       6.1189       4.8366       5.7684
+  0.1          6.8440       4.7131       3.7122       4.5233
+  0.2          3.8255       3.0284       3.0015       2.9281
+  0.5          0.9516       0.9127       0.9396       0.8769
+  paired p (sas_h vs sas_g / cur_hard / frozen_cond):
+    tau=0.05  {'sas_h_vs_sas_g': '0.0732', 'sas_h_vs_current_hard': '3.73e-09', 'sas_h_vs_frozen_historical_conditional': '0.871', 'sas_h_vs_sas_fullref': '0.253', 'sas_g_vs_current_hard': '1.02e-07'}
+    tau=0.1   {'sas_h_vs_sas_g': '0.0234', 'sas_h_vs_current_hard': '3.73e-09', 'sas_h_vs_frozen_historical_conditional': '0.00466', 'sas_h_vs_sas_fullref': '0.0961', 'sas_g_vs_current_hard': '2.08e-05'}
+    tau=0.2   {'sas_h_vs_sas_g': '0.67', 'sas_h_vs_current_hard': '5.14e-06', 'sas_h_vs_frozen_historical_conditional': '0.00046', 'sas_h_vs_sas_fullref': '0.289', 'sas_g_vs_current_hard': '0.000418'}
+    tau=0.5   {'sas_h_vs_sas_g': '0.641', 'sas_h_vs_current_hard': '0.777', 'sas_h_vs_frozen_historical_conditional': '1.86e-09', 'sas_h_vs_sas_fullref': '0.184', 'sas_g_vs_current_hard': '0.792'}
+
+[congestion] frozen historical conditional = 2.822
+  tau        cur_hard        sas_g        sas_h  sas_fullref
+  0.05        15.4238      39.3201       5.4836      37.9075
+  0.1          5.5718      19.5687       3.2818      18.3415
+  0.2          3.3223       8.3780       2.5476       7.8462
+  0.5          1.0213       2.1874       0.9557       2.0331
+  paired p (sas_h vs sas_g / cur_hard / frozen_cond):
+    tau=0.05  {'sas_h_vs_sas_g': '1.86e-09', 'sas_h_vs_current_hard': '1.86e-09', 'sas_h_vs_frozen_historical_conditional': '0.000345', 'sas_h_vs_sas_fullref': '1.86e-09', 'sas_g_vs_current_hard': '1.86e-08'}
+    tau=0.1   {'sas_h_vs_sas_g': '1.86e-09', 'sas_h_vs_current_hard': '1.86e-09', 'sas_h_vs_frozen_historical_conditional': '0.271', 'sas_h_vs_sas_fullref': '1.86e-09', 'sas_g_vs_current_hard': '1.86e-09'}
+    tau=0.2   {'sas_h_vs_sas_g': '5.59e-09', 'sas_h_vs_current_hard': '3.15e-07', 'sas_h_vs_frozen_historical_conditional': '0.0473', 'sas_h_vs_sas_fullref': '5.59e-09', 'sas_g_vs_current_hard': '3.15e-07'}
+    tau=0.5   {'sas_h_vs_sas_g': '2.05e-07', 'sas_h_vs_current_hard': '0.00814', 'sas_h_vs_frozen_historical_conditional': '1.86e-09', 'sas_h_vs_sas_fullref': '8.33e-07', 'sas_g_vs_current_hard': '8.33e-07'}
+
+[load] frozen historical conditional = 2.233
+  tau        cur_hard        sas_g        sas_h  sas_fullref
+  0.05        16.7341       7.5482       4.7897       7.4550
+  0.1          9.2418       5.3590       4.1814       5.2994
+  0.2          4.3111       3.5243       2.6992       3.5102
+  0.5          1.3272       1.3470       1.1784       1.3334
+  paired p (sas_h vs sas_g / cur_hard / frozen_cond):
+    tau=0.05  {'sas_h_vs_sas_g': '9.98e-07', 'sas_h_vs_current_hard': '1.86e-09', 'sas_h_vs_frozen_historical_conditional': '3.9e-05', 'sas_h_vs_sas_fullref': '2.76e-06', 'sas_g_vs_current_hard': '9.31e-09'}
+    tau=0.1   {'sas_h_vs_sas_g': '0.00619', 'sas_h_vs_current_hard': '1.86e-09', 'sas_h_vs_frozen_historical_conditional': '0.00113', 'sas_h_vs_sas_fullref': '0.0113', 'sas_g_vs_current_hard': '4.42e-06'}
+    tau=0.2   {'sas_h_vs_sas_g': '0.000123', 'sas_h_vs_current_hard': '3.73e-09', 'sas_h_vs_frozen_historical_conditional': '0.641', 'sas_h_vs_sas_fullref': '0.000153', 'sas_g_vs_current_hard': '0.00046'}
+    tau=0.5   {'sas_h_vs_sas_g': '0.0145', 'sas_h_vs_current_hard': '3.79e-06', 'sas_h_vs_frozen_historical_conditional': '3.86e-07', 'sas_h_vs_sas_fullref': '0.0197', 'sas_g_vs_current_hard': '0.404'}
+
+wrote: /mnt/d/github/counterfactual-driving-fairness/results/cc_tits_sash.json

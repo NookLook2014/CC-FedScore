@@ -1,0 +1,82 @@
+{
+  "artifact": "audit_c2_by_powertrain_correct_alignment",
+  "note": "正确对齐(保序过滤子集)，修正 eco_validate iloc[:n] 对齐bug",
+  "groups": {
+    "E0_ALL": {
+      "n_drivers": 265,
+      "n_vehicles": 265,
+      "ekm": {
+        "rho": -0.445015,
+        "neg_rho": 0.445015,
+        "p": 2.7099747441045806e-14,
+        "n": 265
+      },
+      "emean": {
+        "rho": -0.438838,
+        "neg_rho": 0.438838,
+        "p": 8.099874248058328e-12,
+        "n": 221
+      }
+    },
+    "E1_ICE": {
+      "n_drivers": 167,
+      "n_vehicles": 167,
+      "ekm": {
+        "rho": -0.418238,
+        "neg_rho": 0.418238,
+        "p": 1.8637924077285295e-08,
+        "n": 167
+      },
+      "emean": {
+        "rho": -0.111883,
+        "neg_rho": 0.111883,
+        "p": 0.21415158619285932,
+        "n": 125
+      }
+    },
+    "E2_HEV": {
+      "n_drivers": 77,
+      "n_vehicles": 77,
+      "ekm": {
+        "rho": -0.387221,
+        "neg_rho": 0.387221,
+        "p": 0.0005032039955858344,
+        "n": 77
+      },
+      "emean": {
+        "rho": -0.175619,
+        "neg_rho": 0.175619,
+        "p": 0.13178554036617976,
+        "n": 75
+      }
+    },
+    "E3_PHEV": {
+      "n_drivers": 19,
+      "n_vehicles": 19,
+      "ekm": {
+        "rho": 0.1,
+        "neg_rho": -0.1,
+        "p": 0.6837719442525738,
+        "n": 19
+      },
+      "emean": {
+        "rho": 0.131579,
+        "neg_rho": -0.131579,
+        "p": 0.5913047122717006,
+        "n": 19
+      }
+    },
+    "E4_EV": {
+      "n_drivers": 2,
+      "n_vehicles": 2,
+      "ekm": {
+        "rho": null,
+        "note": "n<3"
+      },
+      "emean": {
+        "rho": null,
+        "note": "n<3"
+      }
+    }
+  }
+}

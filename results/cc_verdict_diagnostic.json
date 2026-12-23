@@ -1,0 +1,314 @@
+{
+  "artifact": "cc_verdict_diagnostic",
+  "purpose": "post-verdict interpretation aid; does NOT recompute or alter any verdict",
+  "sources": {
+    "cc": {
+      "path": "/mnt/d/github/counterfactual-driving-fairness/results/cc_support_killtest_full.json",
+      "sha256": "ffe3cdbb8542482f731c7495efb76973e49607a89237514e5da07549654bd15a"
+    },
+    "a1": {
+      "path": "/mnt/d/github/counterfactual-driving-fairness/results/a1_real_diagnostic_full.json",
+      "sha256": "205a31b6a137fefedef6dfee343698564dd25de8517676ef32497688e0a97830"
+    }
+  },
+  "verdict_restated": {
+    "k1_verdict": "PASS",
+    "k2_verdict": "KILL",
+    "claim_level": "LEVEL_B_GROUP (conditional federated score + group-level standardization; individual counterfactual fairness NOT identifiable, report as negative result)",
+    "n_drivers_evaluated": 265,
+    "n_files": 54
+  },
+  "k1_summary": {
+    "grade": {
+      "bin_sizes": [
+        10407,
+        10406,
+        10406
+      ],
+      "bin_drivers": [
+        264,
+        265,
+        263
+      ]
+    },
+    "congestion": {
+      "bin_sizes": [
+        10407,
+        10406,
+        10406
+      ],
+      "bin_drivers": [
+        263,
+        265,
+        264
+      ]
+    },
+    "load": {
+      "bin_sizes": [
+        10407,
+        10406,
+        10406
+      ],
+      "bin_drivers": [
+        202,
+        259,
+        204
+      ]
+    }
+  },
+  "k1_combination_sensitivity": {
+    "n_bins": 27,
+    "sizes": [
+      375,
+      723,
+      1028,
+      667,
+      1183,
+      1259,
+      2079,
+      1708,
+      1385,
+      801,
+      918,
+      1507,
+      1057,
+      1218,
+      1429,
+      1198,
+      1341,
+      937,
+      2078,
+      1330,
+      1647,
+      1521,
+      1171,
+      901,
+      631,
+      814,
+      313
+    ],
+    "n_empty": 0,
+    "min": 313,
+    "max": 2079
+  },
+  "k2_decomposition": {
+    "grade": {
+      "n_drivers": 265,
+      "n_pass": 147,
+      "n_fail": 118,
+      "pass_fraction_recomputed": 0.5547,
+      "pass_fraction_reported": 0.5547,
+      "leverage_boom_partition": {
+        "n": 59,
+        "all_failed": true,
+        "w_median_zero": 59,
+        "min_d2": 545388.0,
+        "max_d2": 545420.9,
+        "driver_ids": [
+          "10",
+          "11",
+          "128",
+          "174",
+          "180",
+          "181",
+          "196",
+          "203",
+          "205",
+          "213",
+          "218",
+          "228",
+          "235",
+          "237",
+          "249",
+          "251",
+          "252",
+          "259",
+          "266",
+          "269",
+          "282",
+          "286",
+          "301",
+          "303",
+          "371",
+          "388",
+          "394",
+          "398",
+          "406",
+          "409",
+          "417",
+          "431",
+          "435",
+          "443",
+          "453",
+          "455",
+          "457",
+          "460",
+          "464",
+          "470",
+          "482",
+          "489",
+          "492",
+          "501",
+          "506",
+          "534",
+          "536",
+          "537",
+          "540",
+          "542",
+          "550",
+          "554",
+          "560",
+          "561",
+          "569",
+          "598",
+          "603",
+          "607",
+          "609"
+        ]
+      },
+      "rest_partition": {
+        "n": 59,
+        "counts_non_exclusive": {
+          "ess_lt_100": 40,
+          "gps_lt_0_60": 28,
+          "support_lt_0_60": 30,
+          "w_median_zero": 0
+        }
+      }
+    },
+    "congestion": {
+      "n_drivers": 265,
+      "n_pass": 166,
+      "n_fail": 99,
+      "pass_fraction_recomputed": 0.6264,
+      "pass_fraction_reported": 0.6264,
+      "leverage_boom_partition": {
+        "n": 59,
+        "all_failed": true,
+        "w_median_zero": 59,
+        "min_d2": 1402429.5,
+        "max_d2": 1402437.5,
+        "driver_ids": [
+          "10",
+          "11",
+          "128",
+          "174",
+          "180",
+          "181",
+          "196",
+          "203",
+          "205",
+          "213",
+          "218",
+          "228",
+          "235",
+          "237",
+          "249",
+          "251",
+          "252",
+          "259",
+          "266",
+          "269",
+          "282",
+          "286",
+          "301",
+          "303",
+          "371",
+          "388",
+          "394",
+          "398",
+          "406",
+          "409",
+          "417",
+          "431",
+          "435",
+          "443",
+          "453",
+          "455",
+          "457",
+          "460",
+          "464",
+          "470",
+          "482",
+          "489",
+          "492",
+          "501",
+          "506",
+          "534",
+          "536",
+          "537",
+          "540",
+          "542",
+          "550",
+          "554",
+          "560",
+          "561",
+          "569",
+          "598",
+          "603",
+          "607",
+          "609"
+        ]
+      },
+      "rest_partition": {
+        "n": 40,
+        "counts_non_exclusive": {
+          "ess_lt_100": 24,
+          "gps_lt_0_60": 20,
+          "support_lt_0_60": 20,
+          "w_median_zero": 0
+        }
+      }
+    },
+    "load": {
+      "n_drivers": 265,
+      "n_pass": 139,
+      "n_fail": 126,
+      "pass_fraction_recomputed": 0.5245,
+      "pass_fraction_reported": 0.5245,
+      "leverage_boom_partition": {
+        "n": 0,
+        "all_failed": true,
+        "w_median_zero": 0,
+        "min_d2": null,
+        "max_d2": null,
+        "driver_ids": []
+      },
+      "rest_partition": {
+        "n": 126,
+        "counts_non_exclusive": {
+          "ess_lt_100": 55,
+          "gps_lt_0_60": 88,
+          "support_lt_0_60": 89,
+          "w_median_zero": 65
+        }
+      }
+    }
+  },
+  "boom_cross_dimension": {
+    "note": "if the SAME drivers explode across dimensions, the failure is a discretization artefact rather than purely data-level",
+    "identical_sets": false,
+    "pairwise_jaccard": {
+      "grade__congestion": 1.0,
+      "grade__load": 0.0,
+      "congestion__load": 0.0
+    },
+    "n_common_all_dims": 0
+  },
+  "a1_comparison": {
+    "a1_pass_fraction": 0.5094,
+    "a1_verdict": "KILL",
+    "k2_pass_fraction_range": [
+      0.5547,
+      0.6264,
+      0.5245
+    ],
+    "note": "A1 on continuous z vs K2 on dimension-wise tertile-discretized z; discretization only partially improves overlap."
+  },
+  "caveats": [
+    "DISPLAY_LEVERAGE_THRESHOLD=1e5 is a presentation grouping cut, NOT a frozen criterion",
+    "rest_partition counts are non-exclusive (one driver can violate several conditions)",
+    "K2 KILL reflects BOTH data-level lack of cross-context support AND discretization-induced estimation artefacts (near-singular covariance after bin-centre replacement); do not attribute it to data alone",
+    "no verdict, threshold, bin count or frozen constant was changed by this script"
+  ]
+}

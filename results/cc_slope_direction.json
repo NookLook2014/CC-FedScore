@@ -1,0 +1,23 @@
+{
+  "artifact": "slope_direction_split",
+  "status": "exploratory (additive; frozen grade_abs_mean unchanged)",
+  "n_trips": 32552,
+  "covariates": {
+    "grade_up_mean": {
+      "nonzero_frac": 0.9980953551241091,
+      "nonnull_frac": 1.0,
+      "median_nonzero": 0.00038367445397440405
+    },
+    "grade_dn_mean": {
+      "nonzero_frac": 0.9975116736298845,
+      "nonnull_frac": 1.0,
+      "median_nonzero": 0.0003703425344147451
+    },
+    "grade_signed_mean": {
+      "nonnull_frac": 1.0,
+      "pos_frac": 0.530842958957975,
+      "neg_frac": 0.46894200049152124,
+      "zero_frac": 0.0002150405505038093
+    }
+  }
+}

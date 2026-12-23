@@ -1,0 +1,29 @@
+========================================================================================================
+ E-IMB v2 controlled contribution imbalance (K=40, N_eff=4000, 20 reps)
+========================================================================================================
+
+[grade] scale-matched kappa: {'trip_count': 520.3, 'client_count': 13.2, 'sas': 7.0}
+  level        Keff/K    N_eff maxshare     hard  fixed.5     trip   client      sas
+  balanced      0.746     4000    0.059    2.600    3.450    2.580    2.167    2.146
+  mild          0.541     4000    0.103    3.886    4.055    3.860    3.305    3.145
+  moderate      0.317     4000    0.188    6.312    4.704    6.266    5.196    4.335
+  severe        0.172     4000    0.303   14.126    7.367   14.035   11.652    7.368
+  dominant      0.071     4000    0.556   34.985   11.836   34.713   27.893    9.464
+
+[congestion] scale-matched kappa: {'trip_count': 520.3, 'client_count': 13.2, 'sas': 8.01}
+  level        Keff/K    N_eff maxshare     hard  fixed.5     trip   client      sas
+  balanced      0.794     4000    0.055    2.691   36.902    2.684    5.923    8.008
+  mild          0.548     4000    0.107    3.472   37.552    3.459    6.623   12.186
+  moderate      0.356     4000    0.158    8.200   37.298    8.102    9.311   19.037
+  severe        0.195     4000    0.268   10.769   38.343   10.652   11.232   31.029
+  dominant      0.082     4000    0.493   27.170   43.363   26.913   24.063   52.161
+
+[load] scale-matched kappa: {'trip_count': 520.3, 'client_count': 10.2, 'sas': 5.36}
+  level        Keff/K    N_eff maxshare     hard  fixed.5     trip   client      sas
+  balanced      0.615     4000    0.081    3.655    4.334    3.646    3.402    3.565
+  mild          0.445     4000    0.157    6.992    4.990    6.953    5.837    5.223
+  moderate      0.305     4000    0.229    7.735    5.435    7.696    6.457    5.552
+  severe        0.171     4000    0.345   17.554    8.272   17.402   14.223    8.368
+  dominant      0.086     4000    0.546   44.627   17.006   44.212   35.381   12.679
+
+wrote: /mnt/d/github/counterfactual-driving-fairness/results/cc_tits_imbalance.json

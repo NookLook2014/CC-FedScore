@@ -1,0 +1,229 @@
+{
+  "artifact": "cc_tits_external",
+  "mode": "EXPLORATORY / TITS-EXTENSION (external associational validity)",
+  "n_trips": 31219,
+  "n_clients": 265,
+  "n_finite_energy": 31210,
+  "truth": "energy_per_km (distance-normalized energy), NOT a score feature",
+  "interpretation": "associational validity only; NOT a ground-truth label of driving quality",
+  "kappa": 5.0,
+  "tau_low": 0.05,
+  "scores": {
+    "grade__global": {
+      "spearman_trip": -0.20595089076439327,
+      "spearman_trip_p": 4.230665298334303e-296,
+      "spearman_vehicle": -0.4456866130639625,
+      "spearman_vehicle_p": 2.453147004046063e-14,
+      "n_vehicles_vehicle_level": 265,
+      "fe_beta_score": -0.02773054028975441,
+      "fe_se_score": 0.0050423175279431165,
+      "fe_t_score": -5.4995624801650225,
+      "fe_p_score": 3.8374244262175545e-08,
+      "fe_partial_r2": 0.029715841583798697,
+      "fe_beta_contexts": [
+        0.007075136771450415,
+        -0.004088570281870145,
+        0.017031824853162823
+      ],
+      "auc_top10pct_high_energy": 0.6132432489128111
+    },
+    "grade__hard": {
+      "spearman_trip": -0.19942938140500782,
+      "spearman_trip_p": 2.107319510771419e-277,
+      "spearman_vehicle": -0.4449701706975602,
+      "spearman_vehicle_p": 2.728062641786232e-14,
+      "n_vehicles_vehicle_level": 265,
+      "fe_beta_score": -0.030335617764403133,
+      "fe_se_score": 0.004828306478281896,
+      "fe_t_score": -6.2828691386628295,
+      "fe_p_score": 3.368008607962618e-10,
+      "fe_partial_r2": 0.030004894677973182,
+      "fe_beta_contexts": [
+        0.006557428710699242,
+        -0.004286230482487824,
+        0.017043056529488378
+      ],
+      "auc_top10pct_high_energy": 0.5968864312363472
+    },
+    "grade__sas": {
+      "spearman_trip": -0.1999640985750636,
+      "spearman_trip_p": 6.534332841564247e-279,
+      "spearman_vehicle": -0.44635393534029133,
+      "spearman_vehicle_p": 2.221560102541026e-14,
+      "n_vehicles_vehicle_level": 265,
+      "fe_beta_score": -0.030388498182044026,
+      "fe_se_score": 0.004840478890087258,
+      "fe_t_score": -6.2779941555527,
+      "fe_p_score": 3.4751573974522967e-10,
+      "fe_partial_r2": 0.030002977444771872,
+      "fe_beta_contexts": [
+        0.006577643835365393,
+        -0.004290742052931635,
+        0.01704195989216659
+      ],
+      "auc_top10pct_high_energy": 0.5976334616992866
+    },
+    "grade__sas_tau005": {
+      "spearman_trip": -0.20250262391410007,
+      "spearman_trip_p": 3.925720941041674e-286,
+      "spearman_vehicle": -0.44098207180546634,
+      "spearman_vehicle_p": 4.905372170430028e-14,
+      "n_vehicles_vehicle_level": 265,
+      "fe_beta_score": -0.027736133635103095,
+      "fe_se_score": 0.004755852514761887,
+      "fe_t_score": -5.832000371965228,
+      "fe_p_score": 5.531074245308225e-09,
+      "fe_partial_r2": 0.02983384315386506,
+      "fe_beta_contexts": [
+        0.007046415746701661,
+        -0.004222989153595045,
+        0.017031631477874735
+      ],
+      "auc_top10pct_high_energy": 0.6114791395943837
+    },
+    "congestion__global": {
+      "spearman_trip": -0.20595089076439327,
+      "spearman_trip_p": 4.230665298334303e-296,
+      "spearman_vehicle": -0.4456866130639625,
+      "spearman_vehicle_p": 2.453147004046063e-14,
+      "n_vehicles_vehicle_level": 265,
+      "fe_beta_score": -0.027730540289754423,
+      "fe_se_score": 0.0050423175279431165,
+      "fe_t_score": -5.499562480165025,
+      "fe_p_score": 3.8374244262175036e-08,
+      "fe_partial_r2": 0.029715841583798697,
+      "fe_beta_contexts": [
+        0.007075136771450414,
+        -0.0040885702818701485,
+        0.017031824853162823
+      ],
+      "auc_top10pct_high_energy": 0.6132432489128111
+    },
+    "congestion__hard": {
+      "spearman_trip": -0.18418513320342392,
+      "spearman_trip_p": 3.1932050032821023e-236,
+      "spearman_vehicle": -0.405797545180841,
+      "spearman_vehicle_p": 6.3025043235096345e-12,
+      "n_vehicles_vehicle_level": 265,
+      "fe_beta_score": -0.04211247181589303,
+      "fe_se_score": 0.00426231893371492,
+      "fe_t_score": -9.880178482840316,
+      "fe_p_score": 5.488083596220231e-23,
+      "fe_partial_r2": 0.03182195023474277,
+      "fe_beta_contexts": [
+        0.0072586136120181225,
+        -0.003115692562614376,
+        0.016931108534998688
+      ],
+      "auc_top10pct_high_energy": 0.6259346678405343
+    },
+    "congestion__sas": {
+      "spearman_trip": -0.18796991583379555,
+      "spearman_trip_p": 4.0533493864262565e-246,
+      "spearman_vehicle": -0.4107512416330658,
+      "spearman_vehicle_p": 3.2903855065936056e-12,
+      "n_vehicles_vehicle_level": 265,
+      "fe_beta_score": -0.04285957911230816,
+      "fe_se_score": 0.004341431895099722,
+      "fe_t_score": -9.87222191846077,
+      "fe_p_score": 5.939946773028874e-23,
+      "fe_partial_r2": 0.03181704792759288,
+      "fe_beta_contexts": [
+        0.007260461990121156,
+        -0.0032436625868869926,
+        0.01693056477037431
+      ],
+      "auc_top10pct_high_energy": 0.6271570035506104
+    },
+    "congestion__sas_tau005": {
+      "spearman_trip": -0.20859789079926194,
+      "spearman_trip_p": 7.093434148848005e-304,
+      "spearman_vehicle": -0.4379317788435934,
+      "spearman_vehicle_p": 7.644187530537e-14,
+      "n_vehicles_vehicle_level": 265,
+      "fe_beta_score": -0.04425204121457628,
+      "fe_se_score": 0.004956017357954457,
+      "fe_t_score": -8.928952023049579,
+      "fe_p_score": 4.5326715940184495e-19,
+      "fe_partial_r2": 0.031263536728346364,
+      "fe_beta_contexts": [
+        0.007210864518235424,
+        -0.00406498769170131,
+        0.016936526046542756
+      ],
+      "auc_top10pct_high_energy": 0.6298773355880788
+    },
+    "load__global": {
+      "spearman_trip": -0.20595089076439327,
+      "spearman_trip_p": 4.230665298334303e-296,
+      "spearman_vehicle": -0.4456866130639625,
+      "spearman_vehicle_p": 2.453147004046063e-14,
+      "n_vehicles_vehicle_level": 265,
+      "fe_beta_score": -0.02773054028975441,
+      "fe_se_score": 0.005042317527943118,
+      "fe_t_score": -5.499562480165021,
+      "fe_p_score": 3.837424426217596e-08,
+      "fe_partial_r2": 0.02971584158379892,
+      "fe_beta_contexts": [
+        0.007075136771450411,
+        -0.004088570281870143,
+        0.01703182485316282
+      ],
+      "auc_top10pct_high_energy": 0.6132432489128111
+    },
+    "load__hard": {
+      "spearman_trip": -0.1981809068131546,
+      "spearman_trip_p": 6.743661819123207e-274,
+      "spearman_vehicle": -0.47880648011306026,
+      "spearman_vehicle_p": 1.363811460232467e-16,
+      "n_vehicles_vehicle_level": 265,
+      "fe_beta_score": -0.025331471074787604,
+      "fe_se_score": 0.004819132583954656,
+      "fe_t_score": -5.256437882437383,
+      "fe_p_score": 1.4784562209059702e-07,
+      "fe_partial_r2": 0.02963390899943741,
+      "fe_beta_contexts": [
+        0.007069549016255005,
+        -0.0039592090081258,
+        0.01702507320274528
+      ],
+      "auc_top10pct_high_energy": 0.6183717843164075
+    },
+    "load__sas": {
+      "spearman_trip": -0.19888431428378014,
+      "spearman_trip_p": 7.193892902389063e-276,
+      "spearman_vehicle": -0.4761485015548015,
+      "spearman_vehicle_p": 2.112826513865005e-16,
+      "n_vehicles_vehicle_level": 265,
+      "fe_beta_score": -0.02548103537584448,
+      "fe_se_score": 0.004832313240005433,
+      "fe_t_score": -5.273051251084839,
+      "fe_p_score": 1.3507415008572084e-07,
+      "fe_partial_r2": 0.029639390205965066,
+      "fe_beta_contexts": [
+        0.007069821395715394,
+        -0.003967132780495753,
+        0.017025296505999203
+      ],
+      "auc_top10pct_high_energy": 0.6181834325778857
+    },
+    "load__sas_tau005": {
+      "spearman_trip": -0.20221442221384522,
+      "spearman_trip_p": 2.6225607065498062e-285,
+      "spearman_vehicle": -0.47592132113821106,
+      "spearman_vehicle_p": 2.1929881563698603e-16,
+      "n_vehicles_vehicle_level": 265,
+      "fe_beta_score": -0.030906060986548807,
+      "fe_se_score": 0.004908002383547008,
+      "fe_t_score": -6.2970753824722125,
+      "fe_p_score": 3.0738324714669567e-10,
+      "fe_partial_r2": 0.030010490153013047,
+      "fe_beta_contexts": [
+        0.00712207141671331,
+        -0.004274807236503395,
+        0.0169808401414733
+      ],
+      "auc_top10pct_high_energy": 0.6230611289111032
+    }
+  }
+}

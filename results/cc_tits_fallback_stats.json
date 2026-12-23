@@ -1,0 +1,221 @@
+{
+  "artifact": "cc_tits_fallback_stats",
+  "mode": "DESCRIPTIVE ONLY / TITS-ROUND2 (support diagnostics, NOT estimator inputs)",
+  "n_clients": 265,
+  "n_trips": 31219,
+  "d": 5,
+  "taus": [
+    0.05,
+    0.1,
+    0.2,
+    0.5
+  ],
+  "n_reps": 30,
+  "kappa": 5.0,
+  "descriptive_thresholds": {
+    "N_min": 200.0,
+    "K_min": 10.0
+  },
+  "estimator_rule": "a bin with no participating trips produces no conditional score and is excluded from the paired evaluation; all methods share the same conditional parameter set",
+  "boundary": "these thresholds are descriptive and do not affect any estimator",
+  "results": {
+    "grade": {
+      "dim": 0,
+      "n_eval_trips": 31219,
+      "by_tau": {
+        "0.05": {
+          "n_participating": 14,
+          "n_bins_per_rep": 3,
+          "n_records": 90,
+          "bin_pass_rate_N_and_K": 1.0,
+          "empty_bin_rate": 0.0,
+          "threshold_trigger_rate_below_N_min": 0.0,
+          "threshold_trigger_rate_below_K_min": 0.0,
+          "empty_bin_eval_trip_fraction": 0.0,
+          "N_b_median": 523.5,
+          "K_b_median": 14.0,
+          "K_eff_b_median": 7.9789407566951835,
+          "lambda_b_median": 0.614759311926148,
+          "n_empty_bins_total": 0
+        },
+        "0.1": {
+          "n_participating": 27,
+          "n_bins_per_rep": 3,
+          "n_records": 90,
+          "bin_pass_rate_N_and_K": 1.0,
+          "empty_bin_rate": 0.0,
+          "threshold_trigger_rate_below_N_min": 0.0,
+          "threshold_trigger_rate_below_K_min": 0.0,
+          "empty_bin_eval_trip_fraction": 0.0,
+          "N_b_median": 1049.0,
+          "K_b_median": 27.0,
+          "K_eff_b_median": 14.912142860715988,
+          "lambda_b_median": 0.7488846075256987,
+          "n_empty_bins_total": 0
+        },
+        "0.2": {
+          "n_participating": 53,
+          "n_bins_per_rep": 3,
+          "n_records": 90,
+          "bin_pass_rate_N_and_K": 1.0,
+          "empty_bin_rate": 0.0,
+          "threshold_trigger_rate_below_N_min": 0.0,
+          "threshold_trigger_rate_below_K_min": 0.0,
+          "empty_bin_eval_trip_fraction": 0.0,
+          "N_b_median": 2080.0,
+          "K_b_median": 53.0,
+          "K_eff_b_median": 28.50932000033887,
+          "lambda_b_median": 0.850783583772625,
+          "n_empty_bins_total": 0
+        },
+        "0.5": {
+          "n_participating": 133,
+          "n_bins_per_rep": 3,
+          "n_records": 90,
+          "bin_pass_rate_N_and_K": 1.0,
+          "empty_bin_rate": 0.0,
+          "threshold_trigger_rate_below_N_min": 0.0,
+          "threshold_trigger_rate_below_K_min": 0.0,
+          "empty_bin_eval_trip_fraction": 0.0,
+          "N_b_median": 5261.0,
+          "K_b_median": 133.0,
+          "K_eff_b_median": 70.4415293576397,
+          "lambda_b_median": 0.9337233143233573,
+          "n_empty_bins_total": 0
+        }
+      }
+    },
+    "congestion": {
+      "dim": 1,
+      "n_eval_trips": 31219,
+      "by_tau": {
+        "0.05": {
+          "n_participating": 14,
+          "n_bins_per_rep": 3,
+          "n_records": 90,
+          "bin_pass_rate_N_and_K": 1.0,
+          "empty_bin_rate": 0.0,
+          "threshold_trigger_rate_below_N_min": 0.0,
+          "threshold_trigger_rate_below_K_min": 0.0,
+          "empty_bin_eval_trip_fraction": 0.0,
+          "N_b_median": 548.5,
+          "K_b_median": 14.0,
+          "K_eff_b_median": 8.926884984368908,
+          "lambda_b_median": 0.6409805451985529,
+          "n_empty_bins_total": 0
+        },
+        "0.1": {
+          "n_participating": 27,
+          "n_bins_per_rep": 3,
+          "n_records": 90,
+          "bin_pass_rate_N_and_K": 1.0,
+          "empty_bin_rate": 0.0,
+          "threshold_trigger_rate_below_N_min": 0.0,
+          "threshold_trigger_rate_below_K_min": 0.0,
+          "empty_bin_eval_trip_fraction": 0.0,
+          "N_b_median": 1081.5,
+          "K_b_median": 27.0,
+          "K_eff_b_median": 16.88339665598187,
+          "lambda_b_median": 0.7715161545142204,
+          "n_empty_bins_total": 0
+        },
+        "0.2": {
+          "n_participating": 53,
+          "n_bins_per_rep": 3,
+          "n_records": 90,
+          "bin_pass_rate_N_and_K": 1.0,
+          "empty_bin_rate": 0.0,
+          "threshold_trigger_rate_below_N_min": 0.0,
+          "threshold_trigger_rate_below_K_min": 0.0,
+          "empty_bin_eval_trip_fraction": 0.0,
+          "N_b_median": 2042.5,
+          "K_b_median": 53.0,
+          "K_eff_b_median": 31.702130851738673,
+          "lambda_b_median": 0.86376732874089,
+          "n_empty_bins_total": 0
+        },
+        "0.5": {
+          "n_participating": 133,
+          "n_bins_per_rep": 3,
+          "n_records": 90,
+          "bin_pass_rate_N_and_K": 1.0,
+          "empty_bin_rate": 0.0,
+          "threshold_trigger_rate_below_N_min": 0.0,
+          "threshold_trigger_rate_below_K_min": 0.0,
+          "empty_bin_eval_trip_fraction": 0.0,
+          "N_b_median": 5195.5,
+          "K_b_median": 133.0,
+          "K_eff_b_median": 78.33180551340848,
+          "lambda_b_median": 0.9399988946833422,
+          "n_empty_bins_total": 0
+        }
+      }
+    },
+    "load": {
+      "dim": 2,
+      "n_eval_trips": 31219,
+      "by_tau": {
+        "0.05": {
+          "n_participating": 14,
+          "n_bins_per_rep": 3,
+          "n_records": 90,
+          "bin_pass_rate_N_and_K": 0.8444444444444444,
+          "empty_bin_rate": 0.0,
+          "threshold_trigger_rate_below_N_min": 0.022222222222222223,
+          "threshold_trigger_rate_below_K_min": 0.13333333333333333,
+          "empty_bin_eval_trip_fraction": 0.0,
+          "N_b_median": 519.0,
+          "K_b_median": 11.0,
+          "K_eff_b_median": 6.056934730066772,
+          "lambda_b_median": 0.5477950962051938,
+          "n_empty_bins_total": 0
+        },
+        "0.1": {
+          "n_participating": 27,
+          "n_bins_per_rep": 3,
+          "n_records": 90,
+          "bin_pass_rate_N_and_K": 1.0,
+          "empty_bin_rate": 0.0,
+          "threshold_trigger_rate_below_N_min": 0.0,
+          "threshold_trigger_rate_below_K_min": 0.0,
+          "empty_bin_eval_trip_fraction": 0.0,
+          "N_b_median": 1006.0,
+          "K_b_median": 23.0,
+          "K_eff_b_median": 10.917100106366982,
+          "lambda_b_median": 0.6858723769619668,
+          "n_empty_bins_total": 0
+        },
+        "0.2": {
+          "n_participating": 53,
+          "n_bins_per_rep": 3,
+          "n_records": 90,
+          "bin_pass_rate_N_and_K": 1.0,
+          "empty_bin_rate": 0.0,
+          "threshold_trigger_rate_below_N_min": 0.0,
+          "threshold_trigger_rate_below_K_min": 0.0,
+          "empty_bin_eval_trip_fraction": 0.0,
+          "N_b_median": 2088.5,
+          "K_b_median": 40.0,
+          "K_eff_b_median": 21.065714730615966,
+          "lambda_b_median": 0.8081771032539518,
+          "n_empty_bins_total": 0
+        },
+        "0.5": {
+          "n_participating": 133,
+          "n_bins_per_rep": 3,
+          "n_records": 90,
+          "bin_pass_rate_N_and_K": 1.0,
+          "empty_bin_rate": 0.0,
+          "threshold_trigger_rate_below_N_min": 0.0,
+          "threshold_trigger_rate_below_K_min": 0.0,
+          "empty_bin_eval_trip_fraction": 0.0,
+          "N_b_median": 5125.5,
+          "K_b_median": 105.0,
+          "K_eff_b_median": 51.82091713738632,
+          "lambda_b_median": 0.9120027598540086,
+          "n_empty_bins_total": 0
+        }
+      }
+    }
+  }
+}

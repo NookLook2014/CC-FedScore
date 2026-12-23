@@ -1,0 +1,91 @@
+{
+  "artifact": "audit_c2_by_powertrain",
+  "mode": "EXPLORATORY (not a frozen criterion; does not modify eco_validate_full.json)",
+  "aggregation": "per-driver mean(y) and mean(energy truth), Spearman across drivers (same as C2)",
+  "truth_main": "energy_per_km",
+  "truth_robust": "energy_mean",
+  "groups": {
+    "E0_ALL": {
+      "n_drivers": 265,
+      "n_vehicles": 265,
+      "energy_per_km": {
+        "rho": -0.060232,
+        "neg_rho": 0.060232,
+        "p": 0.32779274513820433,
+        "n": 265
+      },
+      "energy_mean": {
+        "rho": -0.12441,
+        "neg_rho": 0.12441,
+        "p": 0.04201276487475791,
+        "n": 265
+      }
+    },
+    "E1_ICE": {
+      "n_drivers": 167,
+      "n_vehicles": 167,
+      "energy_per_km": {
+        "rho": -0.015109,
+        "neg_rho": 0.015109,
+        "p": 0.8460949985836208,
+        "n": 167
+      },
+      "energy_mean": {
+        "rho": -0.089362,
+        "neg_rho": 0.089362,
+        "p": 0.24912267659045373,
+        "n": 167
+      }
+    },
+    "E2_HEV": {
+      "n_drivers": 77,
+      "n_vehicles": 77,
+      "energy_per_km": {
+        "rho": 0.115726,
+        "neg_rho": -0.115726,
+        "p": 0.31297503067506227,
+        "n": 77
+      },
+      "energy_mean": {
+        "rho": 0.036411,
+        "neg_rho": -0.036411,
+        "p": 0.7523536790373062,
+        "n": 77
+      }
+    },
+    "E3_PHEV": {
+      "n_drivers": 19,
+      "n_vehicles": 19,
+      "energy_per_km": {
+        "rho": -0.377193,
+        "neg_rho": 0.377193,
+        "p": 0.0931044167318329,
+        "n": 19
+      },
+      "energy_mean": {
+        "rho": 0.205263,
+        "neg_rho": -0.205263,
+        "p": 0.3871844561224598,
+        "n": 19
+      }
+    },
+    "E4_EV": {
+      "n_drivers": 2,
+      "n_vehicles": 2,
+      "energy_per_km": {
+        "rho": null,
+        "neg_rho": null,
+        "p": null,
+        "n": 2,
+        "note": "insufficient coverage"
+      },
+      "energy_mean": {
+        "rho": null,
+        "neg_rho": null,
+        "p": null,
+        "n": 2,
+        "note": "insufficient coverage"
+      }
+    }
+  }
+}

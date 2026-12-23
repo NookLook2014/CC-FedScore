@@ -1,0 +1,118 @@
+{
+  "artifact": "cc_ec_probe",
+  "purpose": "R1.4 S1 READ-ONLY feasibility probe for the second dataset; NOT an experiment / NOT a verdict",
+  "prereg": "CC_FEDSCORE_PREREG_20261216.md §9.3",
+  "novelty_check": "SECOND_DATASET_NOVELTY_CHECK_20261216.md",
+  "api_base": "https://envirocar.org/api/stable",
+  "license_note": "DataHub/EU Data Portal: ODbL; anonymized (cannot connect to driver). Software components have separate licences; data only.",
+  "status": "OK",
+  "sensors": {
+    "http": {
+      "url": "https://envirocar.org/api/stable/sensors",
+      "accept": "application/json",
+      "cap_bytes": 5000000,
+      "http_status": 200,
+      "bytes_read": 14335,
+      "truncated": false,
+      "error": null
+    },
+    "container_key": "sensors",
+    "decode_error": null,
+    "n_sensors": 89,
+    "truncated_list": false,
+    "example": {
+      "id": "51c96afce4b0fd063432096f",
+      "manufacturer": "BMW",
+      "model": "R 1200 GS ADV",
+      "fuelType": "gasoline",
+      "constructionYear": 2012,
+      "engineDisplacement": null,
+      "type": null
+    }
+  },
+  "tracks": {
+    "http": {
+      "url": "https://envirocar.org/api/stable/tracks",
+      "accept": "application/json",
+      "cap_bytes": 5000000,
+      "http_status": 200,
+      "bytes_read": 34146,
+      "truncated": false,
+      "error": null
+    },
+    "container_key": "tracks",
+    "decode_error": null,
+    "n_tracks": 100,
+    "truncated_list": false,
+    "first_track_id": "6b219daa78a4c729e0aee69c"
+  },
+  "track_csv_sample": {
+    "http": {
+      "url": "https://envirocar.org/api/stable/tracks/6b219daa78a4c729e0aee69c.csv",
+      "accept": "text/csv",
+      "cap_bytes": 65536,
+      "http_status": 200,
+      "bytes_read": 43289,
+      "truncated": false,
+      "error": null,
+      "delimiter": ";"
+    },
+    "header": [
+      "id",
+      "CO2(kg/h)",
+      "GPS Bearing(deg)",
+      "GPS Altitude(m)",
+      "MAF(l/s)",
+      "Maximum Acceleration(m/s²)",
+      "Consumption(l/h)",
+      "Speed(km/h)",
+      "Minimum Acceleration(m/s²)",
+      "GPS Speed(km/h)",
+      "Minimum GPS Acceleration(m/s²)",
+      "Rpm(u/min)",
+      "CO2 Emission (GPS-based)(kg/h)",
+      "GPS Accuracy(%)",
+      "Intake Temperature(c)",
+      "Consumption (GPS-based)(l/h)",
+      "Maximum GPS Acceleration(m/s²)",
+      "Engine Load(%)",
+      "longitude",
+      "latitude",
+      "time"
+    ],
+    "sample_rows": [
+      "6b219daa78a4c729e0aee69e; 1.9312422955759487; 22.850000381469727; 272.0; 2.5; 0.0; 0.8218052321599781; 0.0; 0.0; 0.25263374676391503; -1.1730518605973985; 848.9245834350586; ; 11.016532039450055; 6.0; ; 1.8380759657408985; 11.194003130862257; 9.21830195065524; 48.78668046863238; 2026-12-15T20:05:52Z",
+      "6b219dbe78a4c729e0aee6a4; 1.9312422955759487; 22.850000381469727; 272.0; 2.5; 0.0; 0.8218052321599781; 0.0; 0.0; 0.25263374676391503; -1.1730518605973985; 848.9245834350586; ; 11.016532039450055; 6.0; ; 1.8380759657408985; 11.194003130862257; 9.21830195065524; 48.78668046863238; 2026-12-15T20:05:52Z"
+    ],
+    "n_header_cols": 21,
+    "wanted_fields_present": [
+      "GPS Altitude(m)",
+      "Engine Load(%)",
+      "Consumption(l/h)",
+      "CO2(kg/h)",
+      "Speed(km/h)",
+      "GPS Speed(km/h)",
+      "Rpm(u/min)",
+      "MAF(l/s)",
+      "longitude",
+      "latitude",
+      "time",
+      "id"
+    ],
+    "wanted_fields_missing": [
+      "Throttle Position(%)"
+    ]
+  },
+  "read_only_guarantees": [
+    "2 metadata GETs + 1 track CSV GET capped at 65536 bytes",
+    "no bulk download, no measurement ingestion, no existing artifact modified",
+    "writes exactly one small JSON: /mnt/d/github/counterfactual-driving-fairness/results/cc_ec_probe.json"
+  ],
+  "next_gate": "S1 result must be judged by Agent BEFORE S2 (download) or S3 (independent K1/K2 kill-test)",
+  "caveats": [
+    "/tracks and /sensors lists may be truncated by the byte cap -> counts are LOWER BOUNDS",
+    "envirocar-py states not all variables are available for all tracks -> per-field coverage unknown until S2",
+    "GPS Altitude / Engine Load / Consumption are PROXIES relative to eVED's Gradient / Absolute Load / Energy_Consumption",
+    "ODbL database licence: attribute and share-alike; do not redistribute third-party derived content"
+  ]
+}

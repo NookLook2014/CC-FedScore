@@ -1,0 +1,29 @@
+====================================================================================================
+ E-IMB controlled contribution imbalance (K=40, N_target=6000, 20 reps)
+====================================================================================================
+
+[grade] scale-matched kappa: {'trip_count': 520.3, 'client_count': 13.2, 'sas': 7.0}
+  level        Keff/K  n_trips     hard  fixed.5     trip   client      sas
+  balanced      0.649     3967    2.664    3.897    2.646    2.322    2.352
+  mild          0.576     3356    3.432    4.405    3.410    3.058    3.019
+  moderate      0.451     2617    5.168    4.720    5.112    4.324    3.994
+  severe        0.385     1691    8.677    5.756    8.527    6.813    5.759
+  dominant      0.279      744   20.681    8.417   19.867   13.667    7.868
+
+[congestion] scale-matched kappa: {'trip_count': 520.3, 'client_count': 13.2, 'sas': 8.01}
+  level        Keff/K  n_trips     hard  fixed.5     trip   client      sas
+  balanced      0.687     3917    3.249   38.410    3.259    6.977   10.600
+  mild          0.608     3442    2.937   37.710    2.913    6.177   11.097
+  moderate      0.522     2590    6.244   38.298    6.139    8.434   14.652
+  severe        0.423     1745    5.801   38.306    5.741   10.313   22.299
+  dominant      0.296      747   14.286   41.324   13.987   20.008   39.804
+
+[load] scale-matched kappa: {'trip_count': 520.3, 'client_count': 10.2, 'sas': 5.36}
+  level        Keff/K  n_trips     hard  fixed.5     trip   client      sas
+  balanced      0.537     3975    2.963    3.854    2.954    2.730    2.926
+  mild          0.501     3358    6.408    4.273    6.356    5.119    4.541
+  moderate      0.419     2662    5.911    4.479    5.857    4.814    4.391
+  severe        0.352     1809    9.496    5.623    9.348    7.360    6.031
+  dominant      0.252      767   23.564    9.880   22.499   16.032    9.113
+
+wrote: /mnt/d/github/counterfactual-driving-fairness/results/cc_tits_imbalance.json

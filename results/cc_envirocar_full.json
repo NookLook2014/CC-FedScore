@@ -1,0 +1,63 @@
+{
+  "artifact": "cc_envirocar_full",
+  "mode": "EXPLORATORY / TITS-EXTENSION (missingness-aware binning on real enviroCar)",
+  "dataset": "enviroCar open XFCD (ODbL); data/envirocar/tracks.csv",
+  "n_measurements": 605535,
+  "n_tracks": 1483,
+  "n_clients_total": 52,
+  "kappa": 5.0,
+  "field_mapping": "verbatim reuse of cc_second_killtest.track_contexts (frozen)",
+  "scope_note": "binning-robustness + score-pipeline self-consistency only; NOT a claim of cross-dataset score comparability; no Speed Limit -> behaviour domain is a PROXY",
+  "results": {
+    "load_binning_comparison": {
+      "n_missing_tracks": 581,
+      "n_observed_tracks": 902,
+      "missing_rate": 0.39177343223196226,
+      "median_imputation": {
+        "edges_standardized": [
+          -0.05118130512531862,
+          -0.05118130512531862
+        ],
+        "bin_sizes": [
+          1032,
+          0,
+          451
+        ],
+        "n_empty_bins": 1,
+        "edges_coincide": true
+      },
+      "missingness_aware": {
+        "edges_standardized": [
+          -0.5201430131027134,
+          0.42936785011341205
+        ],
+        "bin_sizes": [
+          301,
+          300,
+          301,
+          581
+        ],
+        "n_empty_bins": 0,
+        "edges_coincide": false
+      }
+    },
+    "score_reconstruction_on_observed": {
+      "n_observed_tracks_used": 902,
+      "d_behaviour_proxy": 3,
+      "behaviour_proxy_note": "accel/brake/speed_cv from speed diff; NO speed limit -> overspeed/idle proxies unavailable; NOT comparable to eVED 5-dim",
+      "k_eff_per_bin": {
+        "0": 11.250589842294797,
+        "1": 14.920424403183024,
+        "2": 11.891455571597323
+      },
+      "lambda_per_bin": {
+        "0": 0.692318860513808,
+        "1": 0.7490013315579228,
+        "2": 0.7039923540747187
+      },
+      "hard_mse_vs_C_H": 0.0,
+      "global_mse_vs_C_H": 0.0088923274188828,
+      "sas_mse_vs_C_H": 0.0008197009611678574
+    }
+  }
+}

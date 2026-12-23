@@ -1,0 +1,6048 @@
+{
+  "artifact": "cc_sas_r11_synthetic",
+  "mode": "EXPLORATORY (R11 synthetic contribution-concentration, analytic)",
+  "N_b": 1000,
+  "K_b": 100,
+  "sigma2": 1.0,
+  "n_mc": 5000,
+  "kappas": [
+    0.5,
+    1.0,
+    2.0,
+    5.0,
+    10.0,
+    20.0,
+    50.0,
+    100.0
+  ],
+  "fixed_lambdas": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "deltas": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "tau2": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "p_max_to_k_eff": {
+    "0.01": 100.0,
+    "0.03": 95.97,
+    "0.05": 85.91,
+    "0.1": 54.98,
+    "0.2": 21.52,
+    "0.35": 7.89,
+    "0.55": 3.28,
+    "0.75": 1.78,
+    "0.9": 1.23
+  },
+  "results": {
+    "0.0": {
+      "0.01": {
+        "p_max": 0.01,
+        "k_eff": 100.0,
+        "var": 0.001,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 6.25e-05,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0005625000000000001,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0008264462809917355,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.00025,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.00025,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.001,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03521875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.015875,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0044687500000000005,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 2.0
+            },
+            "oracle_opt": {
+              "mse": 0.060547244094488195,
+              "lambda": 0.015748031496062992
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1406875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.06275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0161875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.24801195219123506,
+              "lambda": 0.00398406374501992
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5625625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.25025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0630625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009990009990009992,
+              "best_kappa": 1.0
+            },
+            "client_count": {
+              "mse": 0.0010148263656840175,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0010148263656840175,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9980029970029971,
+              "lambda": 0.0009990009990009992
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2500625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2505625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009999997502498127,
+              "best_kappa": 0.5
+            },
+            "client_count": {
+              "mse": 0.0010890819534169938,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0010890819534169938,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.998000749812547,
+              "lambda": 0.0002499375156210947
+            }
+          }
+        }
+      },
+      "0.03": {
+        "p_max": 0.03,
+        "k_eff": 95.97,
+        "var": 0.001,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 6.25e-05,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0005625000000000001,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0008264462809917355,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.00025,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0002398217261216702,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.001,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03521875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.015875,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0044687500000000005,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.0009856347758402753,
+              "best_kappa": 2.0
+            },
+            "oracle_opt": {
+              "mse": 0.060547244094488195,
+              "lambda": 0.015748031496062992
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1406875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.06275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0161875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0009963767336853024,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.24801195219123506,
+              "lambda": 0.00398406374501992
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5625625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.25025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0630625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009990009990009992,
+              "best_kappa": 1.0
+            },
+            "client_count": {
+              "mse": 0.0010148263656840175,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0010165243239069885,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9980029970029971,
+              "lambda": 0.0009990009990009992
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2500625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2505625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009999997502498127,
+              "best_kappa": 0.5
+            },
+            "client_count": {
+              "mse": 0.0010890819534169938,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.001097114684793733,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.998000749812547,
+              "lambda": 0.0002499375156210947
+            }
+          }
+        }
+      },
+      "0.05": {
+        "p_max": 0.05,
+        "k_eff": 85.91,
+        "var": 0.001,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 6.25e-05,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0005625000000000001,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0008264462809917355,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.00025,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.00021354307249189387,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.001,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03521875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.015875,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0044687500000000005,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.0009853946029233522,
+              "best_kappa": 1.0
+            },
+            "oracle_opt": {
+              "mse": 0.060547244094488195,
+              "lambda": 0.015748031496062992
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1406875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.06275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0161875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0009968312195387681,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.24801195219123506,
+              "lambda": 0.00398406374501992
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5625625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.25025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0630625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009990009990009992,
+              "best_kappa": 1.0
+            },
+            "client_count": {
+              "mse": 0.0010148263656840175,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0010219423751127808,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9980029970029971,
+              "lambda": 0.0009990009990009992
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2500625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2505625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009999997502498127,
+              "best_kappa": 0.5
+            },
+            "client_count": {
+              "mse": 0.0010890819534169938,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0011223869974088313,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.998000749812547,
+              "lambda": 0.0002499375156210947
+            }
+          }
+        }
+      },
+      "0.1": {
+        "p_max": 0.1,
+        "k_eff": 54.98,
+        "var": 0.001,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 6.25e-05,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0005625000000000001,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0008264462809917355,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.00025,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0001258374323828287,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.001,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03521875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.015875,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0044687500000000005,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.000984536556701028,
+              "best_kappa": 1.0
+            },
+            "oracle_opt": {
+              "mse": 0.060547244094488195,
+              "lambda": 0.015748031496062992
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1406875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.06275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0161875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0010023638433791142,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.24801195219123506,
+              "lambda": 0.00398406374501992
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5625625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.25025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0630625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009990009990009992,
+              "best_kappa": 1.0
+            },
+            "client_count": {
+              "mse": 0.0010148263656840175,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0010632898287177008,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9980029970029971,
+              "lambda": 0.0009990009990009992
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2500625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2505625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009999997502498127,
+              "best_kappa": 0.5
+            },
+            "client_count": {
+              "mse": 0.0010890819534169938,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0013069937700720478,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.998000749812547,
+              "lambda": 0.0002499375156210947
+            }
+          }
+        }
+      },
+      "0.2": {
+        "p_max": 0.2,
+        "k_eff": 21.52,
+        "var": 0.001,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 6.25e-05,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0005625000000000001,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0008264462809917355,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.00025,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 3.1356939077892457e-05,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.001,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03521875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.015875,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0044687500000000005,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.000987328290587918,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.060547244094488195,
+              "lambda": 0.015748031496062992
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1406875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.06275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0161875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0010840162478777423,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.24801195219123506,
+              "lambda": 0.00398406374501992
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5625625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.25025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0630625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009990009990009992,
+              "best_kappa": 1.0
+            },
+            "client_count": {
+              "mse": 0.0010148263656840175,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0014707680770370388,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9980029970029971,
+              "lambda": 0.0009990009990009992
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2500625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2505625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009999997502498127,
+              "best_kappa": 0.5
+            },
+            "client_count": {
+              "mse": 0.0010890819534169938,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0030177753936742246,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.998000749812547,
+              "lambda": 0.0002499375156210947
+            }
+          }
+        }
+      },
+      "0.35": {
+        "p_max": 0.35,
+        "k_eff": 7.89,
+        "var": 0.001,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 6.25e-05,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0005625000000000001,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0008264462809917355,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.00025,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 5.344149531718597e-06,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.001,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03521875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.015875,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0044687500000000005,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.001106454343441571,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.060547244094488195,
+              "lambda": 0.015748031496062992
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1406875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.06275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0161875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0017728542703996726,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.24801195219123506,
+              "lambda": 0.00398406374501992
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5625625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.25025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0630625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009990009990009992,
+              "best_kappa": 1.0
+            },
+            "client_count": {
+              "mse": 0.0010148263656840175,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.004438453978232078,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9980029970029971,
+              "lambda": 0.0009990009990009992
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2500625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2505625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009999997502498127,
+              "best_kappa": 0.5
+            },
+            "client_count": {
+              "mse": 0.0010890819534169938,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.015100852809561702,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.998000749812547,
+              "lambda": 0.0002499375156210947
+            }
+          }
+        }
+      },
+      "0.55": {
+        "p_max": 0.55,
+        "k_eff": 3.28,
+        "var": 0.001,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 6.25e-05,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0005625000000000001,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0008264462809917355,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.00025,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 1.0105676586017143e-06,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.001,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03521875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.015875,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0044687500000000005,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.0018447752199678342,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.060547244094488195,
+              "lambda": 0.015748031496062992
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1406875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.06275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0161875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.005119657629258995,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.24801195219123506,
+              "lambda": 0.00398406374501992
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5625625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.25025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0630625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009990009990009992,
+              "best_kappa": 1.0
+            },
+            "client_count": {
+              "mse": 0.0010148263656840175,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.01821918726642364,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9980029970029971,
+              "lambda": 0.0009990009990009992
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2500625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2505625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009999997502498127,
+              "best_kappa": 0.5
+            },
+            "client_count": {
+              "mse": 0.0010890819534169938,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.07061730581508223,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.998000749812547,
+              "lambda": 0.0002499375156210947
+            }
+          }
+        }
+      },
+      "0.75": {
+        "p_max": 0.75,
+        "k_eff": 1.78,
+        "var": 0.001,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 6.25e-05,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0005625000000000001,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0008264462809917355,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.00025,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 3.044067748093632e-07,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.001,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03521875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.015875,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0044687500000000005,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.003625933222321867,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.060547244094488195,
+              "lambda": 0.015748031496062992
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1406875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.06275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0161875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.012677184561046132,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.24801195219123506,
+              "lambda": 0.00398406374501992
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5625625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.25025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0630625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009990009990009992,
+              "best_kappa": 1.0
+            },
+            "client_count": {
+              "mse": 0.0010148263656840175,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.048882189915943196,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9980029970029971,
+              "lambda": 0.0009990009990009992
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2500625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2505625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009999997502498127,
+              "best_kappa": 0.5
+            },
+            "client_count": {
+              "mse": 0.0010890819534169938,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.19370221133553145,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.998000749812547,
+              "lambda": 0.0002499375156210947
+            }
+          }
+        }
+      },
+      "0.9": {
+        "p_max": 0.9,
+        "k_eff": 1.23,
+        "var": 0.001,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 6.25e-05,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0005625000000000001,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0008264462809917355,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.00025,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 1.4868400742464245e-07,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.001,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03521875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.015875,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0044687500000000005,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.0009851980007689351,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.0057007016401428206,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.060547244094488195,
+              "lambda": 0.015748031496062992
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1406875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.06275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0161875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.0009962624687507734,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.021283179292292696,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.24801195219123506,
+              "lambda": 0.00398406374501992
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5625625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.25025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0630625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009990009990009992,
+              "best_kappa": 1.0
+            },
+            "client_count": {
+              "mse": 0.0010148263656840175,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.08361308990089221,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9980029970029971,
+              "lambda": 0.0009990009990009992
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.001,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2500625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.00025,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2505625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0009999997502498127,
+              "best_kappa": 0.5
+            },
+            "client_count": {
+              "mse": 0.0010890819534169938,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.33293273233529025,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.998000749812547,
+              "lambda": 0.0002499375156210947
+            }
+          }
+        }
+      }
+    },
+    "0.5": {
+      "0.01": {
+        "p_max": 0.01,
+        "k_eff": 100.0,
+        "var": 0.006,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.006,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.000375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0015,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.003375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.004958677685950413,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.0015,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0015,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.006,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.006,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03553125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.017125,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0072812499999999995,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.005475206611570247,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.005475206611570247,
+              "best_kappa": 10.0
+            },
+            "sas": {
+              "mse": 0.005475206611570247,
+              "best_kappa": 10.0
+            },
+            "oracle_opt": {
+              "mse": 0.05207664233576643,
+              "lambda": 0.0875912408759124
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.006,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.141,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.064,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.019,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.00586312956555171,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.00586312956555171,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.00586312956555171,
+              "best_kappa": 2.0
+            },
+            "oracle_opt": {
+              "mse": 0.238421875,
+              "lambda": 0.0234375
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.006,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.562875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.2515,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.065875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.005965198881215812,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.005965198881215812,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.005965198881215812,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9881073558648112,
+              "lambda": 0.005964214711729622
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.006,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.250375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.0015,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.253375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.005992007999968128,
+              "best_kappa": 2.0
+            },
+            "client_count": {
+              "mse": 0.006039454468948788,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.006039454468948788,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.988026959560659,
+              "lambda": 0.0014977533699450823
+            }
+          }
+        }
+      },
+      "0.03": {
+        "p_max": 0.03,
+        "k_eff": 95.97,
+        "var": 0.00621,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.00621,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.000388125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0015525,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.003493125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.005132231404958677,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.0015525,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0014892929192155718,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.00621,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.00621,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.035544375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0171775,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.007399375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.005648760330578512,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.005648760330578512,
+              "best_kappa": 10.0
+            },
+            "sas": {
+              "mse": 0.005649833369098266,
+              "best_kappa": 10.0
+            },
+            "oracle_opt": {
+              "mse": 0.051763776742832196,
+              "lambda": 0.09037985737156165
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.00621,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.141013125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0640525,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.019118125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0060649750096116875,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.0060649750096116875,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.006063227772659798,
+              "best_kappa": 2.0
+            },
+            "oracle_opt": {
+              "mse": 0.23803155263260603,
+              "lambda": 0.024237929823191916
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.00621,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.562888125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.2515525,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.065993125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.006173114526868147,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.006173114526868147,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.006172657458055752,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.987694978284851,
+              "lambda": 0.006171673905049642
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.00621,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.250388125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.0015525,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.253493125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.006201170513264888,
+              "best_kappa": 2.0
+            },
+            "client_count": {
+              "mse": 0.006247370114601123,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.006253247818942496,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.9876088782415304,
+              "lambda": 0.0015500934798724979
+            }
+          }
+        }
+      },
+      "0.05": {
+        "p_max": 0.05,
+        "k_eff": 85.91,
+        "var": 0.0068200000000000005,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.0068200000000000005,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.00042625000000000003,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0017050000000000001,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0038362500000000003,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.005636363636363636,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.0017050000000000001,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0014563637543947162,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.0068200000000000005,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.0068200000000000005,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.0355825,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.01733,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0077425,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.006152892561983471,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.006152892561983471,
+              "best_kappa": 10.0
+            },
+            "sas": {
+              "mse": 0.006151415250508976,
+              "best_kappa": 10.0
+            },
+            "oracle_opt": {
+              "mse": 0.05087294287362954,
+              "lambda": 0.09838430467397577
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.0068200000000000005,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.14105125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.064205,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.01946125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.006651287966166859,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.006651287966166859,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.006642609675401788,
+              "best_kappa": 2.0
+            },
+            "oracle_opt": {
+              "mse": 0.23690332684370377,
+              "lambda": 0.02655556420839499
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.0068200000000000005,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.56292625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.251705,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.06633625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.006777059973763026,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.006777059973763026,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.006774784431014827,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9864985920025428,
+              "lambda": 0.006773802665819114
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.0068200000000000005,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.25042625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.001705,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.25383625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.006808737813793571,
+              "best_kappa": 2.0
+            },
+            "client_count": {
+              "mse": 0.006851315561496003,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.0068752290533108775,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.9863948249235053,
+              "lambda": 0.0017020979230412147
+            }
+          }
+        }
+      },
+      "0.1": {
+        "p_max": 0.1,
+        "k_eff": 54.98,
+        "var": 0.010095,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.010095,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.0006309375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.00252375,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0056784374999999995,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.008342975206611569,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.00252375,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0012703288799046555,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.010095,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.010095,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.0357871875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.018148749999999998,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0095846875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.008859504132231404,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.008746527777777778,
+              "best_kappa": 20.0
+            },
+            "sas": {
+              "mse": 0.00870719701279332,
+              "best_kappa": 10.0
+            },
+            "oracle_opt": {
+              "mse": 0.04652140677732626,
+              "lambda": 0.13905916385425995
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.010095,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1412559375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.06502375,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0213034375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.009723356009070296,
+              "best_kappa": 50.0
+            },
+            "client_count": {
+              "mse": 0.009723356009070296,
+              "best_kappa": 5.0
+            },
+            "sas": {
+              "mse": 0.009706764937074477,
+              "best_kappa": 2.0
+            },
+            "oracle_opt": {
+              "mse": 0.23098544387627598,
+              "lambda": 0.03881274149829869
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.010095,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5631309375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.25252375,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0681784375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.009994118223703559,
+              "best_kappa": 10.0
+            },
+            "client_count": {
+              "mse": 0.009994118223703559,
+              "best_kappa": 1.0
+            },
+            "sas": {
+              "mse": 0.00999508170536593,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9801126716051461,
+              "lambda": 0.009994109464951316
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.010095,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2506309375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.00252375,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2556784375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.01007067700925494,
+              "best_kappa": 2.0
+            },
+            "client_count": {
+              "mse": 0.010093809559169326,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.010238785646720277,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.979886239359666,
+              "lambda": 0.0025173967200278298
+            }
+          }
+        }
+      },
+      "0.2": {
+        "p_max": 0.2,
+        "k_eff": 21.52,
+        "var": 0.024236,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.024236,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.00151475,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.006059,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.01363275,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0200297520661157,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.006059,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0007599667754918016,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.024236,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.024236,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.036671,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.021684000000000002,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.017539,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.020546280991735538,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.017716000000000003,
+              "best_kappa": 50.0
+            },
+            "sas": {
+              "mse": 0.017588193397686216,
+              "best_kappa": 10.0
+            },
+            "oracle_opt": {
+              "mse": 0.03434425954620919,
+              "lambda": 0.279422615753551
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.024236,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.14213975,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.068559,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.02925775,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.02209586776859504,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.02209586776859504,
+              "best_kappa": 10.0
+            },
+            "sas": {
+              "mse": 0.02209716139285461,
+              "best_kappa": 2.0
+            },
+            "oracle_opt": {
+              "mse": 0.2079536738283814,
+              "lambda": 0.08837643489549148
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.024236,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.56401475,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.256059,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.07613275,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.023679354094579008,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.023679354094579008,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.02366344777860912,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.9532484541609549,
+              "lambda": 0.023662515279681638
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.024236,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.25151475,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.006059,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.26363275,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.024094453107596347,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.024094453107596347,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.025210455095246304,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.951965884629032,
+              "lambda": 0.006022509614247276
+            }
+          }
+        }
+      },
+      "0.35": {
+        "p_max": 0.35,
+        "k_eff": 7.89,
+        "var": 0.064396,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.064396,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.00402475,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.016099,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.03622275,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.05321983471074379,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.016099,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0003441418532445507,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.064396,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.064396,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.039181,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.031724,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.040129,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.053736363636363624,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.031724,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.03205474219563064,
+              "best_kappa": 10.0
+            },
+            "oracle_opt": {
+              "mse": 0.031745246627159246,
+              "lambda": 0.5074706846551506
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.064396,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.14464975,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.078599,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.05184775,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.05528595041322313,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.051663888888888884,
+              "best_kappa": 20.0
+            },
+            "sas": {
+              "mse": 0.05120814624138946,
+              "best_kappa": 2.0
+            },
+            "oracle_opt": {
+              "mse": 0.16077763335411394,
+              "lambda": 0.20482448886118143
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.064396,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.56652475,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.266099,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.09872275,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0606766439909297,
+              "best_kappa": 50.0
+            },
+            "client_count": {
+              "mse": 0.0606766439909297,
+              "best_kappa": 5.0
+            },
+            "sas": {
+              "mse": 0.060500870278575314,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.882895881623005,
+              "lambda": 0.060500039458998345
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.064396,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.25402475,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.016099,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.28622274999999997,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.06343329488658209,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.06343329488658209,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.07116326910990493,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.874268856877135,
+              "lambda": 0.01584392859357208
+            }
+          }
+        }
+      },
+      "0.55": {
+        "p_max": 0.55,
+        "k_eff": 3.28,
+        "var": 0.153285,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.153285,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.0095803125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.03832125,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0862228125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.12668181818181817,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.03832125,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.00015490486354876378,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.153285,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.153285,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.0447365625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.05394625,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0901290625,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.12719834710743802,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.05394625,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.04478659470290298,
+              "best_kappa": 10.0
+            },
+            "oracle_opt": {
+              "mse": 0.08259252832680677,
+              "lambda": 0.7103598489236972
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.153285,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1502053125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.10082125,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.1018478125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.1287479338842975,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.09590444444444446,
+              "best_kappa": 50.0
+            },
+            "sas": {
+              "mse": 0.09502370829577486,
+              "best_kappa": 2.0
+            },
+            "oracle_opt": {
+              "mse": 0.11821674801939074,
+              "lambda": 0.38009100264081236
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.153285,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5720803125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.28832125,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.1487228125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.13494628099173553,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.13422569444444446,
+              "best_kappa": 20.0
+            },
+            "sas": {
+              "mse": 0.13291229240625707,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.7545500819181727,
+              "lambda": 0.13291163936060907
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.153285,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2595803125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.03832125,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.33622281249999997,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.1481043083900227,
+              "best_kappa": 50.0
+            },
+            "client_count": {
+              "mse": 0.1481043083900227,
+              "best_kappa": 5.0
+            },
+            "sas": {
+              "mse": 0.18531041095491568,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.7104018364318847,
+              "lambda": 0.036906930297342946
+            }
+          }
+        }
+      },
+      "0.75": {
+        "p_max": 0.75,
+        "k_eff": 1.78,
+        "var": 0.282578,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.282578,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.017661125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0706445,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.158950125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.2335355371900826,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.0706445,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 8.601865761208022e-05,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.282578,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.282578,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.052817375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0862695,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.162856375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.23405206611570245,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.0862695,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.051497418420712086,
+              "best_kappa": 10.0
+            },
+            "oracle_opt": {
+              "mse": 0.1915377134560882,
+              "lambda": 0.8188815282341964
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.282578,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.158286125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.1331445,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.174575125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.23560165289256194,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.1331445,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.13264671312011483,
+              "best_kappa": 2.0
+            },
+            "oracle_opt": {
+              "mse": 0.13463910654214029,
+              "lambda": 0.5305851912771462
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.282578,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.580161125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.3206445,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.221450125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.24179999999999996,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.2240125,
+              "best_kappa": 20.0
+            },
+            "sas": {
+              "mse": 0.2203207983057894,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.6216170292052412,
+              "lambda": 0.2203203235982529
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.282578,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.267661125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.0706445,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.408950125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.2653768707482993,
+              "best_kappa": 50.0
+            },
+            "client_count": {
+              "mse": 0.2653768707482993,
+              "best_kappa": 5.0
+            },
+            "sas": {
+              "mse": 0.36514081972537765,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.490780162342402,
+              "lambda": 0.06598315313813315
+            }
+          }
+        }
+      },
+      "0.9": {
+        "p_max": 0.9,
+        "k_eff": 1.23,
+        "var": 0.406051,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.406051,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.0253781875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.10151275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2284036875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.3355793388429752,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.10151275,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 6.0373289898783486e-05,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.406051,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.406051,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.060534437499999996,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.11713775,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2323099375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.336095867768595,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.11713775,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.05442215270572834,
+              "best_kappa": 10.0
+            },
+            "oracle_opt": {
+              "mse": 0.30606161784096075,
+              "lambda": 0.8666100381815427
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.406051,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1660031875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.16401274999999998,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2440286875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.3376454545454545,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.16401274999999998,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.1547332382032387,
+              "best_kappa": 2.0
+            },
+            "oracle_opt": {
+              "mse": 0.1918519514504208,
+              "lambda": 0.6189320647327724
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.406051,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5878781875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.35151275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2909036875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.3438438016528926,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.29157822222222224,
+              "best_kappa": 50.0
+            },
+            "sas": {
+              "mse": 0.2887886047820618,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 0.5396862664305918,
+              "lambda": 0.28878824452313606
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.406051,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2753781875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.10151275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.4784036875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.3686371900826446,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.3686371900826446,
+              "best_kappa": 10.0
+            },
+            "sas": {
+              "mse": 0.5381082472164598,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.3001600332363377,
+              "lambda": 0.09215758056363851
+            }
+          }
+        }
+      }
+    },
+    "1.0": {
+      "0.01": {
+        "p_max": 0.01,
+        "k_eff": 100.0,
+        "var": 0.011,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.011,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.0006875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.00275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.006187499999999999,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.009090909090909089,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.00275,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.00275,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.011,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.011,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03584375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.018375,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.010093749999999999,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.009607438016528923,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.009375,
+              "best_kappa": 20.0
+            },
+            "sas": {
+              "mse": 0.009375,
+              "best_kappa": 20.0
+            },
+            "oracle_opt": {
+              "mse": 0.04543877551020409,
+              "lambda": 0.14965986394557823
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.011,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.1413125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.06525,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0218125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.01054421768707483,
+              "best_kappa": 50.0
+            },
+            "client_count": {
+              "mse": 0.01054421768707483,
+              "best_kappa": 5.0
+            },
+            "sas": {
+              "mse": 0.01054421768707483,
+              "best_kappa": 5.0
+            },
+            "oracle_opt": {
+              "mse": 0.22939080459770114,
+              "lambda": 0.042145593869731796
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.011,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.5631875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.25275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.0686875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.010881286148416821,
+              "best_kappa": 10.0
+            },
+            "client_count": {
+              "mse": 0.010881286148416821,
+              "best_kappa": 1.0
+            },
+            "sas": {
+              "mse": 0.010881286148416821,
+              "best_kappa": 1.0
+            },
+            "oracle_opt": {
+              "mse": 0.978359050445104,
+              "lambda": 0.010880316518298714
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.011,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.2506875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.00275,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.2561875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.010972067840367167,
+              "best_kappa": 2.0
+            },
+            "client_count": {
+              "mse": 0.01098982698448058,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.01098982698448058,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.978090501121915,
+              "lambda": 0.0027424582398404384
+            }
+          }
+        }
+      },
+      "0.03": {
+        "p_max": 0.03,
+        "k_eff": 95.97,
+        "var": 0.01142,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.01142,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.00071375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.002855,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.00642375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.009438016528925619,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.002855,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0027387641123094732,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.01142,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.01142,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03587,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.01848,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.010329999999999999,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.009954545454545454,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.009666666666666667,
+              "best_kappa": 20.0
+            },
+            "sas": {
+              "mse": 0.009679574162589775,
+              "best_kappa": 20.0
+            },
+            "oracle_opt": {
+              "mse": 0.04495287337662338,
+              "lambda": 0.15449134199134198
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.01142,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.14133875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.065355,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.02204875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.01092517006802721,
+              "best_kappa": 50.0
+            },
+            "client_count": {
+              "mse": 0.01092517006802721,
+              "best_kappa": 5.0
+            },
+            "sas": {
+              "mse": 0.010930025294367611,
+              "best_kappa": 5.0
+            },
+            "oracle_opt": {
+              "mse": 0.22865663070920358,
+              "lambda": 0.04368449238772856
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.01142,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.56321375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.252855,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.06892375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.011293010489167728,
+              "best_kappa": 10.0
+            },
+            "client_count": {
+              "mse": 0.011293010489167728,
+              "best_kappa": 1.0
+            },
+            "sas": {
+              "mse": 0.011292024560777868,
+              "best_kappa": 1.0
+            },
+            "oracle_opt": {
+              "mse": 0.9775468315833186,
+              "lambda": 0.011291056138893833
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.01142,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.25071375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.002855,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.25642375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.011390392866960686,
+              "best_kappa": 2.0
+            },
+            "client_count": {
+              "mse": 0.011405658275785251,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.011409380953091259,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.977257533840884,
+              "lambda": 0.0028468721799263103
+            }
+          }
+        }
+      },
+      "0.05": {
+        "p_max": 0.05,
+        "k_eff": 85.91,
+        "var": 0.012640000000000002,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.012640000000000002,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.0007900000000000001,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0031600000000000005,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.007110000000000001,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.010446280991735538,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.0031600000000000005,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0026991844362975388,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.012640000000000002,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.012640000000000002,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03594625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.018785,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.011016250000000002,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.010962809917355373,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.01051388888888889,
+              "best_kappa": 20.0
+            },
+            "sas": {
+              "mse": 0.010545653289852406,
+              "best_kappa": 20.0
+            },
+            "oracle_opt": {
+              "mse": 0.04359887676337504,
+              "lambda": 0.1682193239286665
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.012640000000000002,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.141415,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.06566,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.022735000000000002,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.012031746031746034,
+              "best_kappa": 50.0
+            },
+            "client_count": {
+              "mse": 0.012031746031746034,
+              "best_kappa": 5.0
+            },
+            "sas": {
+              "mse": 0.012044082588403133,
+              "best_kappa": 5.0
+            },
+            "oracle_opt": {
+              "mse": 0.22654496497106302,
+              "lambda": 0.048126713371915944
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.012640000000000002,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.56329,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.25316,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.06961,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.012488971669444173,
+              "best_kappa": 10.0
+            },
+            "client_count": {
+              "mse": 0.012488971669444173,
+              "best_kappa": 1.0
+            },
+            "sas": {
+              "mse": 0.012483189603660658,
+              "best_kappa": 1.0
+            },
+            "oracle_opt": {
+              "mse": 0.9751933259598674,
+              "lambda": 0.012482224680044243
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.012640000000000002,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.25079,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.00316,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.25711,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.012605527468018055,
+              "best_kappa": 2.0
+            },
+            "client_count": {
+              "mse": 0.012613549169575012,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.012628071109212925,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.974839449738825,
+              "lambda": 0.003150045855097891
+            }
+          }
+        }
+      },
+      "0.1": {
+        "p_max": 0.1,
+        "k_eff": 54.98,
+        "var": 0.01919,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.01919,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.001199375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0047975,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.010794374999999998,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.015859504132231403,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.0047975,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0024148203274264824,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.01919,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.01919,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.036355625,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0204225,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.014700624999999998,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.01637603305785124,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.0150625,
+              "best_kappa": 20.0
+            },
+            "sas": {
+              "mse": 0.014764857121676855,
+              "best_kappa": 20.0
+            },
+            "oracle_opt": {
+              "mse": 0.03764391112743298,
+              "lambda": 0.2349124739870241
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.01919,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.141824375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0672975,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.026419375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.017925619834710742,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.017925619834710742,
+              "best_kappa": 10.0
+            },
+            "sas": {
+              "mse": 0.017861264898244394,
+              "best_kappa": 5.0
+            },
+            "oracle_opt": {
+              "mse": 0.21572404658419705,
+              "lambda": 0.07128793788773728
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.01919,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.563699375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.2547975,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.073294375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.018829296424452132,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.018829296424452132,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.0188296241025613,
+              "best_kappa": 1.0
+            },
+            "oracle_opt": {
+              "mse": 0.9627039669737734,
+              "lambda": 0.0188286776754089
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.01919,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.251199375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.0047975,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.260794375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.01909853716492166,
+              "best_kappa": 5.0
+            },
+            "client_count": {
+              "mse": 0.01909853716492166,
+              "best_kappa": 0.5
+            },
+            "sas": {
+              "mse": 0.019170577523368506,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.961894873370008,
+              "lambda": 0.004774593885832717
+            }
+          }
+        }
+      },
+      "0.2": {
+        "p_max": 0.2,
+        "k_eff": 21.52,
+        "var": 0.047472,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.047472,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.002967,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.011868,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.026703,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.039233057851239664,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.011868,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0014885766119057107,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.047472,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.047472,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03812325,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.027493,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.03060925,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.0397495867768595,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.027493,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.027254980111639925,
+              "best_kappa": 20.0
+            },
+            "oracle_opt": {
+              "mse": 0.029033215582148185,
+              "lambda": 0.4316735168952097
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.047472,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.143592,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.074368,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.042328000000000005,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.041299173553719,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.03991111111111111,
+              "best_kappa": 20.0
+            },
+            "sas": {
+              "mse": 0.0401457456957127,
+              "best_kappa": 5.0
+            },
+            "oracle_opt": {
+              "mse": 0.17778342426850258,
+              "lambda": 0.15958476764199656
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.047472,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.565467,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.261868,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.089203,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.04532607709750567,
+              "best_kappa": 50.0
+            },
+            "client_count": {
+              "mse": 0.04532607709750567,
+              "best_kappa": 5.0
+            },
+            "sas": {
+              "mse": 0.04532141494529186,
+              "best_kappa": 1.0
+            },
+            "oracle_opt": {
+              "mse": 0.9115103704767286,
+              "lambda": 0.04532054317442376
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.047472,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.252967,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.011868,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.276703,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.046928732477208114,
+              "best_kappa": 10.0
+            },
+            "client_count": {
+              "mse": 0.046928732477208114,
+              "best_kappa": 1.0
+            },
+            "sas": {
+              "mse": 0.04740313479681838,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.9067263691469636,
+              "lambda": 0.011728802571086347
+            }
+          }
+        }
+      },
+      "0.35": {
+        "p_max": 0.35,
+        "k_eff": 7.89,
+        "var": 0.127792,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.127792,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.007987,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.031948,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.07188299999999999,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.10561322314049584,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.031948,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0006829395569573828,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.127792,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.127792,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.04314325,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.047573,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.07578924999999999,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.10612975206611568,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.047573,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.04236844598891149,
+              "best_kappa": 20.0
+            },
+            "oracle_opt": {
+              "mse": 0.06437498824963739,
+              "lambda": 0.6715573960019339
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.127792,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.148612,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.094448,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.08750799999999999,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.10767933884297519,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.08457422222222222,
+              "best_kappa": 50.0
+            },
+            "sas": {
+              "mse": 0.08549934783118131,
+              "best_kappa": 5.0
+            },
+            "oracle_opt": {
+              "mse": 0.12409684499407085,
+              "lambda": 0.3382602066745722
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.127792,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.570487,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.281948,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.13438299999999997,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.1138776859504132,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.1138776859504132,
+              "best_kappa": 10.0
+            },
+            "sas": {
+              "mse": 0.11331237285980093,
+              "best_kappa": 1.0
+            },
+            "oracle_opt": {
+              "mse": 0.7878569765204932,
+              "lambda": 0.11331167449316895
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.127792,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.257987,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.031948,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.321883,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.12436755094194539,
+              "best_kappa": 20.0
+            },
+            "client_count": {
+              "mse": 0.12436755094194539,
+              "best_kappa": 2.0
+            },
+            "sas": {
+              "mse": 0.12722568541024817,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.7562849085574084,
+              "lambda": 0.030958924286882666
+            }
+          }
+        }
+      },
+      "0.55": {
+        "p_max": 0.55,
+        "k_eff": 3.28,
+        "var": 0.30557,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.30557,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.019098125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0763925,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.171883125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.2525371900826446,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.0763925,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.0003087991594389259,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.30557,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.30557,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.054254375,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.0920175,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.175789375,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.2530537190082644,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.0920175,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.05219226307333343,
+              "best_kappa": 20.0
+            },
+            "oracle_opt": {
+              "mse": 0.21240837313554484,
+              "lambda": 0.830195343277094
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.30557,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.159723125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.1388925,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.187508125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.2546033057851239,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.1388925,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.1390997216530748,
+              "best_kappa": 5.0
+            },
+            "oracle_opt": {
+              "mse": 0.14306122522814407,
+              "lambda": 0.5500116996958079
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.30557,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.581598125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.3263925,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.234383125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.26080165289256196,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.2399791666666667,
+              "best_kappa": 20.0
+            },
+            "sas": {
+              "mse": 0.2340514775749999,
+              "best_kappa": 1.0
+            },
+            "oracle_opt": {
+              "mse": 0.6034169174383601,
+              "lambda": 0.2340510275205466
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.30557,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.269098125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.0763925,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.421883125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.285595041322314,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.285595041322314,
+              "best_kappa": 10.0
+            },
+            "sas": {
+              "mse": 0.3000035160947491,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.453919695859085,
+              "lambda": 0.07097085867840959
+            }
+          }
+        }
+      },
+      "0.75": {
+        "p_max": 0.75,
+        "k_eff": 1.78,
+        "var": 0.564156,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.564156,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.03525975,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.141039,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.31733775,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.4662446280991735,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.141039,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.00017173290844935108,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.564156,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.564156,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.070416,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.156664,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.321244,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.4667611570247933,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.156664,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.05647387139413977,
+              "best_kappa": 20.0
+            },
+            "oracle_opt": {
+              "mse": 0.4578564512842772,
+              "lambda": 0.9002642598171884
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.564156,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.17588475,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.203539,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.33296275,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.46831074380165283,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.203539,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.1748818198179179,
+              "best_kappa": 5.0
+            },
+            "oracle_opt": {
+              "mse": 0.294455844255892,
+              "lambda": 0.692933540992144
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.564156,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.59775975,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.391039,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.37983775,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.4745090909090909,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.3618471111111111,
+              "best_kappa": 50.0
+            },
+            "sas": {
+              "mse": 0.3606778411208879,
+              "best_kappa": 1.0
+            },
+            "oracle_opt": {
+              "mse": 0.48212326157748964,
+              "lambda": 0.36067757947417006
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.564156,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.28525975,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.141039,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.56733775,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.4993024793388429,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.4993024793388429,
+              "best_kappa": 10.0
+            },
+            "sas": {
+              "mse": 0.5365794281152239,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 3.0808868041180006,
+              "lambda": 0.1236057663234999
+            }
+          }
+        }
+      },
+      "0.9": {
+        "p_max": 0.9,
+        "k_eff": 1.23,
+        "var": 0.811102,
+        "deltas": {
+          "0.0": {
+            "hard": {
+              "mse": 0.811102,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.050693875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.2027755,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.456244875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.6703322314049586,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.2027755,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.00012059789579014234,
+              "best_kappa": 100.0
+            },
+            "oracle_opt": {
+              "mse": 0.811102,
+              "lambda": 1.0
+            }
+          },
+          "0.25": {
+            "hard": {
+              "mse": 0.811102,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.0625,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.085850125,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.2184005,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.460151125,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.6708487603305784,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.2184005,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.05818567394571283,
+              "best_kappa": 20.0
+            },
+            "oracle_opt": {
+              "mse": 0.6995162893445757,
+              "lambda": 0.9284571234955964
+            }
+          },
+          "0.5": {
+            "hard": {
+              "mse": 0.811102,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 0.25,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.191318875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.2652755,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.471869875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.672398347107438,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.2652755,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.19259945829311687,
+              "best_kappa": 5.0
+            },
+            "oracle_opt": {
+              "mse": 0.4878050879218021,
+              "lambda": 0.7643958827709306
+            }
+          },
+          "1.0": {
+            "hard": {
+              "mse": 0.811102,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 1.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 0.613193875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 0.4527755,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.518744875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.6785966942148759,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.4527755,
+              "best_kappa": 100.0
+            },
+            "sas": {
+              "mse": 0.44785015156881713,
+              "best_kappa": 1.0
+            },
+            "oracle_opt": {
+              "mse": 0.46755205085301654,
+              "lambda": 0.4478499830489945
+            }
+          },
+          "2.0": {
+            "hard": {
+              "mse": 0.811102,
+              "lambda": 1.0,
+              "best_kappa": null
+            },
+            "global": {
+              "mse": 4.0,
+              "lambda": 0.0,
+              "best_kappa": null
+            },
+            "fixed_0.25": {
+              "mse": 2.300693875,
+              "lambda": 0.25,
+              "best_kappa": null
+            },
+            "fixed_0.5": {
+              "mse": 1.2027755,
+              "lambda": 0.5,
+              "best_kappa": null
+            },
+            "fixed_0.75": {
+              "mse": 0.706244875,
+              "lambda": 0.75,
+              "best_kappa": null
+            },
+            "trip_count": {
+              "mse": 0.703390082644628,
+              "best_kappa": 100.0
+            },
+            "client_count": {
+              "mse": 0.6743763888888888,
+              "best_kappa": 20.0
+            },
+            "sas": {
+              "mse": 0.7432837620976294,
+              "best_kappa": 0.5
+            },
+            "oracle_opt": {
+              "mse": 2.788026205722514,
+              "lambda": 0.1685896495231238
+            }
+          }
+        }
+      }
+    }
+  }
+}

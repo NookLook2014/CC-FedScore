@@ -1,0 +1,18 @@
+figure: /mnt/d/vibe_research/ccfa-workfiles/federated-driving-score-20261216/paper_en/latex/figs/fig3_support_gain.pdf
+tables: /mnt/d/github/counterfactual-driving-fairness/results/cc_tits_tables.json
+
+--- generalization (MSE x1e4) ---
+ cross_vehicle_grade                {'hard': 2.229, 'global': 13.184, 'sas': 2.52}
+ cross_vehicle_congestion           {'hard': 1.298, 'global': 80.755, 'sas': 7.486}
+ cross_vehicle_load                 {'hard': 4.235, 'global': 11.945, 'sas': 4.635}
+ cross_time_grade                   {'hard': 2.579, 'global': 9.216, 'sas': 2.284}
+ cross_time_congestion              {'hard': 1.697, 'global': 79.08, 'sas': 1.559}
+ cross_time_load                    {'hard': 1.363, 'global': 10.419, 'sas': 1.417}
+
+--- partial, tau=0.05 (MSE x1e4) ---
+ cross_vehicle_grade_tau0.05                  {'hard': 12.929, 'global': 13.184, 'sas': 7.605}
+ cross_vehicle_congestion_tau0.05             {'hard': 12.09, 'global': 80.755, 'sas': 35.382}
+ cross_vehicle_load_tau0.05                   {'hard': 20.405, 'global': 11.945, 'sas': 10.009}
+ cross_time_grade_tau0.05                     {'hard': 14.188, 'global': 9.216, 'sas': 6.23}
+ cross_time_congestion_tau0.05                {'hard': 10.883, 'global': 79.08, 'sas': 29.356}
+ cross_time_load_tau0.05                      {'hard': 17.359, 'global': 10.419, 'sas': 8.924}

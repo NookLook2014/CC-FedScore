@@ -1,0 +1,342 @@
+{
+  "artifact": "a1_real_diagnostic",
+  "purpose": "REAL eVED A1 overlap diagnostic; pilot mode is smoke-only",
+  "mode": "pilot",
+  "files_processed": [
+    "eVED_181107_week.csv"
+  ],
+  "n_files": 1,
+  "frozen_config": {
+    "seed": 20261215,
+    "w_floor": 0.05,
+    "gps_coverage_min": 0.6,
+    "ess_min": 100.0,
+    "support_d2_cutoff": 9.0,
+    "pass_frac": 0.8,
+    "cov_reg": 0.001,
+    "n_ref": 2000
+  },
+  "real_data_design": {
+    "grade": "mean(|Gradient|) per trip",
+    "congestion": "frac(speed < 15.0 km/h) per trip",
+    "load": "mean(Absolute Load[%]) over non-null timesteps",
+    "min_trips_per_driver": 30,
+    "standardize": true,
+    "trip_key": "(VehId, file, Trip)",
+    "p_ref": "pooled bootstrap of evaluated drivers' trip contexts"
+  },
+  "raw_stats": {
+    "n_trips_total": 170,
+    "dropped_trips": 0,
+    "imputed_load_trips": 29,
+    "grade_raw_mean": 0.0008661575278439196,
+    "grade_raw_std": 0.0004016647939324796,
+    "grade_raw_zero_frac": 0.0,
+    "congestion_raw_mean": 0.1810080155615218,
+    "load_raw_mean": 28.205887293727503
+  },
+  "standardization": null,
+  "n_drivers_total": 95,
+  "n_drivers_excluded_low_trips": 95,
+  "excluded_drivers": {
+    "10": {
+      "n_trips": 2
+    },
+    "128": {
+      "n_trips": 1
+    },
+    "130": {
+      "n_trips": 2
+    },
+    "132": {
+      "n_trips": 3
+    },
+    "200": {
+      "n_trips": 3
+    },
+    "201": {
+      "n_trips": 1
+    },
+    "213": {
+      "n_trips": 1
+    },
+    "220": {
+      "n_trips": 3
+    },
+    "232": {
+      "n_trips": 2
+    },
+    "252": {
+      "n_trips": 3
+    },
+    "258": {
+      "n_trips": 2
+    },
+    "268": {
+      "n_trips": 1
+    },
+    "270": {
+      "n_trips": 1
+    },
+    "272": {
+      "n_trips": 1
+    },
+    "276": {
+      "n_trips": 2
+    },
+    "283": {
+      "n_trips": 1
+    },
+    "309": {
+      "n_trips": 1
+    },
+    "337": {
+      "n_trips": 2
+    },
+    "349": {
+      "n_trips": 3
+    },
+    "350": {
+      "n_trips": 3
+    },
+    "355": {
+      "n_trips": 2
+    },
+    "367": {
+      "n_trips": 2
+    },
+    "371": {
+      "n_trips": 2
+    },
+    "382": {
+      "n_trips": 2
+    },
+    "384": {
+      "n_trips": 1
+    },
+    "388": {
+      "n_trips": 5
+    },
+    "399": {
+      "n_trips": 1
+    },
+    "400": {
+      "n_trips": 1
+    },
+    "407": {
+      "n_trips": 1
+    },
+    "418": {
+      "n_trips": 2
+    },
+    "422": {
+      "n_trips": 1
+    },
+    "458": {
+      "n_trips": 4
+    },
+    "459": {
+      "n_trips": 1
+    },
+    "465": {
+      "n_trips": 3
+    },
+    "477": {
+      "n_trips": 4
+    },
+    "490": {
+      "n_trips": 1
+    },
+    "492": {
+      "n_trips": 3
+    },
+    "494": {
+      "n_trips": 3
+    },
+    "507": {
+      "n_trips": 1
+    },
+    "516": {
+      "n_trips": 1
+    },
+    "529": {
+      "n_trips": 1
+    },
+    "538": {
+      "n_trips": 3
+    },
+    "546": {
+      "n_trips": 1
+    },
+    "550": {
+      "n_trips": 4
+    },
+    "561": {
+      "n_trips": 1
+    },
+    "565": {
+      "n_trips": 5
+    },
+    "574": {
+      "n_trips": 4
+    },
+    "584": {
+      "n_trips": 3
+    },
+    "124": {
+      "n_trips": 1
+    },
+    "135": {
+      "n_trips": 1
+    },
+    "162": {
+      "n_trips": 2
+    },
+    "196": {
+      "n_trips": 1
+    },
+    "205": {
+      "n_trips": 1
+    },
+    "208": {
+      "n_trips": 2
+    },
+    "214": {
+      "n_trips": 1
+    },
+    "223": {
+      "n_trips": 3
+    },
+    "231": {
+      "n_trips": 3
+    },
+    "282": {
+      "n_trips": 1
+    },
+    "299": {
+      "n_trips": 1
+    },
+    "313": {
+      "n_trips": 1
+    },
+    "324": {
+      "n_trips": 3
+    },
+    "351": {
+      "n_trips": 2
+    },
+    "366": {
+      "n_trips": 1
+    },
+    "372": {
+      "n_trips": 2
+    },
+    "410": {
+      "n_trips": 1
+    },
+    "428": {
+      "n_trips": 2
+    },
+    "429": {
+      "n_trips": 1
+    },
+    "438": {
+      "n_trips": 1
+    },
+    "448": {
+      "n_trips": 1
+    },
+    "450": {
+      "n_trips": 3
+    },
+    "451": {
+      "n_trips": 3
+    },
+    "452": {
+      "n_trips": 2
+    },
+    "457": {
+      "n_trips": 2
+    },
+    "462": {
+      "n_trips": 1
+    },
+    "466": {
+      "n_trips": 1
+    },
+    "480": {
+      "n_trips": 2
+    },
+    "484": {
+      "n_trips": 1
+    },
+    "488": {
+      "n_trips": 2
+    },
+    "531": {
+      "n_trips": 3
+    },
+    "560": {
+      "n_trips": 1
+    },
+    "575": {
+      "n_trips": 1
+    },
+    "577": {
+      "n_trips": 1
+    },
+    "588": {
+      "n_trips": 2
+    },
+    "595": {
+      "n_trips": 1
+    },
+    "610": {
+      "n_trips": 1
+    },
+    "154": {
+      "n_trips": 1
+    },
+    "241": {
+      "n_trips": 1
+    },
+    "353": {
+      "n_trips": 1
+    },
+    "383": {
+      "n_trips": 1
+    },
+    "441": {
+      "n_trips": 1
+    },
+    "447": {
+      "n_trips": 1
+    },
+    "597": {
+      "n_trips": 1
+    },
+    "180": {
+      "n_trips": 1
+    },
+    "285": {
+      "n_trips": 1
+    },
+    "522": {
+      "n_trips": 1
+    }
+  },
+  "diagnostic": {
+    "n_drivers_evaluated": 0,
+    "pass_fraction": null,
+    "verdict": "PILOT_SMOKE_ONLY",
+    "verdict_rule": "PASS iff pass_frac >= 0.80",
+    "per_driver": {}
+  },
+  "caveats": [
+    "grade is near-degenerate: raw Gradient is 83% zero with std~0.003; Gaussian assumption on z-scored grade is approximate",
+    "VehId is a vehicle used as a driver proxy; one-person-one-car is unknown",
+    "congestion (low-speed fraction) and load (Absolute Load[%]) are proxies, not ground truth",
+    "A1 PASS only clears the overlap precondition, NOT the counterfactual-validity claim",
+    "p_ref = pooled bootstrap; peer-group p_ref remains a pending G3 decision"
+  ]
+}

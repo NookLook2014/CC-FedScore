@@ -1,0 +1,370 @@
+{
+  "artifact": "cc_m1_score_full",
+  "purpose": "CC-FedScore M1 hard-gated context-bin experts: frozen P1/P3/P4 main experiments",
+  "prereg": "CC_FEDSCORE_PREREG_20261216.md (G3 FROZEN=LEVEL_B_GROUP; R1.4 M1 + second-dataset prereg)",
+  "claim_level_frozen": "LEVEL_B_GROUP (NOT upgraded by this script)",
+  "dataset": "eVED 54 weeks, trip-level cache data/metrics/trip_metrics_full.csv",
+  "n_trips": 31219,
+  "n_clients": 265,
+  "score_features": [
+    "harsh_accel",
+    "harsh_brake",
+    "overspeed",
+    "idle",
+    "speed_cv"
+  ],
+  "context_features": [
+    "grade_abs_mean",
+    "congestion_frac",
+    "load_mean"
+  ],
+  "truth_features": [
+    "energy_per_km",
+    "energy_mean",
+    "fuel_per_km"
+  ],
+  "frozen_config": {
+    "seed": 20261215,
+    "w_floor": 0.05,
+    "gps_coverage_min": 0.6,
+    "ess_min": 100.0,
+    "support_d2_cutoff": 9.0,
+    "pass_frac": 0.8,
+    "cov_reg": 0.001,
+    "n_ref": 2000,
+    "congestion_speed_kmh": 15.0,
+    "min_trips_per_driver": 30,
+    "standardize": true,
+    "n_bins": 3,
+    "bin_method": "pooled_tertile",
+    "k1_min_trips": 200,
+    "k1_min_drivers": 10,
+    "r2_min": 0.99,
+    "mse_max": 0.001,
+    "alpha": 0.05,
+    "tau_primary": 1.0,
+    "tau_sens": [
+      0.1,
+      0.5
+    ],
+    "n_seeds": 5
+  },
+  "m1_formulation": {
+    "y": "sum_b 1[z in b] * f_b(x | z in b)",
+    "expert": "within-bin conditional CDF scorer f_b",
+    "gating": "pooled tertile bin indicator (parameter-free, NO gradient upload)",
+    "weights": "global CRITIC (G3 decision), NOT w_j(z)",
+    "equivalence": "verbatim equivalent to frozen per-bin sufficient statistics + within-bin standardization",
+    "novelty_status": "terminology/parameterization restatement; NOT a new novelty claim"
+  },
+  "standardization": {
+    "mean": [
+      0.0008,
+      0.1873,
+      29.8975
+    ],
+    "std": [
+      0.0005,
+      0.1346,
+      10.7858
+    ],
+    "degenerate_dims_zeroed": [
+      false,
+      false,
+      false
+    ],
+    "method": "pooled z-score (same space as A1 / cc_support_killtest)"
+  },
+  "nan_imputation": {
+    "n_nan_cells": 9,
+    "method": "column-wise pooled median (verbatim eco_score_model rule)"
+  },
+  "global_critic_weights": [
+    0.212623,
+    0.218673,
+    0.217876,
+    0.176631,
+    0.174197
+  ],
+  "p1_context_conditioned_federated_consistency": {
+    "stratifications": {
+      "grade": {
+        "dim": 0,
+        "n_bins": 3,
+        "bin_sizes": [
+          10407,
+          10406,
+          10406
+        ],
+        "primary_tau": 1.0,
+        "tau_1_0": {
+          "r2": 1.0,
+          "mse": 6.1997765822872835e-30,
+          "pass": true,
+          "rule": "R2 >= 0.99 and MSE <= 1e-03"
+        },
+        "tau_sensitivity": {
+          "tau_0.1": {
+            "n_seeds": 5,
+            "r2_mean": 0.979887,
+            "r2_std": 0.007044,
+            "mse_mean": 0.000427221,
+            "mse_std": 0.000149621,
+            "note": "client-sampling error, NOT aggregation failure (eco C1 lesson)"
+          },
+          "tau_0.5": {
+            "n_seeds": 5,
+            "r2_mean": 0.997109,
+            "r2_std": 0.001228,
+            "mse_mean": 6.1418e-05,
+            "mse_std": 2.6074e-05,
+            "note": "client-sampling error, NOT aggregation failure (eco C1 lesson)"
+          }
+        },
+        "m1_empirical_cdf_vs_normal_approx": {
+          "r2": 0.9671011140836986,
+          "mse": 0.0006988055926855402,
+          "note": "diagnostic only; normal-CDF approx is the P1 primary estimator"
+        }
+      },
+      "congestion": {
+        "dim": 1,
+        "n_bins": 3,
+        "bin_sizes": [
+          10407,
+          10406,
+          10406
+        ],
+        "primary_tau": 1.0,
+        "tau_1_0": {
+          "r2": 1.0,
+          "mse": 1.557707523048234e-29,
+          "pass": true,
+          "rule": "R2 >= 0.99 and MSE <= 1e-03"
+        },
+        "tau_sensitivity": {
+          "tau_0.1": {
+            "n_seeds": 5,
+            "r2_mean": 0.983204,
+            "r2_std": 0.010665,
+            "mse_mean": 0.000375086,
+            "mse_std": 0.000238169,
+            "note": "client-sampling error, NOT aggregation failure (eco C1 lesson)"
+          },
+          "tau_0.5": {
+            "n_seeds": 5,
+            "r2_mean": 0.997432,
+            "r2_std": 0.0017,
+            "mse_mean": 5.7356e-05,
+            "mse_std": 3.7957e-05,
+            "note": "client-sampling error, NOT aggregation failure (eco C1 lesson)"
+          }
+        },
+        "m1_empirical_cdf_vs_normal_approx": {
+          "r2": 0.9751013164092818,
+          "mse": 0.0005560467172591852,
+          "note": "diagnostic only; normal-CDF approx is the P1 primary estimator"
+        }
+      },
+      "load": {
+        "dim": 2,
+        "n_bins": 3,
+        "bin_sizes": [
+          10407,
+          10406,
+          10406
+        ],
+        "primary_tau": 1.0,
+        "tau_1_0": {
+          "r2": 1.0,
+          "mse": 4.114964727866345e-30,
+          "pass": true,
+          "rule": "R2 >= 0.99 and MSE <= 1e-03"
+        },
+        "tau_sensitivity": {
+          "tau_0.1": {
+            "n_seeds": 5,
+            "r2_mean": 0.970969,
+            "r2_std": 0.013835,
+            "mse_mean": 0.000613707,
+            "mse_std": 0.000292469,
+            "note": "client-sampling error, NOT aggregation failure (eco C1 lesson)"
+          },
+          "tau_0.5": {
+            "n_seeds": 5,
+            "r2_mean": 0.997126,
+            "r2_std": 0.000354,
+            "mse_mean": 6.0749e-05,
+            "mse_std": 7.486e-06,
+            "note": "client-sampling error, NOT aggregation failure (eco C1 lesson)"
+          }
+        },
+        "m1_empirical_cdf_vs_normal_approx": {
+          "r2": 0.9582024818753717,
+          "mse": 0.0008835888389510235,
+          "note": "diagnostic only; normal-CDF approx is the P1 primary estimator"
+        }
+      }
+    },
+    "primary_rule": "conservative: ALL 3 dimension-wise stratifications must pass",
+    "overall_pass": true,
+    "verdict": "PASS"
+  },
+  "p3_privacy_context_granularity": {
+    "settings": [
+      {
+        "granularity": "global",
+        "dims": [],
+        "n_bins": 1,
+        "n_stat_scalars_comm_proxy": 25,
+        "n_empty_bins": 0,
+        "min_bin_size": 31219,
+        "max_bin_size": 31219,
+        "r2_vs_global_central": 1.0,
+        "mse_vs_global_central": 0.0
+      },
+      {
+        "granularity": "1dim",
+        "dims": [
+          0
+        ],
+        "n_bins": 3,
+        "n_stat_scalars_comm_proxy": 75,
+        "n_empty_bins": 0,
+        "min_bin_size": 10406,
+        "max_bin_size": 10407,
+        "r2_vs_global_central": 0.9450562407029127,
+        "mse_vs_global_central": 0.0011346261643007693
+      },
+      {
+        "granularity": "2dim",
+        "dims": [
+          0,
+          1
+        ],
+        "n_bins": 9,
+        "n_stat_scalars_comm_proxy": 225,
+        "n_empty_bins": 0,
+        "min_bin_size": 1758,
+        "max_bin_size": 5172,
+        "r2_vs_global_central": 0.6059924152265684,
+        "mse_vs_global_central": 0.008136525791757911
+      },
+      {
+        "granularity": "3dim",
+        "dims": [
+          0,
+          1,
+          2
+        ],
+        "n_bins": 27,
+        "n_stat_scalars_comm_proxy": 675,
+        "n_empty_bins": 0,
+        "min_bin_size": 313,
+        "max_bin_size": 2079,
+        "r2_vs_global_central": 0.5457736633541002,
+        "mse_vs_global_central": 0.009380084156350204
+      }
+    ],
+    "hard_threshold": null,
+    "note": "report curve only; granularity NEVER changes the primary criterion"
+  },
+  "p4_validity_after_standardization": {
+    "by_stratification": {
+      "grade": {
+        "dim": 0,
+        "n_finite": 31219,
+        "energy_per_km": {
+          "n": 31210,
+          "coverage": 0.9997,
+          "rho_after_standardization": -0.1991,
+          "p_after_standardization": 0.0,
+          "rho_before_standardization": -0.1994
+        },
+        "energy_mean": {
+          "n": 23173,
+          "coverage": 0.7423,
+          "rho_after_standardization": -0.1111,
+          "p_after_standardization": 0.0,
+          "rho_before_standardization": -0.1107
+        },
+        "fuel_per_km": {
+          "n": 31210,
+          "coverage": 0.9997,
+          "rho_after_standardization": 0.0603,
+          "p_after_standardization": 0.0,
+          "rho_before_standardization": 0.0596
+        }
+      },
+      "congestion": {
+        "dim": 1,
+        "n_finite": 31219,
+        "energy_per_km": {
+          "n": 31210,
+          "coverage": 0.9997,
+          "rho_after_standardization": -0.1916,
+          "p_after_standardization": 0.0,
+          "rho_before_standardization": -0.1842
+        },
+        "energy_mean": {
+          "n": 23173,
+          "coverage": 0.7423,
+          "rho_after_standardization": -0.23,
+          "p_after_standardization": 0.0,
+          "rho_before_standardization": -0.2351
+        },
+        "fuel_per_km": {
+          "n": 31210,
+          "coverage": 0.9997,
+          "rho_after_standardization": 0.0475,
+          "p_after_standardization": 0.0,
+          "rho_before_standardization": 0.0476
+        }
+      },
+      "load": {
+        "dim": 2,
+        "n_finite": 31219,
+        "energy_per_km": {
+          "n": 31210,
+          "coverage": 0.9997,
+          "rho_after_standardization": -0.1973,
+          "p_after_standardization": 0.0,
+          "rho_before_standardization": -0.1982
+        },
+        "energy_mean": {
+          "n": 23173,
+          "coverage": 0.7423,
+          "rho_after_standardization": -0.0953,
+          "p_after_standardization": 0.0,
+          "rho_before_standardization": -0.0988
+        },
+        "fuel_per_km": {
+          "n": 31210,
+          "coverage": 0.9997,
+          "rho_after_standardization": 0.0331,
+          "p_after_standardization": 0.0,
+          "rho_before_standardization": 0.0327
+        }
+      }
+    },
+    "primary": "grade stratification, truth = energy_per_km",
+    "rule": "NO positive threshold; negative result reported as-is",
+    "cn_track_reference_only": "rho=-0.060, p=0.328 (Eco-FedScore C2) is a cross-track caution, NOT this result"
+  },
+  "caveats": [
+    "Energy_Consumption and Gradient are eVED map-matched DERIVED fields, not on-board ground truth",
+    "fuel_per_km and energy_mean are ecological PROXIES, not measured emissions",
+    "VehId is a vehicle identifier used as driver proxy; one-person-one-car is unknown",
+    "improvement injection is SEMI-SYNTHETIC, not natural driving change",
+    "behaviour thresholds (2.0/-2.5 m/s^2, 1.05x limit) are pre-registered design choices, not community gold standard",
+    "C2 uses -rho convention: rho(s,better ecology) should be negative; positive rho => C2 fails",
+    "M1 is a restatement of frozen per-bin sufficient-statistic aggregation; NOT a new novelty claim and NOT 'first MoE driving score'",
+    "P1 uses a normal-CDF approximation (phi) so scores can be reconstructed from sufficient statistics; the empirical within-bin CDF version is reported as a robustness diagnostic, not as the primary estimator",
+    "Global CRITIC weights + within-bin standardization (G3 decision R1.2) are used; weights are NOT re-estimated per bin",
+    "P4 is measured AFTER group-level context standardization; negative results are reported as-is with no positive threshold",
+    "P2 (Delta_d fairness criterion) and psi_d remain SEALED; LEVEL_B_GROUP claim is not upgraded",
+    "Dimension-wise stratification is the PRIMARY analysis; combination bins are sensitivity only (PR §2.3)",
+    "Client = VehId (NOT driver); context covariates are derived/proxy fields and never enter the score",
+    "NaN cells in the behavioural domain are imputed with the column-wise pooled median, VERBATIM the eco_score_model rule; without it a whole bin's mu/sd becomes NaN"
+  ]
+}

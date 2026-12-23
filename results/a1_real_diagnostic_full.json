@@ -1,0 +1,2601 @@
+{
+  "artifact": "a1_real_diagnostic",
+  "purpose": "REAL eVED A1 overlap diagnostic; pilot mode is smoke-only",
+  "mode": "full",
+  "files_processed": [
+    "eVED_171101_week.csv",
+    "eVED_171108_week.csv",
+    "eVED_171115_week.csv",
+    "eVED_171122_week.csv",
+    "eVED_171129_week.csv",
+    "eVED_171206_week.csv",
+    "eVED_171213_week.csv",
+    "eVED_171220_week.csv",
+    "eVED_171227_week.csv",
+    "eVED_180103_week.csv",
+    "eVED_180110_week.csv",
+    "eVED_180117_week.csv",
+    "eVED_180124_week.csv",
+    "eVED_180131_week.csv",
+    "eVED_180207_week.csv",
+    "eVED_180214_week.csv",
+    "eVED_180221_week.csv",
+    "eVED_180228_week.csv",
+    "eVED_180307_week.csv",
+    "eVED_180314_week.csv",
+    "eVED_180321_week.csv",
+    "eVED_180328_week.csv",
+    "eVED_180404_week.csv",
+    "eVED_180411_week.csv",
+    "eVED_180418_week.csv",
+    "eVED_180425_week.csv",
+    "eVED_180502_week.csv",
+    "eVED_180509_week.csv",
+    "eVED_180516_week.csv",
+    "eVED_180523_week.csv",
+    "eVED_180530_week.csv",
+    "eVED_180606_week.csv",
+    "eVED_180613_week.csv",
+    "eVED_180620_week.csv",
+    "eVED_180627_week.csv",
+    "eVED_180704_week.csv",
+    "eVED_180711_week.csv",
+    "eVED_180718_week.csv",
+    "eVED_180725_week.csv",
+    "eVED_180801_week.csv",
+    "eVED_180808_week.csv",
+    "eVED_180815_week.csv",
+    "eVED_180822_week.csv",
+    "eVED_180829_week.csv",
+    "eVED_180905_week.csv",
+    "eVED_180912_week.csv",
+    "eVED_180919_week.csv",
+    "eVED_180926_week.csv",
+    "eVED_181003_week.csv",
+    "eVED_181010_week.csv",
+    "eVED_181017_week.csv",
+    "eVED_181024_week.csv",
+    "eVED_181031_week.csv",
+    "eVED_181107_week.csv"
+  ],
+  "n_files": 54,
+  "frozen_config": {
+    "seed": 20261215,
+    "w_floor": 0.05,
+    "gps_coverage_min": 0.6,
+    "ess_min": 100.0,
+    "support_d2_cutoff": 9.0,
+    "pass_frac": 0.8,
+    "cov_reg": 0.001,
+    "n_ref": 2000
+  },
+  "real_data_design": {
+    "grade": "mean(|Gradient|) per trip",
+    "congestion": "frac(speed < 15.0 km/h) per trip",
+    "load": "mean(Absolute Load[%]) over non-null timesteps",
+    "min_trips_per_driver": 30,
+    "standardize": true,
+    "trip_key": "(VehId, file, Trip)",
+    "p_ref": "pooled bootstrap of evaluated drivers' trip contexts"
+  },
+  "raw_stats": {
+    "n_trips_total": 32552,
+    "dropped_trips": 0,
+    "imputed_load_trips": 8107,
+    "grade_raw_mean": 0.00083597401344934,
+    "grade_raw_std": 0.0005616414991084938,
+    "grade_raw_zero_frac": 0.0002150405505038093,
+    "congestion_raw_mean": 0.18917657639943636,
+    "load_raw_mean": 30.066176044730547
+  },
+  "standardization": {
+    "mean": [
+      0.0008367652838792791,
+      0.18729534339158563,
+      29.897524758584904
+    ],
+    "std": [
+      0.0005209607113775846,
+      0.13462538738450092,
+      10.785782170356969
+    ],
+    "degenerate_dims": [],
+    "load_impute_value_raw": 29.482835592705957
+  },
+  "n_drivers_total": 384,
+  "n_drivers_excluded_low_trips": 119,
+  "excluded_drivers": {
+    "160": {
+      "n_trips": 27
+    },
+    "165": {
+      "n_trips": 15
+    },
+    "176": {
+      "n_trips": 28
+    },
+    "189": {
+      "n_trips": 15
+    },
+    "207": {
+      "n_trips": 11
+    },
+    "212": {
+      "n_trips": 7
+    },
+    "240": {
+      "n_trips": 17
+    },
+    "260": {
+      "n_trips": 10
+    },
+    "298": {
+      "n_trips": 19
+    },
+    "344": {
+      "n_trips": 22
+    },
+    "378": {
+      "n_trips": 27
+    },
+    "433": {
+      "n_trips": 19
+    },
+    "434": {
+      "n_trips": 2
+    },
+    "497": {
+      "n_trips": 14
+    },
+    "516": {
+      "n_trips": 26
+    },
+    "108": {
+      "n_trips": 27
+    },
+    "110": {
+      "n_trips": 18
+    },
+    "150": {
+      "n_trips": 3
+    },
+    "215": {
+      "n_trips": 26
+    },
+    "246": {
+      "n_trips": 23
+    },
+    "257": {
+      "n_trips": 22
+    },
+    "315": {
+      "n_trips": 11
+    },
+    "330": {
+      "n_trips": 2
+    },
+    "432": {
+      "n_trips": 4
+    },
+    "543": {
+      "n_trips": 13
+    },
+    "555": {
+      "n_trips": 14
+    },
+    "587": {
+      "n_trips": 21
+    },
+    "217": {
+      "n_trips": 6
+    },
+    "222": {
+      "n_trips": 2
+    },
+    "234": {
+      "n_trips": 20
+    },
+    "426": {
+      "n_trips": 5
+    },
+    "126": {
+      "n_trips": 9
+    },
+    "243": {
+      "n_trips": 19
+    },
+    "264": {
+      "n_trips": 17
+    },
+    "368": {
+      "n_trips": 9
+    },
+    "473": {
+      "n_trips": 18
+    },
+    "498": {
+      "n_trips": 8
+    },
+    "548": {
+      "n_trips": 18
+    },
+    "153": {
+      "n_trips": 22
+    },
+    "293": {
+      "n_trips": 7
+    },
+    "312": {
+      "n_trips": 16
+    },
+    "413": {
+      "n_trips": 23
+    },
+    "578": {
+      "n_trips": 15
+    },
+    "143": {
+      "n_trips": 20
+    },
+    "254": {
+      "n_trips": 4
+    },
+    "571": {
+      "n_trips": 6
+    },
+    "2": {
+      "n_trips": 11
+    },
+    "164": {
+      "n_trips": 15
+    },
+    "487": {
+      "n_trips": 29
+    },
+    "137": {
+      "n_trips": 3
+    },
+    "191": {
+      "n_trips": 19
+    },
+    "313": {
+      "n_trips": 21
+    },
+    "329": {
+      "n_trips": 10
+    },
+    "129": {
+      "n_trips": 6
+    },
+    "414": {
+      "n_trips": 11
+    },
+    "211": {
+      "n_trips": 14
+    },
+    "148": {
+      "n_trips": 16
+    },
+    "389": {
+      "n_trips": 29
+    },
+    "187": {
+      "n_trips": 2
+    },
+    "206": {
+      "n_trips": 16
+    },
+    "138": {
+      "n_trips": 11
+    },
+    "360": {
+      "n_trips": 11
+    },
+    "379": {
+      "n_trips": 4
+    },
+    "602": {
+      "n_trips": 29
+    },
+    "120": {
+      "n_trips": 3
+    },
+    "159": {
+      "n_trips": 3
+    },
+    "545": {
+      "n_trips": 13
+    },
+    "580": {
+      "n_trips": 13
+    },
+    "172": {
+      "n_trips": 2
+    },
+    "247": {
+      "n_trips": 2
+    },
+    "380": {
+      "n_trips": 2
+    },
+    "558": {
+      "n_trips": 3
+    },
+    "297": {
+      "n_trips": 19
+    },
+    "214": {
+      "n_trips": 14
+    },
+    "357": {
+      "n_trips": 12
+    },
+    "461": {
+      "n_trips": 13
+    },
+    "255": {
+      "n_trips": 7
+    },
+    "325": {
+      "n_trips": 4
+    },
+    "348": {
+      "n_trips": 15
+    },
+    "328": {
+      "n_trips": 5
+    },
+    "306": {
+      "n_trips": 11
+    },
+    "573": {
+      "n_trips": 21
+    },
+    "321": {
+      "n_trips": 9
+    },
+    "141": {
+      "n_trips": 12
+    },
+    "190": {
+      "n_trips": 1
+    },
+    "9": {
+      "n_trips": 6
+    },
+    "238": {
+      "n_trips": 1
+    },
+    "539": {
+      "n_trips": 18
+    },
+    "600": {
+      "n_trips": 16
+    },
+    "7": {
+      "n_trips": 2
+    },
+    "169": {
+      "n_trips": 5
+    },
+    "567": {
+      "n_trips": 14
+    },
+    "618": {
+      "n_trips": 7
+    },
+    "616": {
+      "n_trips": 2
+    },
+    "376": {
+      "n_trips": 9
+    },
+    "270": {
+      "n_trips": 19
+    },
+    "288": {
+      "n_trips": 5
+    },
+    "274": {
+      "n_trips": 4
+    },
+    "333": {
+      "n_trips": 2
+    },
+    "119": {
+      "n_trips": 5
+    },
+    "541": {
+      "n_trips": 10
+    },
+    "527": {
+      "n_trips": 6
+    },
+    "262": {
+      "n_trips": 2
+    },
+    "199": {
+      "n_trips": 26
+    },
+    "401": {
+      "n_trips": 13
+    },
+    "354": {
+      "n_trips": 4
+    },
+    "302": {
+      "n_trips": 4
+    },
+    "625": {
+      "n_trips": 2
+    },
+    "630": {
+      "n_trips": 1
+    },
+    "193": {
+      "n_trips": 8
+    },
+    "517": {
+      "n_trips": 1
+    },
+    "300": {
+      "n_trips": 4
+    },
+    "332": {
+      "n_trips": 1
+    },
+    "505": {
+      "n_trips": 1
+    },
+    "485": {
+      "n_trips": 1
+    },
+    "318": {
+      "n_trips": 3
+    },
+    "552": {
+      "n_trips": 1
+    },
+    "280": {
+      "n_trips": 1
+    },
+    "131": {
+      "n_trips": 1
+    }
+  },
+  "diagnostic": {
+    "n_drivers_evaluated": 265,
+    "pass_fraction": 0.5094,
+    "verdict": "KILL",
+    "verdict_rule": "PASS iff pass_frac >= 0.80",
+    "per_driver": {
+      "5": {
+        "gps_coverage": 0.8925,
+        "support_coverage": 0.8585,
+        "ess": 1066.5,
+        "leverage_max_d2": 1912.394,
+        "w_median": 0.928426,
+        "passed": true
+      },
+      "8": {
+        "gps_coverage": 0.7675,
+        "support_coverage": 0.733,
+        "ess": 1.55,
+        "leverage_max_d2": 7497.54,
+        "w_median": 0.727486,
+        "passed": false
+      },
+      "10": {
+        "gps_coverage": 0.3515,
+        "support_coverage": 0.2985,
+        "ess": 376.78,
+        "leverage_max_d2": 545389.343,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "11": {
+        "gps_coverage": 0.364,
+        "support_coverage": 0.3155,
+        "ess": 485.91,
+        "leverage_max_d2": 545388.618,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "12": {
+        "gps_coverage": 0.8165,
+        "support_coverage": 0.7075,
+        "ess": 964.1,
+        "leverage_max_d2": 6117.578,
+        "w_median": 1.51749,
+        "passed": true
+      },
+      "115": {
+        "gps_coverage": 0.551,
+        "support_coverage": 0.4785,
+        "ess": 281.38,
+        "leverage_max_d2": 3749.383,
+        "w_median": 0.076834,
+        "passed": false
+      },
+      "116": {
+        "gps_coverage": 0.505,
+        "support_coverage": 0.367,
+        "ess": 19.36,
+        "leverage_max_d2": 17514.742,
+        "w_median": 0.055315,
+        "passed": false
+      },
+      "123": {
+        "gps_coverage": 0.92,
+        "support_coverage": 0.866,
+        "ess": 1345.41,
+        "leverage_max_d2": 5110.486,
+        "w_median": 2.420762,
+        "passed": true
+      },
+      "124": {
+        "gps_coverage": 0.7655,
+        "support_coverage": 0.693,
+        "ess": 751.85,
+        "leverage_max_d2": 3775.551,
+        "w_median": 0.562957,
+        "passed": true
+      },
+      "125": {
+        "gps_coverage": 0.88,
+        "support_coverage": 0.791,
+        "ess": 1030.62,
+        "leverage_max_d2": 5074.581,
+        "w_median": 1.16681,
+        "passed": true
+      },
+      "128": {
+        "gps_coverage": 0.354,
+        "support_coverage": 0.2985,
+        "ess": 398.17,
+        "leverage_max_d2": 545391.223,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "130": {
+        "gps_coverage": 0.8345,
+        "support_coverage": 0.7935,
+        "ess": 7.79,
+        "leverage_max_d2": 5941.61,
+        "w_median": 1.723536,
+        "passed": false
+      },
+      "132": {
+        "gps_coverage": 0.852,
+        "support_coverage": 0.7875,
+        "ess": 582.42,
+        "leverage_max_d2": 6446.655,
+        "w_median": 1.495621,
+        "passed": true
+      },
+      "133": {
+        "gps_coverage": 0.819,
+        "support_coverage": 0.736,
+        "ess": 902.08,
+        "leverage_max_d2": 11901.31,
+        "w_median": 2.073926,
+        "passed": true
+      },
+      "135": {
+        "gps_coverage": 0.8415,
+        "support_coverage": 0.698,
+        "ess": 912.44,
+        "leverage_max_d2": 8350.929,
+        "w_median": 1.422902,
+        "passed": true
+      },
+      "139": {
+        "gps_coverage": 0.9035,
+        "support_coverage": 0.8245,
+        "ess": 1271.54,
+        "leverage_max_d2": 4342.977,
+        "w_median": 2.101794,
+        "passed": true
+      },
+      "140": {
+        "gps_coverage": 0.8905,
+        "support_coverage": 0.8325,
+        "ess": 138.12,
+        "leverage_max_d2": 7671.188,
+        "w_median": 1.912598,
+        "passed": true
+      },
+      "142": {
+        "gps_coverage": 0.824,
+        "support_coverage": 0.732,
+        "ess": 922.58,
+        "leverage_max_d2": 7789.527,
+        "w_median": 1.615122,
+        "passed": true
+      },
+      "145": {
+        "gps_coverage": 0.804,
+        "support_coverage": 0.6745,
+        "ess": 864.02,
+        "leverage_max_d2": 15036.061,
+        "w_median": 1.69556,
+        "passed": true
+      },
+      "147": {
+        "gps_coverage": 0.7865,
+        "support_coverage": 0.6875,
+        "ess": 791.62,
+        "leverage_max_d2": 11640.401,
+        "w_median": 0.762869,
+        "passed": true
+      },
+      "149": {
+        "gps_coverage": 0.7925,
+        "support_coverage": 0.683,
+        "ess": 777.01,
+        "leverage_max_d2": 9548.186,
+        "w_median": 0.73632,
+        "passed": true
+      },
+      "154": {
+        "gps_coverage": 0.94,
+        "support_coverage": 0.899,
+        "ess": 121.12,
+        "leverage_max_d2": 4623.879,
+        "w_median": 1.57491,
+        "passed": true
+      },
+      "155": {
+        "gps_coverage": 0.9155,
+        "support_coverage": 0.848,
+        "ess": 1072.2,
+        "leverage_max_d2": 5599.751,
+        "w_median": 1.922519,
+        "passed": true
+      },
+      "156": {
+        "gps_coverage": 0.927,
+        "support_coverage": 0.865,
+        "ess": 1362.19,
+        "leverage_max_d2": 6720.302,
+        "w_median": 2.22522,
+        "passed": true
+      },
+      "157": {
+        "gps_coverage": 0.8975,
+        "support_coverage": 0.8395,
+        "ess": 1261.29,
+        "leverage_max_d2": 7581.838,
+        "w_median": 2.228235,
+        "passed": true
+      },
+      "161": {
+        "gps_coverage": 0.8335,
+        "support_coverage": 0.787,
+        "ess": 9.51,
+        "leverage_max_d2": 11060.439,
+        "w_median": 1.547762,
+        "passed": false
+      },
+      "162": {
+        "gps_coverage": 0.8635,
+        "support_coverage": 0.7765,
+        "ess": 1018.01,
+        "leverage_max_d2": 6025.626,
+        "w_median": 1.671729,
+        "passed": true
+      },
+      "163": {
+        "gps_coverage": 0.7575,
+        "support_coverage": 0.675,
+        "ess": 2.72,
+        "leverage_max_d2": 16615.52,
+        "w_median": 1.188059,
+        "passed": false
+      },
+      "167": {
+        "gps_coverage": 0.725,
+        "support_coverage": 0.597,
+        "ess": 747.23,
+        "leverage_max_d2": 14072.315,
+        "w_median": 1.053561,
+        "passed": true
+      },
+      "174": {
+        "gps_coverage": 0.3625,
+        "support_coverage": 0.319,
+        "ess": 446.9,
+        "leverage_max_d2": 545390.942,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "179": {
+        "gps_coverage": 0.686,
+        "support_coverage": 0.623,
+        "ess": 3.68,
+        "leverage_max_d2": 18247.743,
+        "w_median": 0.586549,
+        "passed": false
+      },
+      "180": {
+        "gps_coverage": 0.342,
+        "support_coverage": 0.2295,
+        "ess": 240.58,
+        "leverage_max_d2": 545399.343,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "181": {
+        "gps_coverage": 0.365,
+        "support_coverage": 0.319,
+        "ess": 468.87,
+        "leverage_max_d2": 545391.645,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "184": {
+        "gps_coverage": 0.8265,
+        "support_coverage": 0.7435,
+        "ess": 875.55,
+        "leverage_max_d2": 7877.059,
+        "w_median": 0.768483,
+        "passed": true
+      },
+      "185": {
+        "gps_coverage": 0.811,
+        "support_coverage": 0.7325,
+        "ess": 761.41,
+        "leverage_max_d2": 6803.767,
+        "w_median": 0.682579,
+        "passed": true
+      },
+      "192": {
+        "gps_coverage": 0.8795,
+        "support_coverage": 0.814,
+        "ess": 1074.53,
+        "leverage_max_d2": 4892.656,
+        "w_median": 1.186681,
+        "passed": true
+      },
+      "195": {
+        "gps_coverage": 0.853,
+        "support_coverage": 0.7555,
+        "ess": 854.06,
+        "leverage_max_d2": 7399.849,
+        "w_median": 1.891017,
+        "passed": true
+      },
+      "196": {
+        "gps_coverage": 0.365,
+        "support_coverage": 0.3115,
+        "ess": 475.93,
+        "leverage_max_d2": 545390.333,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "200": {
+        "gps_coverage": 0.791,
+        "support_coverage": 0.665,
+        "ess": 852.59,
+        "leverage_max_d2": 9256.954,
+        "w_median": 1.320159,
+        "passed": true
+      },
+      "201": {
+        "gps_coverage": 0.7035,
+        "support_coverage": 0.617,
+        "ess": 526.81,
+        "leverage_max_d2": 11649.085,
+        "w_median": 0.580189,
+        "passed": true
+      },
+      "202": {
+        "gps_coverage": 0.779,
+        "support_coverage": 0.7175,
+        "ess": 53.53,
+        "leverage_max_d2": 5510.512,
+        "w_median": 0.548179,
+        "passed": false
+      },
+      "203": {
+        "gps_coverage": 0.364,
+        "support_coverage": 0.321,
+        "ess": 31.15,
+        "leverage_max_d2": 545389.511,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "205": {
+        "gps_coverage": 0.3655,
+        "support_coverage": 0.3255,
+        "ess": 478.44,
+        "leverage_max_d2": 545390.088,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "208": {
+        "gps_coverage": 0.826,
+        "support_coverage": 0.742,
+        "ess": 876.27,
+        "leverage_max_d2": 8190.591,
+        "w_median": 2.192443,
+        "passed": true
+      },
+      "209": {
+        "gps_coverage": 0.7665,
+        "support_coverage": 0.647,
+        "ess": 824.91,
+        "leverage_max_d2": 6597.087,
+        "w_median": 0.836421,
+        "passed": true
+      },
+      "213": {
+        "gps_coverage": 0.3625,
+        "support_coverage": 0.309,
+        "ess": 447.08,
+        "leverage_max_d2": 545391.975,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "216": {
+        "gps_coverage": 0.8885,
+        "support_coverage": 0.843,
+        "ess": 18.82,
+        "leverage_max_d2": 5311.729,
+        "w_median": 2.176706,
+        "passed": false
+      },
+      "218": {
+        "gps_coverage": 0.3555,
+        "support_coverage": 0.2925,
+        "ess": 254.5,
+        "leverage_max_d2": 545395.042,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "220": {
+        "gps_coverage": 0.6345,
+        "support_coverage": 0.5795,
+        "ess": 22.79,
+        "leverage_max_d2": 3330.731,
+        "w_median": 0.400635,
+        "passed": false
+      },
+      "223": {
+        "gps_coverage": 0.1985,
+        "support_coverage": 0.091,
+        "ess": 20.07,
+        "leverage_max_d2": 16326.806,
+        "w_median": 0.002709,
+        "passed": false
+      },
+      "225": {
+        "gps_coverage": 0.8905,
+        "support_coverage": 0.8305,
+        "ess": 926.94,
+        "leverage_max_d2": 2766.938,
+        "w_median": 0.536968,
+        "passed": true
+      },
+      "228": {
+        "gps_coverage": 0.366,
+        "support_coverage": 0.3225,
+        "ess": 473.31,
+        "leverage_max_d2": 545389.648,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "230": {
+        "gps_coverage": 0.77,
+        "support_coverage": 0.6575,
+        "ess": 235.65,
+        "leverage_max_d2": 10637.441,
+        "w_median": 1.228654,
+        "passed": true
+      },
+      "231": {
+        "gps_coverage": 0.7855,
+        "support_coverage": 0.696,
+        "ess": 833.25,
+        "leverage_max_d2": 4808.047,
+        "w_median": 0.922104,
+        "passed": true
+      },
+      "232": {
+        "gps_coverage": 0.8705,
+        "support_coverage": 0.804,
+        "ess": 33.05,
+        "leverage_max_d2": 9045.372,
+        "w_median": 2.133381,
+        "passed": false
+      },
+      "233": {
+        "gps_coverage": 0.881,
+        "support_coverage": 0.8085,
+        "ess": 1145.81,
+        "leverage_max_d2": 5724.844,
+        "w_median": 1.748098,
+        "passed": true
+      },
+      "235": {
+        "gps_coverage": 0.358,
+        "support_coverage": 0.317,
+        "ess": 5.46,
+        "leverage_max_d2": 545390.769,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "237": {
+        "gps_coverage": 0.341,
+        "support_coverage": 0.283,
+        "ess": 65.99,
+        "leverage_max_d2": 545389.527,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "241": {
+        "gps_coverage": 0.782,
+        "support_coverage": 0.676,
+        "ess": 762.41,
+        "leverage_max_d2": 5315.681,
+        "w_median": 0.938614,
+        "passed": true
+      },
+      "242": {
+        "gps_coverage": 0.7715,
+        "support_coverage": 0.747,
+        "ess": 909.52,
+        "leverage_max_d2": 3313.195,
+        "w_median": 0.879858,
+        "passed": true
+      },
+      "244": {
+        "gps_coverage": 0.8245,
+        "support_coverage": 0.7625,
+        "ess": 1117.39,
+        "leverage_max_d2": 7175.102,
+        "w_median": 1.482466,
+        "passed": true
+      },
+      "248": {
+        "gps_coverage": 0.886,
+        "support_coverage": 0.81,
+        "ess": 1195.07,
+        "leverage_max_d2": 7230.056,
+        "w_median": 2.147437,
+        "passed": true
+      },
+      "249": {
+        "gps_coverage": 0.362,
+        "support_coverage": 0.306,
+        "ess": 451.07,
+        "leverage_max_d2": 545389.913,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "250": {
+        "gps_coverage": 0.751,
+        "support_coverage": 0.6815,
+        "ess": 7.9,
+        "leverage_max_d2": 11411.555,
+        "w_median": 1.000148,
+        "passed": false
+      },
+      "251": {
+        "gps_coverage": 0.352,
+        "support_coverage": 0.2835,
+        "ess": 347.96,
+        "leverage_max_d2": 545394.789,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "252": {
+        "gps_coverage": 0.358,
+        "support_coverage": 0.309,
+        "ess": 36.11,
+        "leverage_max_d2": 545393.25,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "258": {
+        "gps_coverage": 0.6125,
+        "support_coverage": 0.5755,
+        "ess": 1.0,
+        "leverage_max_d2": 3819.351,
+        "w_median": 0.175733,
+        "passed": false
+      },
+      "259": {
+        "gps_coverage": 0.3425,
+        "support_coverage": 0.279,
+        "ess": 133.14,
+        "leverage_max_d2": 545391.866,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "265": {
+        "gps_coverage": 0.65,
+        "support_coverage": 0.546,
+        "ess": 166.42,
+        "leverage_max_d2": 13751.013,
+        "w_median": 0.413424,
+        "passed": true
+      },
+      "266": {
+        "gps_coverage": 0.3615,
+        "support_coverage": 0.307,
+        "ess": 435.97,
+        "leverage_max_d2": 545391.559,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "267": {
+        "gps_coverage": 0.812,
+        "support_coverage": 0.6705,
+        "ess": 842.61,
+        "leverage_max_d2": 12097.973,
+        "w_median": 1.563256,
+        "passed": true
+      },
+      "268": {
+        "gps_coverage": 0.8025,
+        "support_coverage": 0.7025,
+        "ess": 868.7,
+        "leverage_max_d2": 6990.378,
+        "w_median": 1.312625,
+        "passed": true
+      },
+      "269": {
+        "gps_coverage": 0.364,
+        "support_coverage": 0.3275,
+        "ess": 347.76,
+        "leverage_max_d2": 545390.621,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "271": {
+        "gps_coverage": 0.8195,
+        "support_coverage": 0.775,
+        "ess": 713.61,
+        "leverage_max_d2": 4019.218,
+        "w_median": 0.763955,
+        "passed": true
+      },
+      "272": {
+        "gps_coverage": 0.7235,
+        "support_coverage": 0.8265,
+        "ess": 2.0,
+        "leverage_max_d2": 1887.293,
+        "w_median": 0.210821,
+        "passed": false
+      },
+      "273": {
+        "gps_coverage": 0.833,
+        "support_coverage": 0.772,
+        "ess": 31.79,
+        "leverage_max_d2": 7177.347,
+        "w_median": 1.548702,
+        "passed": false
+      },
+      "275": {
+        "gps_coverage": 0.761,
+        "support_coverage": 0.7,
+        "ess": 5.57,
+        "leverage_max_d2": 6421.259,
+        "w_median": 0.708907,
+        "passed": false
+      },
+      "276": {
+        "gps_coverage": 0.69,
+        "support_coverage": 0.527,
+        "ess": 507.68,
+        "leverage_max_d2": 17023.849,
+        "w_median": 0.517811,
+        "passed": true
+      },
+      "278": {
+        "gps_coverage": 0.874,
+        "support_coverage": 0.7415,
+        "ess": 969.22,
+        "leverage_max_d2": 7893.95,
+        "w_median": 1.347131,
+        "passed": true
+      },
+      "282": {
+        "gps_coverage": 0.359,
+        "support_coverage": 0.3075,
+        "ess": 273.91,
+        "leverage_max_d2": 545394.647,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "283": {
+        "gps_coverage": 0.707,
+        "support_coverage": 0.582,
+        "ess": 624.7,
+        "leverage_max_d2": 10063.902,
+        "w_median": 0.464268,
+        "passed": true
+      },
+      "285": {
+        "gps_coverage": 0.7945,
+        "support_coverage": 0.728,
+        "ess": 70.74,
+        "leverage_max_d2": 10103.983,
+        "w_median": 1.538384,
+        "passed": false
+      },
+      "286": {
+        "gps_coverage": 0.352,
+        "support_coverage": 0.2835,
+        "ess": 34.31,
+        "leverage_max_d2": 545396.069,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "289": {
+        "gps_coverage": 0.7325,
+        "support_coverage": 0.647,
+        "ess": 70.21,
+        "leverage_max_d2": 10282.774,
+        "w_median": 1.024487,
+        "passed": false
+      },
+      "291": {
+        "gps_coverage": 0.892,
+        "support_coverage": 0.8545,
+        "ess": 19.87,
+        "leverage_max_d2": 6866.854,
+        "w_median": 1.35849,
+        "passed": false
+      },
+      "292": {
+        "gps_coverage": 0.6825,
+        "support_coverage": 0.6615,
+        "ess": 1.0,
+        "leverage_max_d2": 3207.233,
+        "w_median": 0.464193,
+        "passed": false
+      },
+      "299": {
+        "gps_coverage": 0.848,
+        "support_coverage": 0.766,
+        "ess": 1105.69,
+        "leverage_max_d2": 8527.8,
+        "w_median": 2.340368,
+        "passed": true
+      },
+      "301": {
+        "gps_coverage": 0.3585,
+        "support_coverage": 0.3285,
+        "ess": 1.0,
+        "leverage_max_d2": 545390.001,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "303": {
+        "gps_coverage": 0.364,
+        "support_coverage": 0.3075,
+        "ess": 438.16,
+        "leverage_max_d2": 545392.155,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "304": {
+        "gps_coverage": 0.3555,
+        "support_coverage": 0.2695,
+        "ess": 123.81,
+        "leverage_max_d2": 5582.888,
+        "w_median": 0.012059,
+        "passed": false
+      },
+      "307": {
+        "gps_coverage": 0.842,
+        "support_coverage": 0.7805,
+        "ess": 760.93,
+        "leverage_max_d2": 6838.568,
+        "w_median": 1.808466,
+        "passed": true
+      },
+      "308": {
+        "gps_coverage": 0.5675,
+        "support_coverage": 0.4845,
+        "ess": 15.85,
+        "leverage_max_d2": 12004.659,
+        "w_median": 0.095078,
+        "passed": false
+      },
+      "309": {
+        "gps_coverage": 0.799,
+        "support_coverage": 0.694,
+        "ess": 785.56,
+        "leverage_max_d2": 10782.577,
+        "w_median": 1.674815,
+        "passed": true
+      },
+      "311": {
+        "gps_coverage": 0.601,
+        "support_coverage": 0.5255,
+        "ess": 25.15,
+        "leverage_max_d2": 6436.217,
+        "w_median": 0.119723,
+        "passed": false
+      },
+      "319": {
+        "gps_coverage": 0.828,
+        "support_coverage": 0.752,
+        "ess": 1003.97,
+        "leverage_max_d2": 6395.659,
+        "w_median": 1.360898,
+        "passed": true
+      },
+      "323": {
+        "gps_coverage": 0.371,
+        "support_coverage": 0.2495,
+        "ess": 189.96,
+        "leverage_max_d2": 10883.668,
+        "w_median": 0.011738,
+        "passed": false
+      },
+      "324": {
+        "gps_coverage": 0.7215,
+        "support_coverage": 0.615,
+        "ess": 766.04,
+        "leverage_max_d2": 13164.827,
+        "w_median": 1.026488,
+        "passed": true
+      },
+      "326": {
+        "gps_coverage": 0.785,
+        "support_coverage": 0.7465,
+        "ess": 23.3,
+        "leverage_max_d2": 7146.161,
+        "w_median": 0.438702,
+        "passed": false
+      },
+      "334": {
+        "gps_coverage": 0.785,
+        "support_coverage": 0.73,
+        "ess": 102.44,
+        "leverage_max_d2": 4900.874,
+        "w_median": 0.366611,
+        "passed": true
+      },
+      "337": {
+        "gps_coverage": 0.7655,
+        "support_coverage": 0.6635,
+        "ess": 733.02,
+        "leverage_max_d2": 14548.789,
+        "w_median": 1.345844,
+        "passed": true
+      },
+      "338": {
+        "gps_coverage": 0.8895,
+        "support_coverage": 0.881,
+        "ess": 2.0,
+        "leverage_max_d2": 1935.761,
+        "w_median": 0.844609,
+        "passed": false
+      },
+      "340": {
+        "gps_coverage": 0.879,
+        "support_coverage": 0.7815,
+        "ess": 1116.53,
+        "leverage_max_d2": 7783.646,
+        "w_median": 2.30823,
+        "passed": true
+      },
+      "345": {
+        "gps_coverage": 0.863,
+        "support_coverage": 0.7715,
+        "ess": 1111.2,
+        "leverage_max_d2": 6270.071,
+        "w_median": 2.238788,
+        "passed": true
+      },
+      "346": {
+        "gps_coverage": 0.5495,
+        "support_coverage": 0.5205,
+        "ess": 1.0,
+        "leverage_max_d2": 2347.152,
+        "w_median": 0.092149,
+        "passed": false
+      },
+      "347": {
+        "gps_coverage": 0.8565,
+        "support_coverage": 0.7765,
+        "ess": 981.57,
+        "leverage_max_d2": 6654.611,
+        "w_median": 1.191437,
+        "passed": true
+      },
+      "349": {
+        "gps_coverage": 0.6995,
+        "support_coverage": 0.6205,
+        "ess": 485.67,
+        "leverage_max_d2": 5540.234,
+        "w_median": 0.215718,
+        "passed": true
+      },
+      "350": {
+        "gps_coverage": 0.7885,
+        "support_coverage": 0.6745,
+        "ess": 807.37,
+        "leverage_max_d2": 13154.375,
+        "w_median": 1.249334,
+        "passed": true
+      },
+      "351": {
+        "gps_coverage": 0.8515,
+        "support_coverage": 0.775,
+        "ess": 890.65,
+        "leverage_max_d2": 4452.256,
+        "w_median": 1.047243,
+        "passed": true
+      },
+      "353": {
+        "gps_coverage": 0.5455,
+        "support_coverage": 0.506,
+        "ess": 161.74,
+        "leverage_max_d2": 3060.459,
+        "w_median": 0.100891,
+        "passed": false
+      },
+      "355": {
+        "gps_coverage": 0.6195,
+        "support_coverage": 0.5665,
+        "ess": 670.99,
+        "leverage_max_d2": 2856.982,
+        "w_median": 0.367683,
+        "passed": true
+      },
+      "356": {
+        "gps_coverage": 0.832,
+        "support_coverage": 0.769,
+        "ess": 600.67,
+        "leverage_max_d2": 7115.047,
+        "w_median": 1.73929,
+        "passed": true
+      },
+      "359": {
+        "gps_coverage": 0.797,
+        "support_coverage": 0.7955,
+        "ess": 2.0,
+        "leverage_max_d2": 7081.311,
+        "w_median": 0.684044,
+        "passed": false
+      },
+      "366": {
+        "gps_coverage": 0.9,
+        "support_coverage": 0.836,
+        "ess": 1281.15,
+        "leverage_max_d2": 4915.371,
+        "w_median": 2.348033,
+        "passed": true
+      },
+      "367": {
+        "gps_coverage": 0.88,
+        "support_coverage": 0.8665,
+        "ess": 2.0,
+        "leverage_max_d2": 4390.851,
+        "w_median": 0.810442,
+        "passed": false
+      },
+      "369": {
+        "gps_coverage": 0.7525,
+        "support_coverage": 0.709,
+        "ess": 808.81,
+        "leverage_max_d2": 3497.847,
+        "w_median": 0.745104,
+        "passed": true
+      },
+      "370": {
+        "gps_coverage": 0.862,
+        "support_coverage": 0.787,
+        "ess": 1197.55,
+        "leverage_max_d2": 7185.705,
+        "w_median": 1.936361,
+        "passed": true
+      },
+      "371": {
+        "gps_coverage": 0.3605,
+        "support_coverage": 0.3015,
+        "ess": 417.4,
+        "leverage_max_d2": 545391.436,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "372": {
+        "gps_coverage": 0.7125,
+        "support_coverage": 0.745,
+        "ess": 2.0,
+        "leverage_max_d2": 2536.368,
+        "w_median": 0.385254,
+        "passed": false
+      },
+      "374": {
+        "gps_coverage": 0.6215,
+        "support_coverage": 0.622,
+        "ess": 2.0,
+        "leverage_max_d2": 2597.683,
+        "w_median": 0.302911,
+        "passed": false
+      },
+      "375": {
+        "gps_coverage": 0.868,
+        "support_coverage": 0.7975,
+        "ess": 1105.13,
+        "leverage_max_d2": 8483.456,
+        "w_median": 1.668318,
+        "passed": true
+      },
+      "381": {
+        "gps_coverage": 0.8885,
+        "support_coverage": 0.808,
+        "ess": 1069.33,
+        "leverage_max_d2": 6842.065,
+        "w_median": 1.610798,
+        "passed": true
+      },
+      "382": {
+        "gps_coverage": 0.977,
+        "support_coverage": 0.92,
+        "ess": 1472.01,
+        "leverage_max_d2": 3478.657,
+        "w_median": 1.461831,
+        "passed": true
+      },
+      "383": {
+        "gps_coverage": 0.7905,
+        "support_coverage": 0.7055,
+        "ess": 725.5,
+        "leverage_max_d2": 4579.517,
+        "w_median": 0.592781,
+        "passed": true
+      },
+      "384": {
+        "gps_coverage": 0.747,
+        "support_coverage": 0.721,
+        "ess": 660.02,
+        "leverage_max_d2": 2890.971,
+        "w_median": 0.390468,
+        "passed": true
+      },
+      "385": {
+        "gps_coverage": 0.5485,
+        "support_coverage": 0.502,
+        "ess": 1.0,
+        "leverage_max_d2": 4377.55,
+        "w_median": 0.114287,
+        "passed": false
+      },
+      "386": {
+        "gps_coverage": 0.8685,
+        "support_coverage": 0.8065,
+        "ess": 1023.78,
+        "leverage_max_d2": 3385.699,
+        "w_median": 1.238859,
+        "passed": true
+      },
+      "387": {
+        "gps_coverage": 0.863,
+        "support_coverage": 0.9485,
+        "ess": 3.0,
+        "leverage_max_d2": 4263.415,
+        "w_median": 0.109471,
+        "passed": false
+      },
+      "388": {
+        "gps_coverage": 0.334,
+        "support_coverage": 0.2485,
+        "ess": 321.11,
+        "leverage_max_d2": 545388.468,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "392": {
+        "gps_coverage": 0.767,
+        "support_coverage": 0.713,
+        "ess": 885.33,
+        "leverage_max_d2": 3689.494,
+        "w_median": 0.739291,
+        "passed": true
+      },
+      "393": {
+        "gps_coverage": 0.532,
+        "support_coverage": 0.451,
+        "ess": 278.32,
+        "leverage_max_d2": 5223.959,
+        "w_median": 0.064493,
+        "passed": false
+      },
+      "394": {
+        "gps_coverage": 0.3605,
+        "support_coverage": 0.321,
+        "ess": 87.6,
+        "leverage_max_d2": 545393.118,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "397": {
+        "gps_coverage": 0.849,
+        "support_coverage": 0.7555,
+        "ess": 828.01,
+        "leverage_max_d2": 10153.993,
+        "w_median": 1.046268,
+        "passed": true
+      },
+      "398": {
+        "gps_coverage": 0.3565,
+        "support_coverage": 0.288,
+        "ess": 373.71,
+        "leverage_max_d2": 545387.981,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "399": {
+        "gps_coverage": 0.579,
+        "support_coverage": 0.5295,
+        "ess": 579.74,
+        "leverage_max_d2": 3658.637,
+        "w_median": 0.229153,
+        "passed": false
+      },
+      "400": {
+        "gps_coverage": 0.8155,
+        "support_coverage": 0.7335,
+        "ess": 969.56,
+        "leverage_max_d2": 8767.82,
+        "w_median": 1.550369,
+        "passed": true
+      },
+      "402": {
+        "gps_coverage": 0.599,
+        "support_coverage": 0.4795,
+        "ess": 375.09,
+        "leverage_max_d2": 6839.189,
+        "w_median": 0.153212,
+        "passed": false
+      },
+      "403": {
+        "gps_coverage": 0.599,
+        "support_coverage": 0.488,
+        "ess": 439.05,
+        "leverage_max_d2": 15070.011,
+        "w_median": 0.219099,
+        "passed": false
+      },
+      "404": {
+        "gps_coverage": 0.647,
+        "support_coverage": 0.606,
+        "ess": 514.28,
+        "leverage_max_d2": 3656.962,
+        "w_median": 0.256918,
+        "passed": true
+      },
+      "405": {
+        "gps_coverage": 0.922,
+        "support_coverage": 0.8355,
+        "ess": 1208.51,
+        "leverage_max_d2": 5062.651,
+        "w_median": 1.523107,
+        "passed": true
+      },
+      "406": {
+        "gps_coverage": 0.323,
+        "support_coverage": 0.253,
+        "ess": 1.0,
+        "leverage_max_d2": 545390.906,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "407": {
+        "gps_coverage": 0.789,
+        "support_coverage": 0.7145,
+        "ess": 795.24,
+        "leverage_max_d2": 4705.475,
+        "w_median": 0.687876,
+        "passed": true
+      },
+      "409": {
+        "gps_coverage": 0.349,
+        "support_coverage": 0.304,
+        "ess": 1.0,
+        "leverage_max_d2": 545392.642,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "410": {
+        "gps_coverage": 0.3875,
+        "support_coverage": 0.381,
+        "ess": 2.0,
+        "leverage_max_d2": 4244.229,
+        "w_median": 0.006294,
+        "passed": false
+      },
+      "411": {
+        "gps_coverage": 0.8685,
+        "support_coverage": 0.7825,
+        "ess": 1028.1,
+        "leverage_max_d2": 6507.297,
+        "w_median": 1.652078,
+        "passed": true
+      },
+      "415": {
+        "gps_coverage": 0.798,
+        "support_coverage": 0.7295,
+        "ess": 55.76,
+        "leverage_max_d2": 10163.111,
+        "w_median": 1.596162,
+        "passed": false
+      },
+      "416": {
+        "gps_coverage": 0.808,
+        "support_coverage": 0.743,
+        "ess": 4.08,
+        "leverage_max_d2": 8179.702,
+        "w_median": 1.187221,
+        "passed": false
+      },
+      "417": {
+        "gps_coverage": 0.3505,
+        "support_coverage": 0.2915,
+        "ess": 434.95,
+        "leverage_max_d2": 545389.485,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "418": {
+        "gps_coverage": 0.631,
+        "support_coverage": 0.5395,
+        "ess": 572.71,
+        "leverage_max_d2": 7949.081,
+        "w_median": 0.363778,
+        "passed": true
+      },
+      "422": {
+        "gps_coverage": 0.7795,
+        "support_coverage": 0.6935,
+        "ess": 761.76,
+        "leverage_max_d2": 5778.637,
+        "w_median": 0.710273,
+        "passed": true
+      },
+      "428": {
+        "gps_coverage": 0.7855,
+        "support_coverage": 0.7175,
+        "ess": 670.14,
+        "leverage_max_d2": 2902.855,
+        "w_median": 0.634637,
+        "passed": true
+      },
+      "429": {
+        "gps_coverage": 0.8555,
+        "support_coverage": 0.81,
+        "ess": 10.4,
+        "leverage_max_d2": 6331.45,
+        "w_median": 1.766353,
+        "passed": false
+      },
+      "430": {
+        "gps_coverage": 0.754,
+        "support_coverage": 0.722,
+        "ess": 966.98,
+        "leverage_max_d2": 2328.083,
+        "w_median": 1.117743,
+        "passed": true
+      },
+      "431": {
+        "gps_coverage": 0.355,
+        "support_coverage": 0.2975,
+        "ess": 440.3,
+        "leverage_max_d2": 545388.795,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "435": {
+        "gps_coverage": 0.358,
+        "support_coverage": 0.313,
+        "ess": 374.81,
+        "leverage_max_d2": 545388.72,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "436": {
+        "gps_coverage": 0.774,
+        "support_coverage": 0.792,
+        "ess": 2.0,
+        "leverage_max_d2": 2708.016,
+        "w_median": 0.295803,
+        "passed": false
+      },
+      "437": {
+        "gps_coverage": 0.9085,
+        "support_coverage": 0.8475,
+        "ess": 1207.01,
+        "leverage_max_d2": 3676.187,
+        "w_median": 1.618359,
+        "passed": true
+      },
+      "438": {
+        "gps_coverage": 0.845,
+        "support_coverage": 0.794,
+        "ess": 1101.94,
+        "leverage_max_d2": 3346.704,
+        "w_median": 1.303771,
+        "passed": true
+      },
+      "439": {
+        "gps_coverage": 0.9485,
+        "support_coverage": 0.954,
+        "ess": 2.0,
+        "leverage_max_d2": 1446.274,
+        "w_median": 0.299544,
+        "passed": false
+      },
+      "440": {
+        "gps_coverage": 0.9035,
+        "support_coverage": 0.8765,
+        "ess": 2.0,
+        "leverage_max_d2": 3565.263,
+        "w_median": 0.866407,
+        "passed": false
+      },
+      "441": {
+        "gps_coverage": 0.7885,
+        "support_coverage": 0.8585,
+        "ess": 2.0,
+        "leverage_max_d2": 2015.838,
+        "w_median": 0.270822,
+        "passed": false
+      },
+      "443": {
+        "gps_coverage": 0.326,
+        "support_coverage": 0.2545,
+        "ess": 76.59,
+        "leverage_max_d2": 545388.487,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "444": {
+        "gps_coverage": 0.7405,
+        "support_coverage": 0.6785,
+        "ess": 710.98,
+        "leverage_max_d2": 4254.28,
+        "w_median": 0.550437,
+        "passed": true
+      },
+      "445": {
+        "gps_coverage": 0.751,
+        "support_coverage": 0.6945,
+        "ess": 62.39,
+        "leverage_max_d2": 3470.947,
+        "w_median": 0.536288,
+        "passed": false
+      },
+      "447": {
+        "gps_coverage": 0.887,
+        "support_coverage": 0.8,
+        "ess": 1002.6,
+        "leverage_max_d2": 5094.92,
+        "w_median": 1.200378,
+        "passed": true
+      },
+      "448": {
+        "gps_coverage": 0.755,
+        "support_coverage": 0.707,
+        "ess": 912.71,
+        "leverage_max_d2": 3525.878,
+        "w_median": 1.085496,
+        "passed": true
+      },
+      "449": {
+        "gps_coverage": 0.7385,
+        "support_coverage": 0.6485,
+        "ess": 919.55,
+        "leverage_max_d2": 16338.214,
+        "w_median": 1.906736,
+        "passed": true
+      },
+      "450": {
+        "gps_coverage": 0.774,
+        "support_coverage": 0.688,
+        "ess": 799.86,
+        "leverage_max_d2": 4920.531,
+        "w_median": 0.797445,
+        "passed": true
+      },
+      "451": {
+        "gps_coverage": 0.884,
+        "support_coverage": 0.81,
+        "ess": 1048.34,
+        "leverage_max_d2": 3318.533,
+        "w_median": 1.319363,
+        "passed": true
+      },
+      "452": {
+        "gps_coverage": 0.873,
+        "support_coverage": 0.843,
+        "ess": 2.0,
+        "leverage_max_d2": 4139.712,
+        "w_median": 0.941925,
+        "passed": false
+      },
+      "453": {
+        "gps_coverage": 0.367,
+        "support_coverage": 0.3205,
+        "ess": 504.33,
+        "leverage_max_d2": 545389.55,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "454": {
+        "gps_coverage": 0.6175,
+        "support_coverage": 0.539,
+        "ess": 2.28,
+        "leverage_max_d2": 14886.331,
+        "w_median": 0.299928,
+        "passed": false
+      },
+      "455": {
+        "gps_coverage": 0.2775,
+        "support_coverage": 0.187,
+        "ess": 206.23,
+        "leverage_max_d2": 545388.624,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "456": {
+        "gps_coverage": 0.9005,
+        "support_coverage": 0.8275,
+        "ess": 1049.44,
+        "leverage_max_d2": 4707.576,
+        "w_median": 0.959899,
+        "passed": true
+      },
+      "457": {
+        "gps_coverage": 0.3515,
+        "support_coverage": 0.288,
+        "ess": 378.98,
+        "leverage_max_d2": 545387.838,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "458": {
+        "gps_coverage": 0.8185,
+        "support_coverage": 0.722,
+        "ess": 883.99,
+        "leverage_max_d2": 7185.436,
+        "w_median": 1.059023,
+        "passed": true
+      },
+      "459": {
+        "gps_coverage": 0.709,
+        "support_coverage": 0.5785,
+        "ess": 672.11,
+        "leverage_max_d2": 11521.499,
+        "w_median": 0.769344,
+        "passed": true
+      },
+      "460": {
+        "gps_coverage": 0.3605,
+        "support_coverage": 0.3075,
+        "ess": 440.04,
+        "leverage_max_d2": 545389.6,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "462": {
+        "gps_coverage": 0.777,
+        "support_coverage": 0.6905,
+        "ess": 896.26,
+        "leverage_max_d2": 12943.652,
+        "w_median": 1.306979,
+        "passed": true
+      },
+      "463": {
+        "gps_coverage": 0.757,
+        "support_coverage": 0.6555,
+        "ess": 815.34,
+        "leverage_max_d2": 11648.953,
+        "w_median": 1.137114,
+        "passed": true
+      },
+      "464": {
+        "gps_coverage": 0.3595,
+        "support_coverage": 0.312,
+        "ess": 384.24,
+        "leverage_max_d2": 545390.898,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "465": {
+        "gps_coverage": 0.9005,
+        "support_coverage": 0.8915,
+        "ess": 2.0,
+        "leverage_max_d2": 4470.158,
+        "w_median": 0.779443,
+        "passed": false
+      },
+      "466": {
+        "gps_coverage": 0.94,
+        "support_coverage": 0.888,
+        "ess": 836.55,
+        "leverage_max_d2": 4144.186,
+        "w_median": 2.024021,
+        "passed": true
+      },
+      "467": {
+        "gps_coverage": 0.7935,
+        "support_coverage": 0.711,
+        "ess": 938.32,
+        "leverage_max_d2": 10614.166,
+        "w_median": 1.632996,
+        "passed": true
+      },
+      "468": {
+        "gps_coverage": 0.802,
+        "support_coverage": 0.742,
+        "ess": 929.98,
+        "leverage_max_d2": 2828.347,
+        "w_median": 0.937011,
+        "passed": true
+      },
+      "469": {
+        "gps_coverage": 0.7195,
+        "support_coverage": 0.619,
+        "ess": 285.11,
+        "leverage_max_d2": 10651.593,
+        "w_median": 0.713941,
+        "passed": true
+      },
+      "470": {
+        "gps_coverage": 0.3535,
+        "support_coverage": 0.2845,
+        "ess": 240.72,
+        "leverage_max_d2": 545395.866,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "472": {
+        "gps_coverage": 0.7335,
+        "support_coverage": 0.5995,
+        "ess": 586.1,
+        "leverage_max_d2": 10128.022,
+        "w_median": 0.704537,
+        "passed": true
+      },
+      "474": {
+        "gps_coverage": 0.863,
+        "support_coverage": 0.7735,
+        "ess": 1027.65,
+        "leverage_max_d2": 5083.406,
+        "w_median": 1.61897,
+        "passed": true
+      },
+      "475": {
+        "gps_coverage": 0.7885,
+        "support_coverage": 0.651,
+        "ess": 733.33,
+        "leverage_max_d2": 11232.597,
+        "w_median": 0.816743,
+        "passed": true
+      },
+      "476": {
+        "gps_coverage": 0.759,
+        "support_coverage": 0.659,
+        "ess": 314.08,
+        "leverage_max_d2": 13549.024,
+        "w_median": 1.32969,
+        "passed": true
+      },
+      "477": {
+        "gps_coverage": 0.9645,
+        "support_coverage": 0.911,
+        "ess": 1.0,
+        "leverage_max_d2": 2845.51,
+        "w_median": 1.603086,
+        "passed": false
+      },
+      "478": {
+        "gps_coverage": 0.824,
+        "support_coverage": 0.747,
+        "ess": 866.9,
+        "leverage_max_d2": 8522.032,
+        "w_median": 0.780379,
+        "passed": true
+      },
+      "480": {
+        "gps_coverage": 0.9285,
+        "support_coverage": 0.846,
+        "ess": 1295.9,
+        "leverage_max_d2": 4720.068,
+        "w_median": 2.223524,
+        "passed": true
+      },
+      "482": {
+        "gps_coverage": 0.361,
+        "support_coverage": 0.322,
+        "ess": 306.35,
+        "leverage_max_d2": 545391.735,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "483": {
+        "gps_coverage": 0.847,
+        "support_coverage": 0.815,
+        "ess": 2.87,
+        "leverage_max_d2": 8297.381,
+        "w_median": 1.138809,
+        "passed": false
+      },
+      "484": {
+        "gps_coverage": 0.8715,
+        "support_coverage": 0.81,
+        "ess": 627.77,
+        "leverage_max_d2": 6300.115,
+        "w_median": 2.248157,
+        "passed": true
+      },
+      "486": {
+        "gps_coverage": 0.567,
+        "support_coverage": 0.417,
+        "ess": 6.85,
+        "leverage_max_d2": 14061.497,
+        "w_median": 0.093774,
+        "passed": false
+      },
+      "488": {
+        "gps_coverage": 0.7545,
+        "support_coverage": 0.647,
+        "ess": 742.02,
+        "leverage_max_d2": 11760.725,
+        "w_median": 0.984562,
+        "passed": true
+      },
+      "489": {
+        "gps_coverage": 0.3585,
+        "support_coverage": 0.2945,
+        "ess": 383.44,
+        "leverage_max_d2": 545394.974,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "490": {
+        "gps_coverage": 0.861,
+        "support_coverage": 0.784,
+        "ess": 51.3,
+        "leverage_max_d2": 7132.455,
+        "w_median": 1.952764,
+        "passed": false
+      },
+      "492": {
+        "gps_coverage": 0.3475,
+        "support_coverage": 0.275,
+        "ess": 357.66,
+        "leverage_max_d2": 545388.226,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "494": {
+        "gps_coverage": 0.874,
+        "support_coverage": 0.853,
+        "ess": 2.0,
+        "leverage_max_d2": 5761.464,
+        "w_median": 1.059606,
+        "passed": false
+      },
+      "500": {
+        "gps_coverage": 0.7455,
+        "support_coverage": 0.644,
+        "ess": 410.84,
+        "leverage_max_d2": 11753.316,
+        "w_median": 0.82086,
+        "passed": true
+      },
+      "501": {
+        "gps_coverage": 0.352,
+        "support_coverage": 0.3395,
+        "ess": 1.0,
+        "leverage_max_d2": 545388.443,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "502": {
+        "gps_coverage": 0.815,
+        "support_coverage": 0.7195,
+        "ess": 952.83,
+        "leverage_max_d2": 7517.969,
+        "w_median": 1.839926,
+        "passed": true
+      },
+      "503": {
+        "gps_coverage": 0.777,
+        "support_coverage": 0.7325,
+        "ess": 3.22,
+        "leverage_max_d2": 7824.137,
+        "w_median": 1.072308,
+        "passed": false
+      },
+      "504": {
+        "gps_coverage": 0.802,
+        "support_coverage": 0.746,
+        "ess": 12.46,
+        "leverage_max_d2": 6558.376,
+        "w_median": 1.317715,
+        "passed": false
+      },
+      "506": {
+        "gps_coverage": 0.3605,
+        "support_coverage": 0.3235,
+        "ess": 399.72,
+        "leverage_max_d2": 545391.595,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "507": {
+        "gps_coverage": 0.8575,
+        "support_coverage": 0.7835,
+        "ess": 1150.95,
+        "leverage_max_d2": 11054.171,
+        "w_median": 1.979686,
+        "passed": true
+      },
+      "519": {
+        "gps_coverage": 0.5685,
+        "support_coverage": 0.469,
+        "ess": 243.95,
+        "leverage_max_d2": 22191.097,
+        "w_median": 0.154258,
+        "passed": false
+      },
+      "521": {
+        "gps_coverage": 0.7895,
+        "support_coverage": 0.705,
+        "ess": 939.13,
+        "leverage_max_d2": 9693.033,
+        "w_median": 1.802656,
+        "passed": true
+      },
+      "522": {
+        "gps_coverage": 0.8575,
+        "support_coverage": 0.789,
+        "ess": 1131.05,
+        "leverage_max_d2": 6177.597,
+        "w_median": 2.169398,
+        "passed": true
+      },
+      "526": {
+        "gps_coverage": 0.718,
+        "support_coverage": 0.6405,
+        "ess": 752.16,
+        "leverage_max_d2": 4341.249,
+        "w_median": 0.770246,
+        "passed": true
+      },
+      "528": {
+        "gps_coverage": 0.8515,
+        "support_coverage": 0.7985,
+        "ess": 985.33,
+        "leverage_max_d2": 4062.297,
+        "w_median": 0.943693,
+        "passed": true
+      },
+      "529": {
+        "gps_coverage": 0.733,
+        "support_coverage": 0.6435,
+        "ess": 6.55,
+        "leverage_max_d2": 14618.497,
+        "w_median": 1.032387,
+        "passed": false
+      },
+      "530": {
+        "gps_coverage": 0.803,
+        "support_coverage": 0.702,
+        "ess": 920.29,
+        "leverage_max_d2": 6652.134,
+        "w_median": 1.389428,
+        "passed": true
+      },
+      "531": {
+        "gps_coverage": 0.8265,
+        "support_coverage": 0.78,
+        "ess": 2.0,
+        "leverage_max_d2": 5442.026,
+        "w_median": 0.948794,
+        "passed": false
+      },
+      "532": {
+        "gps_coverage": 0.629,
+        "support_coverage": 0.5355,
+        "ess": 536.39,
+        "leverage_max_d2": 6484.193,
+        "w_median": 0.237671,
+        "passed": true
+      },
+      "533": {
+        "gps_coverage": 0.6415,
+        "support_coverage": 0.587,
+        "ess": 280.89,
+        "leverage_max_d2": 6016.087,
+        "w_median": 0.177407,
+        "passed": true
+      },
+      "534": {
+        "gps_coverage": 0.348,
+        "support_coverage": 0.2615,
+        "ess": 283.2,
+        "leverage_max_d2": 545398.01,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "535": {
+        "gps_coverage": 0.735,
+        "support_coverage": 0.687,
+        "ess": 73.21,
+        "leverage_max_d2": 14619.129,
+        "w_median": 1.078053,
+        "passed": false
+      },
+      "536": {
+        "gps_coverage": 0.3645,
+        "support_coverage": 0.3295,
+        "ess": 552.65,
+        "leverage_max_d2": 545388.433,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "537": {
+        "gps_coverage": 0.359,
+        "support_coverage": 0.301,
+        "ess": 457.48,
+        "leverage_max_d2": 545390.0,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "538": {
+        "gps_coverage": 0.924,
+        "support_coverage": 0.84,
+        "ess": 1211.32,
+        "leverage_max_d2": 4013.821,
+        "w_median": 1.508736,
+        "passed": true
+      },
+      "540": {
+        "gps_coverage": 0.342,
+        "support_coverage": 0.2535,
+        "ess": 285.79,
+        "leverage_max_d2": 545399.682,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "542": {
+        "gps_coverage": 0.356,
+        "support_coverage": 0.297,
+        "ess": 402.68,
+        "leverage_max_d2": 545391.432,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "546": {
+        "gps_coverage": 0.7135,
+        "support_coverage": 0.609,
+        "ess": 572.61,
+        "leverage_max_d2": 7170.356,
+        "w_median": 0.363233,
+        "passed": true
+      },
+      "547": {
+        "gps_coverage": 0.5955,
+        "support_coverage": 0.5365,
+        "ess": 4.81,
+        "leverage_max_d2": 7007.709,
+        "w_median": 0.134811,
+        "passed": false
+      },
+      "549": {
+        "gps_coverage": 0.931,
+        "support_coverage": 0.8675,
+        "ess": 1372.71,
+        "leverage_max_d2": 7391.525,
+        "w_median": 2.307112,
+        "passed": true
+      },
+      "550": {
+        "gps_coverage": 0.3565,
+        "support_coverage": 0.279,
+        "ess": 310.49,
+        "leverage_max_d2": 545389.815,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "554": {
+        "gps_coverage": 0.351,
+        "support_coverage": 0.28,
+        "ess": 339.38,
+        "leverage_max_d2": 545390.055,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "557": {
+        "gps_coverage": 0.7635,
+        "support_coverage": 0.714,
+        "ess": 7.69,
+        "leverage_max_d2": 8589.414,
+        "w_median": 1.331493,
+        "passed": false
+      },
+      "560": {
+        "gps_coverage": 0.3505,
+        "support_coverage": 0.3095,
+        "ess": 1.0,
+        "leverage_max_d2": 545388.845,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "561": {
+        "gps_coverage": 0.349,
+        "support_coverage": 0.2845,
+        "ess": 402.55,
+        "leverage_max_d2": 545388.1,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "562": {
+        "gps_coverage": 0.8745,
+        "support_coverage": 0.9095,
+        "ess": 2.0,
+        "leverage_max_d2": 4593.373,
+        "w_median": 0.553796,
+        "passed": false
+      },
+      "563": {
+        "gps_coverage": 0.8085,
+        "support_coverage": 0.7055,
+        "ess": 863.2,
+        "leverage_max_d2": 5648.09,
+        "w_median": 0.864719,
+        "passed": true
+      },
+      "564": {
+        "gps_coverage": 0.94,
+        "support_coverage": 0.8755,
+        "ess": 1412.17,
+        "leverage_max_d2": 3350.836,
+        "w_median": 1.833299,
+        "passed": true
+      },
+      "565": {
+        "gps_coverage": 0.8925,
+        "support_coverage": 0.911,
+        "ess": 3.0,
+        "leverage_max_d2": 6031.81,
+        "w_median": 0.283082,
+        "passed": false
+      },
+      "566": {
+        "gps_coverage": 0.9045,
+        "support_coverage": 0.8455,
+        "ess": 1133.65,
+        "leverage_max_d2": 4253.419,
+        "w_median": 1.216279,
+        "passed": true
+      },
+      "569": {
+        "gps_coverage": 0.3655,
+        "support_coverage": 0.331,
+        "ess": 514.79,
+        "leverage_max_d2": 545387.947,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "574": {
+        "gps_coverage": 0.8115,
+        "support_coverage": 0.7315,
+        "ess": 823.52,
+        "leverage_max_d2": 4493.105,
+        "w_median": 0.727407,
+        "passed": true
+      },
+      "575": {
+        "gps_coverage": 0.9165,
+        "support_coverage": 0.8805,
+        "ess": 6.96,
+        "leverage_max_d2": 4213.573,
+        "w_median": 1.755999,
+        "passed": false
+      },
+      "576": {
+        "gps_coverage": 0.716,
+        "support_coverage": 0.608,
+        "ess": 733.61,
+        "leverage_max_d2": 17827.199,
+        "w_median": 0.775559,
+        "passed": true
+      },
+      "577": {
+        "gps_coverage": 0.8945,
+        "support_coverage": 0.8205,
+        "ess": 874.38,
+        "leverage_max_d2": 7238.631,
+        "w_median": 1.854844,
+        "passed": true
+      },
+      "579": {
+        "gps_coverage": 0.6765,
+        "support_coverage": 0.662,
+        "ess": 9.55,
+        "leverage_max_d2": 2618.944,
+        "w_median": 0.519872,
+        "passed": false
+      },
+      "581": {
+        "gps_coverage": 0.6755,
+        "support_coverage": 0.58,
+        "ess": 57.74,
+        "leverage_max_d2": 13710.63,
+        "w_median": 0.320822,
+        "passed": false
+      },
+      "584": {
+        "gps_coverage": 0.8775,
+        "support_coverage": 0.7825,
+        "ess": 1127.82,
+        "leverage_max_d2": 8249.992,
+        "w_median": 2.216039,
+        "passed": true
+      },
+      "588": {
+        "gps_coverage": 0.804,
+        "support_coverage": 0.706,
+        "ess": 863.78,
+        "leverage_max_d2": 6870.823,
+        "w_median": 0.937671,
+        "passed": true
+      },
+      "591": {
+        "gps_coverage": 0.8565,
+        "support_coverage": 0.782,
+        "ess": 831.41,
+        "leverage_max_d2": 8239.983,
+        "w_median": 2.009913,
+        "passed": true
+      },
+      "592": {
+        "gps_coverage": 0.744,
+        "support_coverage": 0.648,
+        "ess": 222.52,
+        "leverage_max_d2": 12339.829,
+        "w_median": 1.225131,
+        "passed": true
+      },
+      "595": {
+        "gps_coverage": 0.864,
+        "support_coverage": 0.796,
+        "ess": 826.15,
+        "leverage_max_d2": 4501.773,
+        "w_median": 0.612148,
+        "passed": true
+      },
+      "596": {
+        "gps_coverage": 0.6705,
+        "support_coverage": 0.5705,
+        "ess": 13.55,
+        "leverage_max_d2": 12520.225,
+        "w_median": 0.296548,
+        "passed": false
+      },
+      "597": {
+        "gps_coverage": 0.7035,
+        "support_coverage": 0.5725,
+        "ess": 622.24,
+        "leverage_max_d2": 14265.131,
+        "w_median": 0.609891,
+        "passed": true
+      },
+      "598": {
+        "gps_coverage": 0.358,
+        "support_coverage": 0.3115,
+        "ess": 164.58,
+        "leverage_max_d2": 545393.439,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "599": {
+        "gps_coverage": 0.8035,
+        "support_coverage": 0.727,
+        "ess": 155.7,
+        "leverage_max_d2": 8944.819,
+        "w_median": 2.036993,
+        "passed": true
+      },
+      "601": {
+        "gps_coverage": 0.7355,
+        "support_coverage": 0.6395,
+        "ess": 83.71,
+        "leverage_max_d2": 15270.33,
+        "w_median": 1.001909,
+        "passed": false
+      },
+      "603": {
+        "gps_coverage": 0.364,
+        "support_coverage": 0.325,
+        "ess": 259.75,
+        "leverage_max_d2": 545390.581,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "604": {
+        "gps_coverage": 0.7465,
+        "support_coverage": 0.6575,
+        "ess": 191.56,
+        "leverage_max_d2": 11488.823,
+        "w_median": 0.96032,
+        "passed": true
+      },
+      "605": {
+        "gps_coverage": 0.6925,
+        "support_coverage": 0.6045,
+        "ess": 542.41,
+        "leverage_max_d2": 8394.298,
+        "w_median": 0.344554,
+        "passed": true
+      },
+      "606": {
+        "gps_coverage": 0.744,
+        "support_coverage": 0.654,
+        "ess": 829.99,
+        "leverage_max_d2": 16489.636,
+        "w_median": 2.009758,
+        "passed": true
+      },
+      "607": {
+        "gps_coverage": 0.358,
+        "support_coverage": 0.2985,
+        "ess": 282.14,
+        "leverage_max_d2": 545394.355,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "608": {
+        "gps_coverage": 0.7715,
+        "support_coverage": 0.6765,
+        "ess": 883.15,
+        "leverage_max_d2": 10263.606,
+        "w_median": 1.243435,
+        "passed": true
+      },
+      "609": {
+        "gps_coverage": 0.3665,
+        "support_coverage": 0.316,
+        "ess": 491.97,
+        "leverage_max_d2": 545390.671,
+        "w_median": 0.0,
+        "passed": false
+      },
+      "610": {
+        "gps_coverage": 0.6495,
+        "support_coverage": 0.5495,
+        "ess": 428.42,
+        "leverage_max_d2": 4213.104,
+        "w_median": 0.239022,
+        "passed": true
+      },
+      "624": {
+        "gps_coverage": 0.832,
+        "support_coverage": 0.748,
+        "ess": 1043.32,
+        "leverage_max_d2": 8519.81,
+        "w_median": 1.827285,
+        "passed": true
+      }
+    }
+  },
+  "caveats": [
+    "grade is near-degenerate: raw Gradient is 83% zero with std~0.003; Gaussian assumption on z-scored grade is approximate",
+    "VehId is a vehicle used as a driver proxy; one-person-one-car is unknown",
+    "congestion (low-speed fraction) and load (Absolute Load[%]) are proxies, not ground truth",
+    "A1 PASS only clears the overlap precondition, NOT the counterfactual-validity claim",
+    "p_ref = pooled bootstrap; peer-group p_ref remains a pending G3 decision"
+  ]
+}

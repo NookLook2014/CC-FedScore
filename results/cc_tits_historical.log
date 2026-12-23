@@ -1,0 +1,42 @@
+==========================================================================================================
+ E-HIST independent historical reference (hist 0-20, update 20-30, test 30-54)
+ counts: {'hist_trips': 13297, 'update_trips': 6082, 'test_trips': 11840, 'n_weeks_total': 54, 'hist_clients': 264, 'update_clients': 254, 'test_clients': 234}
+==========================================================================================================
+
+[grade] frozen baselines MSE x1e4: {'frozen_global': 10.111, 'frozen_historical_conditional': 4.408}
+  tau        cur_hard  sas_histref  sas_fullref  frozen_cond
+  0.05        12.1778       6.1189       5.7684       4.4079
+  0.1          6.8440       4.7131       4.5233       4.4079
+  0.2          3.8255       3.0284       2.9281       4.4079
+  0.5          0.9516       0.9127       0.8769       4.4079
+  paired p (sas_histref vs cur_hard / vs frozen_cond):
+    τ=0.05  {'current_sas_histref_vs_current_hard': '1.02e-07', 'current_sas_histref_vs_frozen_historical_conditional': '0.0767'}
+    τ=0.1   {'current_sas_histref_vs_current_hard': '2.08e-05', 'current_sas_histref_vs_frozen_historical_conditional': '0.253'}
+    τ=0.2   {'current_sas_histref_vs_current_hard': '0.000418', 'current_sas_histref_vs_frozen_historical_conditional': '0.000256'}
+    τ=0.5   {'current_sas_histref_vs_current_hard': '0.792', 'current_sas_histref_vs_frozen_historical_conditional': '1.86e-09'}
+
+[congestion] frozen baselines MSE x1e4: {'frozen_global': 80.414, 'frozen_historical_conditional': 2.822}
+  tau        cur_hard  sas_histref  sas_fullref  frozen_cond
+  0.05        15.4238      39.3201      37.9075       2.8221
+  0.1          5.5718      19.5687      18.3415       2.8221
+  0.2          3.3223       8.3780       7.8462       2.8221
+  0.5          1.0213       2.1874       2.0331       2.8221
+  paired p (sas_histref vs cur_hard / vs frozen_cond):
+    τ=0.05  {'current_sas_histref_vs_current_hard': '1.86e-08', 'current_sas_histref_vs_frozen_historical_conditional': '1.86e-09'}
+    τ=0.1   {'current_sas_histref_vs_current_hard': '1.86e-09', 'current_sas_histref_vs_frozen_historical_conditional': '1.86e-09'}
+    τ=0.2   {'current_sas_histref_vs_current_hard': '3.15e-07', 'current_sas_histref_vs_frozen_historical_conditional': '1.86e-09'}
+    τ=0.5   {'current_sas_histref_vs_current_hard': '8.33e-07', 'current_sas_histref_vs_frozen_historical_conditional': '0.000232'}
+
+[load] frozen baselines MSE x1e4: {'frozen_global': 9.48, 'frozen_historical_conditional': 2.233}
+  tau        cur_hard  sas_histref  sas_fullref  frozen_cond
+  0.05        16.7341       7.5482       7.4550       2.2328
+  0.1          9.2418       5.3590       5.2994       2.2328
+  0.2          4.3111       3.5243       3.5102       2.2328
+  0.5          1.3272       1.3470       1.3334       2.2328
+  paired p (sas_histref vs cur_hard / vs frozen_cond):
+    τ=0.05  {'current_sas_histref_vs_current_hard': '9.31e-09', 'current_sas_histref_vs_frozen_historical_conditional': '3.54e-08'}
+    τ=0.1   {'current_sas_histref_vs_current_hard': '4.42e-06', 'current_sas_histref_vs_frozen_historical_conditional': '2.08e-05'}
+    τ=0.2   {'current_sas_histref_vs_current_hard': '0.00046', 'current_sas_histref_vs_frozen_historical_conditional': '0.031'}
+    τ=0.5   {'current_sas_histref_vs_current_hard': '0.404', 'current_sas_histref_vs_frozen_historical_conditional': '6.29e-05'}
+
+wrote: /mnt/d/github/counterfactual-driving-fairness/results/cc_tits_historical.json

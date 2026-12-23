@@ -1,0 +1,427 @@
+{
+  "artifact": "cc_tits_tables",
+  "generalization": {
+    "cross_vehicle_grade": {
+      "hard": {
+        "mse_x1e4": 2.2285767123995264,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 13.183520339531299,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 2.519886415098125,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_congestion": {
+      "hard": {
+        "mse_x1e4": 1.2979679364892263,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 80.75510097749344,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 7.486291359594037,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_load": {
+      "hard": {
+        "mse_x1e4": 4.235485256603225,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 11.945096450259614,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 4.634563676274372,
+        "n_folds": 5
+      }
+    },
+    "cross_time_grade": {
+      "hard": {
+        "mse_x1e4": 2.579395097742108,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 9.215699951316063,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 2.2835569114693937,
+        "n_folds": 1
+      }
+    },
+    "cross_time_congestion": {
+      "hard": {
+        "mse_x1e4": 1.696574013928295,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 79.08028305059761,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 1.5590742761158662,
+        "n_folds": 1
+      }
+    },
+    "cross_time_load": {
+      "hard": {
+        "mse_x1e4": 1.363456530716653,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 10.419130235789538,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 1.4171322380266536,
+        "n_folds": 1
+      }
+    }
+  },
+  "partial": {
+    "cross_vehicle_grade_tau0.05": {
+      "hard": {
+        "mse_x1e4": 12.929032144547685,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 13.1835203395313,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 7.605436288938056,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_grade_tau0.1": {
+      "hard": {
+        "mse_x1e4": 8.033507485803637,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 13.1835203395313,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 5.949389420902064,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_grade_tau0.2": {
+      "hard": {
+        "mse_x1e4": 5.758219977263862,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 13.1835203395313,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 5.05289526880601,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_grade_tau0.5": {
+      "hard": {
+        "mse_x1e4": 2.7763174059555698,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 13.1835203395313,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 2.754590077264192,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_congestion_tau0.05": {
+      "hard": {
+        "mse_x1e4": 12.090428762224137,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 80.75510097749344,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 35.38216193167882,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_congestion_tau0.1": {
+      "hard": {
+        "mse_x1e4": 6.39159664088034,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 80.75510097749344,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 21.08143467498573,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_congestion_tau0.2": {
+      "hard": {
+        "mse_x1e4": 3.2301596323971937,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 80.75510097749344,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 11.037079830959183,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_congestion_tau0.5": {
+      "hard": {
+        "mse_x1e4": 1.9623218781718197,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 80.75510097749344,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 4.001507870198548,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_load_tau0.05": {
+      "hard": {
+        "mse_x1e4": 20.404774746462838,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 11.94509645025961,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 10.009436069530324,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_load_tau0.1": {
+      "hard": {
+        "mse_x1e4": 12.185121132887959,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 11.94509645025961,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 8.582651277230282,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_load_tau0.2": {
+      "hard": {
+        "mse_x1e4": 8.13448536891781,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 11.94509645025961,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 7.020115960642445,
+        "n_folds": 5
+      }
+    },
+    "cross_vehicle_load_tau0.5": {
+      "hard": {
+        "mse_x1e4": 5.054645614289688,
+        "n_folds": 5
+      },
+      "global": {
+        "mse_x1e4": 11.94509645025961,
+        "n_folds": 5
+      },
+      "sas": {
+        "mse_x1e4": 4.908572807903371,
+        "n_folds": 5
+      }
+    },
+    "cross_time_grade_tau0.05": {
+      "hard": {
+        "mse_x1e4": 14.187702578934074,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 9.215699951316063,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 6.230017805671326,
+        "n_folds": 1
+      }
+    },
+    "cross_time_grade_tau0.1": {
+      "hard": {
+        "mse_x1e4": 7.353836819850042,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 9.215699951316063,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 4.414331435367261,
+        "n_folds": 1
+      }
+    },
+    "cross_time_grade_tau0.2": {
+      "hard": {
+        "mse_x1e4": 4.11742010529804,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 9.215699951316063,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 3.197425191285105,
+        "n_folds": 1
+      }
+    },
+    "cross_time_grade_tau0.5": {
+      "hard": {
+        "mse_x1e4": 3.4077136268324884,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 9.215699951316063,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 2.9159698929692444,
+        "n_folds": 1
+      }
+    },
+    "cross_time_congestion_tau0.05": {
+      "hard": {
+        "mse_x1e4": 10.882870841735633,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 79.08028305059763,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 29.355823735384426,
+        "n_folds": 1
+      }
+    },
+    "cross_time_congestion_tau0.1": {
+      "hard": {
+        "mse_x1e4": 4.94328915181695,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 79.08028305059763,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 17.095464121627796,
+        "n_folds": 1
+      }
+    },
+    "cross_time_congestion_tau0.2": {
+      "hard": {
+        "mse_x1e4": 3.977586916872568,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 79.08028305059763,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 7.838158745071461,
+        "n_folds": 1
+      }
+    },
+    "cross_time_congestion_tau0.5": {
+      "hard": {
+        "mse_x1e4": 2.1364347724319597,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 79.08028305059763,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 2.4182200755753946,
+        "n_folds": 1
+      }
+    },
+    "cross_time_load_tau0.05": {
+      "hard": {
+        "mse_x1e4": 17.35852287390501,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 10.419130235789536,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 8.923973800436569,
+        "n_folds": 1
+      }
+    },
+    "cross_time_load_tau0.1": {
+      "hard": {
+        "mse_x1e4": 9.440494688395793,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 10.419130235789536,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 6.214327137920538,
+        "n_folds": 1
+      }
+    },
+    "cross_time_load_tau0.2": {
+      "hard": {
+        "mse_x1e4": 4.7845584852310195,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 10.419130235789536,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 4.18654284020198,
+        "n_folds": 1
+      }
+    },
+    "cross_time_load_tau0.5": {
+      "hard": {
+        "mse_x1e4": 2.213129903606477,
+        "n_folds": 1
+      },
+      "global": {
+        "mse_x1e4": 10.419130235789536,
+        "n_folds": 1
+      },
+      "sas": {
+        "mse_x1e4": 2.2612168169400375,
+        "n_folds": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "artifact": "cc_ec_s2_probe",
+  "purpose": "R1.4 S2 PRE-FLIGHT read-only probe: pagination contract + track->sensor link; NOT an experiment / NOT a verdict",
+  "prereg": "CC_FEDSCORE_PREREG_20261216.md §9.3 (S2 gate)",
+  "motivation": "results/M1_MAIN_VERDICT_REPORT.md §2.4",
+  "api_base": "https://envirocar.org/api/stable",
+  "status": "OK",
+  "license_note": "ODbL anonymized open data; structural keys/paths only, NO request body persisted (cite-only, no redistribution)",
+  "documented_pagination": {
+    "limit": {
+      "in": "query",
+      "default": 100,
+      "description": "The number of entities per page."
+    },
+    "page": {
+      "in": "query",
+      "default": 1,
+      "description": "The page of entities to request."
+    },
+    "range": {
+      "in": "header",
+      "name": "Range",
+      "description": "The range of entities to request."
+    },
+    "size": "NOT DOCUMENTED",
+    "offset": "NOT DOCUMENTED",
+    "scroll": "NOT DOCUMENTED",
+    "max_page_size": "NOT DOCUMENTED",
+    "tracks_id_csv": "NOT DOCUMENTED (S1 measured HTTP 200; stability risk)"
+  },
+  "api_root_counts": {
+    "tracks": 38578,
+    "sensors": 1026,
+    "measurements": 11252179,
+    "users": 1333,
+    "phenomenons": 32,
+    "source": "https://envirocar.org/api/stable/ root index, read 2026-12-16 21:50 [A]",
+    "note": "counts are server-side totals, NOT the default page size"
+  },
+  "pagination": {
+    "tracks_page1": {
+      "http": {
+        "url": "https://envirocar.org/api/stable/tracks?limit=5&page=1",
+        "accept": "application/json",
+        "cap_bytes": 262144,
+        "headers": {
+          "Content-Range": "items 0-5/36848",
+          "Link": "<http://envirocar.org/tracks?limit=5&page=7370>;rel=last",
+          "Content-Type": "application/json; schema=\"https://envirocar.org/api/stable/schemas/tracks\""
+        },
+        "http_status": 200,
+        "bytes_read": 1895,
+        "truncated": false,
+        "error": null
+      },
+      "container_key": "tracks",
+      "n_items": 5,
+      "decode_error": null,
+      "content_range_total": "36848"
+    },
+    "tracks_page2": {
+      "http": {
+        "url": "https://envirocar.org/api/stable/tracks?limit=5&page=2",
+        "accept": "application/json",
+        "cap_bytes": 262144,
+        "headers": {
+          "Content-Range": "items 5-10/36848",
+          "Link": "<http://envirocar.org/tracks?limit=5&page=1>;rel=first",
+          "Content-Type": "application/json; schema=\"https://envirocar.org/api/stable/schemas/tracks\""
+        },
+        "http_status": 200,
+        "bytes_read": 1840,
+        "truncated": false,
+        "error": null
+      },
+      "container_key": "tracks",
+      "n_items": 5,
+      "decode_error": null,
+      "content_range_total": "36848"
+    },
+    "sensors_page1": {
+      "http": {
+        "url": "https://envirocar.org/api/stable/sensors?limit=3&page=1",
+        "accept": "application/json",
+        "cap_bytes": 262144,
+        "headers": {
+          "Content-Range": "items 0-3/1026",
+          "Link": "<http://envirocar.org/sensors?limit=3&page=342>;rel=last",
+          "Content-Type": "application/json; schema=\"https://envirocar.org/api/stable/schemas/sensors\""
+        },
+        "http_status": 200,
+        "bytes_read": 456,
+        "truncated": false,
+        "error": null
+      },
+      "decode_error": null,
+      "content_range_total": "1026"
+    },
+    "page2_differs_from_page1": true
+  },
+  "track_object": {
+    "first_track_id": "6b219daa78a4c729e0aee69c",
+    "list_item_keys": {
+      "begin": "2026-12-15T20:05:52Z",
+      "end": "2026-12-15T20:10:29Z",
+      "id": "6b219daa78a4c729e0aee69c",
+      "length": "1.4149297654957398",
+      "sensor": "dict(2)",
+      "status": "finished"
+    },
+    "detail_http": {
+      "url": "https://envirocar.org/api/stable/tracks/6b219daa78a4c729e0aee69c",
+      "accept": "application/json",
+      "cap_bytes": 262144,
+      "headers": {
+        "Link": "<https://envirocar.org/api/stable/api-docs>;rel=service-desc;type=text/yaml",
+        "Content-Type": "application/json; schema=\"https://envirocar.org/api/stable/schemas/track\""
+      },
+      "http_status": 200,
+      "bytes_read": 148752,
+      "truncated": false,
+      "error": null
+    },
+    "detail_keys": {
+      "type": "FeatureCollection",
+      "properties": "dict(9)",
+      "features": "list(133)"
+    },
+    "detail_decode_error": null,
+    "sensor_key_paths": [
+      {
+        "path": "properties.sensor",
+        "type": "dict",
+        "value_preview": "{'type': 'car', 'properties': {'fuelType': 'gas', 'constructionYear': 2013, 'emissionClass': 'Euro 4', 'engineDisplacement': 1598, 'weight': 1758, 'model': 'Zaf"
+      }
+    ]
+  },
+  "track_measurements": {
+    "http": {
+      "url": "https://envirocar.org/api/stable/tracks/6b219daa78a4c729e0aee69c/measurements?limit=3",
+      "accept": "application/json",
+      "cap_bytes": 262144,
+      "headers": {
+        "Content-Range": "items 0-3/133",
+        "Link": "<http://envirocar.org/tracks/6b219daa78a4c729e0aee69c/measurements?limit=3&page=45>;rel=last",
+        "Content-Type": "application/json; schema=\"https://envirocar.org/api/stable/schemas/measurements\""
+      },
+      "http_status": 200,
+      "bytes_read": 4249,
+      "truncated": false,
+      "error": null
+    },
+    "container_key": "features",
+    "n_items": 3,
+    "decode_error": null,
+    "first_item_keys": {
+      "type": "Feature",
+      "geometry": "dict(2)",
+      "properties": "dict(5)"
+    },
+    "sensor_key_paths": [
+      {
+        "path": "[0].properties.sensor",
+        "type": "dict",
+        "value_preview": "{'type': 'car', 'properties': {'fuelType': 'gas', 'constructionYear': 2013, 'emissionClass': 'Euro 4', 'engineDisplacement': 1598, 'weight': 1758, 'model': 'Zaf"
+      },
+      {
+        "path": "[1].properties.sensor",
+        "type": "dict",
+        "value_preview": "{'type': 'car', 'properties': {'fuelType': 'gas', 'constructionYear': 2013, 'emissionClass': 'Euro 4', 'engineDisplacement': 1598, 'weight': 1758, 'model': 'Zaf"
+      },
+      {
+        "path": "[2].properties.sensor",
+        "type": "dict",
+        "value_preview": "{'type': 'car', 'properties': {'fuelType': 'gas', 'constructionYear': 2013, 'emissionClass': 'Euro 4', 'engineDisplacement': 1598, 'weight': 1758, 'model': 'Zaf"
+      }
+    ]
+  },
+  "s3_required_columns": [
+    "track_id",
+    "sensor_id",
+    "Speed(km/h)",
+    "GPS Altitude(m)",
+    "Engine Load(%)"
+  ],
+  "read_only_guarantees": [
+    "exactly 5 GETs, each capped at 262144 bytes (total hard cap ~1.25 MB)",
+    "no request body persisted; only structural keys and key-paths recorded",
+    "NO bulk download; data/envirocar/ NOT created; S2 download and S3 NOT started",
+    "writes exactly one small JSON: /mnt/d/github/counterfactual-driving-fairness/results/cc_ec_s2_probe.json"
+  ],
+  "next_gate": "Agent must decide the S2 download contract (paging + sensor join + byte budget) BEFORE any bulk download",
+  "caveats": [
+    "OpenAPI does NOT document /tracks/{id}.csv; S1 measured HTTP 200 -> undocumented endpoint, stability risk",
+    "per-track field coverage is unknown (envirocar-py: not all variables available for all tracks)",
+    "Content-Range total is server-reported and may change between requests",
+    "S3 needs sensor_id; neither /tracks list items nor the CSV header contain it -> join path must be established here"
+  ],
+  "errors": [],
+  "decode_errors": []
+}

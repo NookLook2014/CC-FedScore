@@ -1,0 +1,1000 @@
+{
+  "artifact": "cc_second_killtest",
+  "purpose": "R1.4 S3 INDEPENDENT K1/K2 kill-test on enviroCar (cross-dataset transferability)",
+  "prereg": "CC_FEDSCORE_PREREG_20261216.md §9.3/§9.4",
+  "novelty_check": "SECOND_DATASET_NOVELTY_CHECK_20261216.md",
+  "dataset": "enviroCar open XFCD (ODbL, anonymized); unified data/envirocar/tracks.csv",
+  "field_mapping_frozen": {
+    "client": "sensor.id (anonymized; NOT driver)",
+    "scoring_unit": "track.id (one track = one trip)",
+    "grade": "mean(|d GPS Altitude / d horizontal distance|) per track  [PROXY]",
+    "congestion": "frac(Speed(km/h) < 15.0) per track  [IDENTICAL]",
+    "load": "mean(Engine Load(%)) per track, pooled-median imputation  [PROXY]"
+  },
+  "frozen_config": {
+    "seed": 20261215,
+    "w_floor": 0.05,
+    "gps_coverage_min": 0.6,
+    "ess_min": 100.0,
+    "support_d2_cutoff": 9.0,
+    "pass_frac": 0.8,
+    "cov_reg": 0.001,
+    "n_ref": 2000,
+    "congestion_speed_kmh": 15.0,
+    "min_trips_per_driver": 30,
+    "n_bins": 3,
+    "bin_method": "pooled_tertile",
+    "k1_min_trips": 200,
+    "k1_min_drivers": 10
+  },
+  "n_measurements": 605535,
+  "n_tracks": 1483,
+  "n_clients_total": 52,
+  "n_clients_evaluated": 27,
+  "n_clients_excluded_low_trips": 25,
+  "excluded_trip_counts": {
+    "4": 29,
+    "19": 6,
+    "29": 6,
+    "30": 25,
+    "31": 7,
+    "32": 1,
+    "33": 6,
+    "34": 3,
+    "35": 6,
+    "36": 1,
+    "37": 8,
+    "38": 7,
+    "39": 5,
+    "40": 4,
+    "41": 5,
+    "42": 8,
+    "43": 12,
+    "44": 4,
+    "45": 1,
+    "46": 2,
+    "47": 5,
+    "48": 5,
+    "49": 2,
+    "50": 4,
+    "51": 1
+  },
+  "standardization": {
+    "mean": [
+      1.2899,
+      0.2019,
+      35.4716
+    ],
+    "std": [
+      13.8465,
+      0.1909,
+      8.8296
+    ],
+    "degenerate_dims_zeroed": [
+      false,
+      false,
+      false
+    ],
+    "imputation": "pooled median",
+    "method": "pooled z-score (identical to eVED kill-test)",
+    "n_clients_total": 52
+  },
+  "optional_columns_present": [
+    "time",
+    "longitude",
+    "latitude",
+    "Consumption(l/h)",
+    "CO2(kg/h)",
+    "Rpm(u/min)",
+    "Throttle Position(%)"
+  ],
+  "k1_group_level": {
+    "grade": {
+      "edges": [
+        -0.091,
+        -0.0832
+      ],
+      "bins": [
+        {
+          "bin": 0,
+          "lo": null,
+          "hi": -0.091,
+          "n_trips": 440,
+          "n_drivers": 27,
+          "ess_diagnostic_only": 1459.34,
+          "pass": true
+        },
+        {
+          "bin": 1,
+          "lo": -0.091,
+          "hi": -0.0832,
+          "n_trips": 440,
+          "n_drivers": 25,
+          "ess_diagnostic_only": 1510.31,
+          "pass": true
+        },
+        {
+          "bin": 2,
+          "lo": -0.0832,
+          "hi": null,
+          "n_trips": 440,
+          "n_drivers": 23,
+          "ess_diagnostic_only": 5.0,
+          "pass": true
+        }
+      ]
+    },
+    "congestion": {
+      "edges": [
+        -0.7472,
+        0.2583
+      ],
+      "bins": [
+        {
+          "bin": 0,
+          "lo": null,
+          "hi": -0.7472,
+          "n_trips": 440,
+          "n_drivers": 26,
+          "ess_diagnostic_only": 410.99,
+          "pass": true
+        },
+        {
+          "bin": 1,
+          "lo": -0.7472,
+          "hi": 0.2583,
+          "n_trips": 440,
+          "n_drivers": 27,
+          "ess_diagnostic_only": 4.0,
+          "pass": true
+        },
+        {
+          "bin": 2,
+          "lo": 0.2583,
+          "hi": null,
+          "n_trips": 440,
+          "n_drivers": 27,
+          "ess_diagnostic_only": 432.27,
+          "pass": true
+        }
+      ]
+    },
+    "load": {
+      "edges": [
+        -0.0399,
+        -0.0399
+      ],
+      "bins": [
+        {
+          "bin": 0,
+          "lo": null,
+          "hi": -0.0399,
+          "n_trips": 930,
+          "n_drivers": 27,
+          "ess_diagnostic_only": 2.27,
+          "pass": true
+        },
+        {
+          "bin": 1,
+          "lo": -0.0399,
+          "hi": -0.0399,
+          "n_trips": 0,
+          "n_drivers": 0,
+          "ess_diagnostic_only": null,
+          "pass": false
+        },
+        {
+          "bin": 2,
+          "lo": -0.0399,
+          "hi": null,
+          "n_trips": 390,
+          "n_drivers": 18,
+          "ess_diagnostic_only": 501.11,
+          "pass": true
+        }
+      ]
+    },
+    "combination_bins_sensitivity": {
+      "n_bins": 27,
+      "sizes": [
+        118,
+        0,
+        133,
+        65,
+        0,
+        42,
+        72,
+        0,
+        10,
+        89,
+        0,
+        41,
+        160,
+        0,
+        52,
+        90,
+        0,
+        8,
+        44,
+        0,
+        15,
+        89,
+        0,
+        32,
+        203,
+        0,
+        57
+      ],
+      "n_empty": 9,
+      "min": 0,
+      "max": 203
+    }
+  },
+  "k1_verdict": "KILL",
+  "k2_individual_level": {
+    "grade": {
+      "dim": 0,
+      "edges": [
+        -0.091,
+        -0.0832
+      ],
+      "bin_centres": [
+        -0.0922,
+        -0.0884,
+        0.1844
+      ],
+      "n_drivers": 27,
+      "pass_fraction": 0.4815,
+      "verdict": "KILL",
+      "verdict_rule": "PASS iff pass_frac >= 0.80",
+      "gps_coverage": {
+        "mean": 0.6493,
+        "min": 0.1755
+      },
+      "support_coverage": {
+        "mean": 0.5989,
+        "min": 0.162
+      },
+      "ess": {
+        "mean": 505.8,
+        "min": 6.2
+      },
+      "per_driver": {
+        "0": {
+          "gps_coverage": 0.2945,
+          "support_coverage": 0.2875,
+          "ess": 107.25,
+          "leverage_max_d2": 18451.79,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "1": {
+          "gps_coverage": 0.2945,
+          "support_coverage": 0.291,
+          "ess": 7.52,
+          "leverage_max_d2": 18451.589,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "2": {
+          "gps_coverage": 0.889,
+          "support_coverage": 0.825,
+          "ess": 582.23,
+          "leverage_max_d2": 60.543,
+          "w_median": 0.386384,
+          "passed": true
+        },
+        "3": {
+          "gps_coverage": 0.771,
+          "support_coverage": 0.7335,
+          "ess": 6.2,
+          "leverage_max_d2": 121.058,
+          "w_median": 0.14775,
+          "passed": false
+        },
+        "5": {
+          "gps_coverage": 0.4325,
+          "support_coverage": 0.342,
+          "ess": 491.52,
+          "leverage_max_d2": 18450.575,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "6": {
+          "gps_coverage": 0.547,
+          "support_coverage": 0.489,
+          "ess": 504.04,
+          "leverage_max_d2": 265.329,
+          "w_median": 0.23933,
+          "passed": false
+        },
+        "7": {
+          "gps_coverage": 0.573,
+          "support_coverage": 0.53,
+          "ess": 875.35,
+          "leverage_max_d2": 148.016,
+          "w_median": 0.671451,
+          "passed": false
+        },
+        "8": {
+          "gps_coverage": 0.939,
+          "support_coverage": 0.8865,
+          "ess": 1461.61,
+          "leverage_max_d2": 54.257,
+          "w_median": 1.124231,
+          "passed": true
+        },
+        "9": {
+          "gps_coverage": 0.4445,
+          "support_coverage": 0.3815,
+          "ess": 518.67,
+          "leverage_max_d2": 18449.376,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "10": {
+          "gps_coverage": 0.496,
+          "support_coverage": 0.4395,
+          "ess": 556.3,
+          "leverage_max_d2": 317.559,
+          "w_median": 0.04846,
+          "passed": false
+        },
+        "11": {
+          "gps_coverage": 0.9325,
+          "support_coverage": 0.8815,
+          "ess": 616.13,
+          "leverage_max_d2": 70.923,
+          "w_median": 0.729762,
+          "passed": true
+        },
+        "12": {
+          "gps_coverage": 0.5945,
+          "support_coverage": 0.5395,
+          "ess": 420.92,
+          "leverage_max_d2": 245.897,
+          "w_median": 0.713485,
+          "passed": false
+        },
+        "13": {
+          "gps_coverage": 0.643,
+          "support_coverage": 0.6115,
+          "ess": 126.9,
+          "leverage_max_d2": 349.176,
+          "w_median": 0.922267,
+          "passed": true
+        },
+        "14": {
+          "gps_coverage": 0.785,
+          "support_coverage": 0.7365,
+          "ess": 1232.15,
+          "leverage_max_d2": 104.793,
+          "w_median": 1.307708,
+          "passed": true
+        },
+        "15": {
+          "gps_coverage": 0.9075,
+          "support_coverage": 0.8575,
+          "ess": 1245.96,
+          "leverage_max_d2": 59.371,
+          "w_median": 0.958435,
+          "passed": true
+        },
+        "16": {
+          "gps_coverage": 0.9055,
+          "support_coverage": 0.8905,
+          "ess": 42.42,
+          "leverage_max_d2": 62.373,
+          "w_median": 0.756004,
+          "passed": false
+        },
+        "17": {
+          "gps_coverage": 0.1755,
+          "support_coverage": 0.162,
+          "ess": 42.79,
+          "leverage_max_d2": 377.22,
+          "w_median": 4.8e-05,
+          "passed": false
+        },
+        "18": {
+          "gps_coverage": 0.4675,
+          "support_coverage": 0.447,
+          "ess": 404.79,
+          "leverage_max_d2": 18449.984,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "20": {
+          "gps_coverage": 0.766,
+          "support_coverage": 0.6845,
+          "ess": 973.44,
+          "leverage_max_d2": 128.306,
+          "w_median": 0.66086,
+          "passed": true
+        },
+        "21": {
+          "gps_coverage": 0.8715,
+          "support_coverage": 0.8045,
+          "ess": 546.28,
+          "leverage_max_d2": 133.044,
+          "w_median": 0.596016,
+          "passed": true
+        },
+        "22": {
+          "gps_coverage": 0.8565,
+          "support_coverage": 0.787,
+          "ess": 132.43,
+          "leverage_max_d2": 126.439,
+          "w_median": 0.914859,
+          "passed": true
+        },
+        "23": {
+          "gps_coverage": 0.4675,
+          "support_coverage": 0.4575,
+          "ess": 19.17,
+          "leverage_max_d2": 18451.009,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "24": {
+          "gps_coverage": 0.88,
+          "support_coverage": 0.8265,
+          "ess": 260.38,
+          "leverage_max_d2": 79.472,
+          "w_median": 0.629888,
+          "passed": true
+        },
+        "25": {
+          "gps_coverage": 0.7475,
+          "support_coverage": 0.705,
+          "ess": 917.84,
+          "leverage_max_d2": 195.145,
+          "w_median": 0.914433,
+          "passed": true
+        },
+        "26": {
+          "gps_coverage": 0.2785,
+          "support_coverage": 0.1965,
+          "ess": 29.2,
+          "leverage_max_d2": 276.674,
+          "w_median": 0.006596,
+          "passed": false
+        },
+        "27": {
+          "gps_coverage": 0.949,
+          "support_coverage": 0.8545,
+          "ess": 1287.08,
+          "leverage_max_d2": 64.732,
+          "w_median": 0.772459,
+          "passed": true
+        },
+        "28": {
+          "gps_coverage": 0.6235,
+          "support_coverage": 0.524,
+          "ess": 247.98,
+          "leverage_max_d2": 163.331,
+          "w_median": 0.131732,
+          "passed": true
+        }
+      }
+    },
+    "congestion": {
+      "dim": 1,
+      "edges": [
+        -0.7472,
+        0.2583
+      ],
+      "bin_centres": [
+        -0.9673,
+        -0.2883,
+        1.0891
+      ],
+      "n_drivers": 27,
+      "pass_fraction": 0.6667,
+      "verdict": "KILL",
+      "verdict_rule": "PASS iff pass_frac >= 0.80",
+      "gps_coverage": {
+        "mean": 0.748,
+        "min": 0.222
+      },
+      "support_coverage": {
+        "mean": 0.6469,
+        "min": 0.1695
+      },
+      "ess": {
+        "mean": 697.07,
+        "min": 9.0
+      },
+      "per_driver": {
+        "0": {
+          "gps_coverage": 0.4505,
+          "support_coverage": 0.435,
+          "ess": 552.65,
+          "leverage_max_d2": 309885.929,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "1": {
+          "gps_coverage": 0.45,
+          "support_coverage": 0.4345,
+          "ess": 470.92,
+          "leverage_max_d2": 309886.317,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "2": {
+          "gps_coverage": 0.9505,
+          "support_coverage": 0.8355,
+          "ess": 718.5,
+          "leverage_max_d2": 188504.551,
+          "w_median": 8.09551,
+          "passed": true
+        },
+        "3": {
+          "gps_coverage": 0.886,
+          "support_coverage": 0.7215,
+          "ess": 151.15,
+          "leverage_max_d2": 183265.003,
+          "w_median": 1.958614,
+          "passed": true
+        },
+        "5": {
+          "gps_coverage": 0.4505,
+          "support_coverage": 0.4335,
+          "ess": 605.57,
+          "leverage_max_d2": 286342.071,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "6": {
+          "gps_coverage": 0.6865,
+          "support_coverage": 0.599,
+          "ess": 690.82,
+          "leverage_max_d2": 309428.625,
+          "w_median": 16.501565,
+          "passed": true
+        },
+        "7": {
+          "gps_coverage": 0.884,
+          "support_coverage": 0.6215,
+          "ess": 1009.33,
+          "leverage_max_d2": 305337.859,
+          "w_median": 22.050936,
+          "passed": true
+        },
+        "8": {
+          "gps_coverage": 0.9865,
+          "support_coverage": 0.9175,
+          "ess": 1441.46,
+          "leverage_max_d2": 23131.631,
+          "w_median": 8.116402,
+          "passed": true
+        },
+        "9": {
+          "gps_coverage": 0.4675,
+          "support_coverage": 0.4595,
+          "ess": 9.0,
+          "leverage_max_d2": 18449.132,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "10": {
+          "gps_coverage": 0.8415,
+          "support_coverage": 0.542,
+          "ess": 696.68,
+          "leverage_max_d2": 309034.591,
+          "w_median": 9.923157,
+          "passed": true
+        },
+        "11": {
+          "gps_coverage": 0.667,
+          "support_coverage": 0.9345,
+          "ess": 9.0,
+          "leverage_max_d2": 26.246,
+          "w_median": 0.294704,
+          "passed": false
+        },
+        "12": {
+          "gps_coverage": 0.9435,
+          "support_coverage": 0.677,
+          "ess": 633.59,
+          "leverage_max_d2": 306666.221,
+          "w_median": 17.478589,
+          "passed": true
+        },
+        "13": {
+          "gps_coverage": 0.6885,
+          "support_coverage": 0.6005,
+          "ess": 986.59,
+          "leverage_max_d2": 48369.66,
+          "w_median": 17.569886,
+          "passed": true
+        },
+        "14": {
+          "gps_coverage": 0.888,
+          "support_coverage": 0.753,
+          "ess": 1257.15,
+          "leverage_max_d2": 234163.219,
+          "w_median": 39.148134,
+          "passed": true
+        },
+        "15": {
+          "gps_coverage": 0.9605,
+          "support_coverage": 0.858,
+          "ess": 1169.28,
+          "leverage_max_d2": 112082.859,
+          "w_median": 12.275205,
+          "passed": true
+        },
+        "16": {
+          "gps_coverage": 0.944,
+          "support_coverage": 0.8825,
+          "ess": 1296.65,
+          "leverage_max_d2": 13698.29,
+          "w_median": 6.346308,
+          "passed": true
+        },
+        "17": {
+          "gps_coverage": 0.222,
+          "support_coverage": 0.1695,
+          "ess": 153.42,
+          "leverage_max_d2": 148838.915,
+          "w_median": 0.00238,
+          "passed": false
+        },
+        "18": {
+          "gps_coverage": 0.4585,
+          "support_coverage": 0.3225,
+          "ess": 471.57,
+          "leverage_max_d2": 254649.696,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "20": {
+          "gps_coverage": 0.7485,
+          "support_coverage": 0.628,
+          "ess": 1003.57,
+          "leverage_max_d2": 17959.576,
+          "w_median": 7.160859,
+          "passed": true
+        },
+        "21": {
+          "gps_coverage": 0.9845,
+          "support_coverage": 0.949,
+          "ess": 1236.67,
+          "leverage_max_d2": 42284.042,
+          "w_median": 7.141979,
+          "passed": true
+        },
+        "22": {
+          "gps_coverage": 0.9655,
+          "support_coverage": 0.9245,
+          "ess": 154.19,
+          "leverage_max_d2": 291800.139,
+          "w_median": 31.983299,
+          "passed": true
+        },
+        "23": {
+          "gps_coverage": 0.4645,
+          "support_coverage": 0.4555,
+          "ess": 746.8,
+          "leverage_max_d2": 73858.945,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "24": {
+          "gps_coverage": 0.8965,
+          "support_coverage": 0.7615,
+          "ess": 670.46,
+          "leverage_max_d2": 260741.042,
+          "w_median": 11.369957,
+          "passed": true
+        },
+        "25": {
+          "gps_coverage": 0.772,
+          "support_coverage": 0.717,
+          "ess": 887.99,
+          "leverage_max_d2": 1682.696,
+          "w_median": 1.553599,
+          "passed": true
+        },
+        "26": {
+          "gps_coverage": 0.7945,
+          "support_coverage": 0.307,
+          "ess": 35.6,
+          "leverage_max_d2": 279329.248,
+          "w_median": 0.222855,
+          "passed": false
+        },
+        "27": {
+          "gps_coverage": 0.989,
+          "support_coverage": 0.9375,
+          "ess": 1471.94,
+          "leverage_max_d2": 1970.097,
+          "w_median": 1.704997,
+          "passed": true
+        },
+        "28": {
+          "gps_coverage": 0.7545,
+          "support_coverage": 0.588,
+          "ess": 290.4,
+          "leverage_max_d2": 278664.839,
+          "w_median": 3.123615,
+          "passed": true
+        }
+      }
+    },
+    "load": {
+      "dim": 2,
+      "edges": [
+        -0.0399,
+        -0.0399
+      ],
+      "bin_centres": [
+        -0.3602,
+        0.0,
+        1.0868
+      ],
+      "n_drivers": 27,
+      "pass_fraction": 0.7778,
+      "verdict": "KILL",
+      "verdict_rule": "PASS iff pass_frac >= 0.80",
+      "gps_coverage": {
+        "mean": 0.7986,
+        "min": 0.263
+      },
+      "support_coverage": {
+        "mean": 0.7546,
+        "min": 0.2435
+      },
+      "ess": {
+        "mean": 788.89,
+        "min": 5.0
+      },
+      "per_driver": {
+        "0": {
+          "gps_coverage": 0.689,
+          "support_coverage": 0.67,
+          "ess": 1147.09,
+          "leverage_max_d2": 277003.769,
+          "w_median": 454.378701,
+          "passed": true
+        },
+        "1": {
+          "gps_coverage": 0.689,
+          "support_coverage": 0.6715,
+          "ess": 916.82,
+          "leverage_max_d2": 277003.83,
+          "w_median": 440.415211,
+          "passed": true
+        },
+        "2": {
+          "gps_coverage": 0.9695,
+          "support_coverage": 0.9525,
+          "ess": 415.26,
+          "leverage_max_d2": 167317.33,
+          "w_median": 11.651395,
+          "passed": true
+        },
+        "3": {
+          "gps_coverage": 0.9685,
+          "support_coverage": 0.9225,
+          "ess": 16.45,
+          "leverage_max_d2": 163887.647,
+          "w_median": 3.580394,
+          "passed": false
+        },
+        "5": {
+          "gps_coverage": 0.6575,
+          "support_coverage": 0.5745,
+          "ess": 858.92,
+          "leverage_max_d2": 255795.886,
+          "w_median": 134.063371,
+          "passed": true
+        },
+        "6": {
+          "gps_coverage": 0.717,
+          "support_coverage": 0.623,
+          "ess": 864.99,
+          "leverage_max_d2": 276568.654,
+          "w_median": 15.7757,
+          "passed": true
+        },
+        "7": {
+          "gps_coverage": 0.961,
+          "support_coverage": 0.9245,
+          "ess": 1050.85,
+          "leverage_max_d2": 273043.22,
+          "w_median": 21.619878,
+          "passed": true
+        },
+        "8": {
+          "gps_coverage": 0.986,
+          "support_coverage": 0.965,
+          "ess": 1861.94,
+          "leverage_max_d2": 21236.856,
+          "w_median": 8.566487,
+          "passed": true
+        },
+        "9": {
+          "gps_coverage": 0.6705,
+          "support_coverage": 0.6325,
+          "ess": 5.0,
+          "leverage_max_d2": 2155.066,
+          "w_median": 3.819264,
+          "passed": false
+        },
+        "10": {
+          "gps_coverage": 0.654,
+          "support_coverage": 0.528,
+          "ess": 493.8,
+          "leverage_max_d2": 276355.246,
+          "w_median": 3.520471,
+          "passed": true
+        },
+        "11": {
+          "gps_coverage": 0.8555,
+          "support_coverage": 0.9135,
+          "ess": 5.0,
+          "leverage_max_d2": 65.194,
+          "w_median": 0.35501,
+          "passed": false
+        },
+        "12": {
+          "gps_coverage": 0.882,
+          "support_coverage": 0.684,
+          "ess": 741.91,
+          "leverage_max_d2": 274112.405,
+          "w_median": 17.175133,
+          "passed": true
+        },
+        "13": {
+          "gps_coverage": 0.712,
+          "support_coverage": 0.6915,
+          "ess": 485.15,
+          "leverage_max_d2": 47305.011,
+          "w_median": 23.56751,
+          "passed": true
+        },
+        "14": {
+          "gps_coverage": 0.964,
+          "support_coverage": 0.9355,
+          "ess": 1517.89,
+          "leverage_max_d2": 213367.225,
+          "w_median": 27.83216,
+          "passed": true
+        },
+        "15": {
+          "gps_coverage": 0.7015,
+          "support_coverage": 0.6835,
+          "ess": 1160.21,
+          "leverage_max_d2": 101345.472,
+          "w_median": 27.150892,
+          "passed": true
+        },
+        "16": {
+          "gps_coverage": 0.7055,
+          "support_coverage": 0.695,
+          "ess": 59.22,
+          "leverage_max_d2": 17197.148,
+          "w_median": 137.412638,
+          "passed": false
+        },
+        "17": {
+          "gps_coverage": 0.7015,
+          "support_coverage": 0.6785,
+          "ess": 1074.02,
+          "leverage_max_d2": 148047.441,
+          "w_median": 313.729677,
+          "passed": true
+        },
+        "18": {
+          "gps_coverage": 0.695,
+          "support_coverage": 0.668,
+          "ess": 1014.18,
+          "leverage_max_d2": 226976.445,
+          "w_median": 336.643736,
+          "passed": true
+        },
+        "20": {
+          "gps_coverage": 0.9255,
+          "support_coverage": 0.879,
+          "ess": 1117.57,
+          "leverage_max_d2": 16303.258,
+          "w_median": 8.632333,
+          "passed": true
+        },
+        "21": {
+          "gps_coverage": 0.983,
+          "support_coverage": 0.9575,
+          "ess": 1660.71,
+          "leverage_max_d2": 31551.495,
+          "w_median": 8.537894,
+          "passed": true
+        },
+        "22": {
+          "gps_coverage": 0.943,
+          "support_coverage": 0.885,
+          "ess": 650.04,
+          "leverage_max_d2": 263661.379,
+          "w_median": 12.169013,
+          "passed": true
+        },
+        "23": {
+          "gps_coverage": 0.7035,
+          "support_coverage": 0.696,
+          "ess": 46.16,
+          "leverage_max_d2": 77679.338,
+          "w_median": 293.359295,
+          "passed": false
+        },
+        "24": {
+          "gps_coverage": 0.969,
+          "support_coverage": 0.9515,
+          "ess": 120.33,
+          "leverage_max_d2": 238607.871,
+          "w_median": 13.329639,
+          "passed": true
+        },
+        "25": {
+          "gps_coverage": 0.9225,
+          "support_coverage": 0.7295,
+          "ess": 1260.53,
+          "leverage_max_d2": 1467.414,
+          "w_median": 2.494036,
+          "passed": true
+        },
+        "26": {
+          "gps_coverage": 0.263,
+          "support_coverage": 0.2435,
+          "ess": 429.39,
+          "leverage_max_d2": 250456.558,
+          "w_median": 0.0,
+          "passed": false
+        },
+        "27": {
+          "gps_coverage": 0.9875,
+          "support_coverage": 0.962,
+          "ess": 1173.95,
+          "leverage_max_d2": 1732.708,
+          "w_median": 2.126839,
+          "passed": true
+        },
+        "28": {
+          "gps_coverage": 0.687,
+          "support_coverage": 0.658,
+          "ess": 1152.6,
+          "leverage_max_d2": 252244.966,
+          "w_median": 612.902596,
+          "passed": true
+        }
+      }
+    },
+    "overall_verdict": "KILL",
+    "overall_rule": "conservative: ALL 3 dimension-wise stratifications must PASS"
+  },
+  "k2_verdict": "KILL",
+  "independent_claim_level": "KILL (PR §4: no conditional-scoring claim; change data or re-preregister)",
+  "cross_dataset_rule": "PR §9.4: final paper claim = LOWER BOUND across datasets; main claim stays eVED LEVEL_B_GROUP; psi_d/Delta_d and P2 remain SEALED; a PASS on this dataset NEVER upgrades the main claim",
+  "eved_baseline_for_comparison_only": {
+    "k1_verdict": "PASS",
+    "k2_verdict": "KILL",
+    "claim_level": "LEVEL_B_GROUP",
+    "pass_frac": {
+      "grade": 0.5547,
+      "congestion": 0.6264,
+      "load": 0.5245
+    },
+    "source": "results/cc_support_killtest_full.json"
+  },
+  "caveats": [
+    "INDEPENDENT verdict: eVED LEVEL_B_GROUP is a comparison baseline ONLY, not a claim basis here",
+    "grade is a GPS-altitude-derived SLOPE PROXY, not eVED's map-derived road Gradient; scale/noise differ",
+    "load uses Engine Load(%) (calculated engine load PID), NOT eVED's Absolute Load[%]; proxy, not identical quantity",
+    "congestion is identical in definition to the eVED kill-test (frac speed < 15.0 km/h)",
+    "client = anonymized sensor.id, NOT driver; enviroCar data cannot be linked to a driver",
+    "no Speed Limit field -> behaviour domain mapping (incl. overspeed proxy) must be reported separately; this script only tests support/overlap",
+    "ODbL anonymized open data; third-party derived content is cite-only, not redistributed",
+    "thresholds/bin count are frozen and MUST NOT be tuned to obtain PASS (PR §9.3/§9.4)"
+  ]
+}
